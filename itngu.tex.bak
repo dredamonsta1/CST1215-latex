@@ -1,0 +1,924 @@
+\documentclass[conference]{IEEEtran}
+% \usepackage[dvips]{epsfig}
+\usepackage{graphicx,cite,flushend,url}
+
+%\renewcommand{\baselinestretch}{0.97}
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+\begin{document}
+
+\title{\LARGE The Rise of AI in the Workplace: Workplace AI, Infrastructure Economics, and Planetary Constraints}
+
+\author{
+  \IEEEauthorblockN{Andre Wilkinson, Egor Hrushevich, James Rattray}
+  \IEEEauthorblockA{Department of CST\\
+    New York City Technical College\\
+    Brooklyn, NY 11201\\
+  }
+}
+
+\maketitle
+
+
+\subsection*{\centering Abstract}
+%IEEE allows italicized abstract
+
+{\em Artificial intelligence (AI) is often framed as the next stage of
+  the software development toolchain, an abstraction of the syntactic layer
+  in which users describe in natural language how they want a computer to
+  solve a problem. AI is also changing work well beyond software development
+  by enabling users across many industries to accomplish more in less time.
+  This paper examines the broader costs of that shift. We analyze the
+  environmental impact of AI, including rare earth metal mining for hardware
+  and water consumption in data centers. We also examine how AI is reshaping
+  workforce structure and work patterns, and how the economics of data centers
+  change as AI use cases and work styles evolve.
+  Keywords: Artificial Intelligence; Environmental Impact; Data Centers; Token
+  Economics; Workforce; Water Usage
+
+}
+%end italics state
+
+
+
+\section{Introduction}
+
+\begin{figure}[!h]
+  \centering
+  \includegraphics[width=\columnwidth, height=5cm]{AIDataCenter.png}
+  \caption{Microsoft's AI Data center campus in Mt Pleasant, Wisconsin
+  }
+  \label{fig:datacenter}
+
+\end{figure}
+
+
+Artificial intelligence (AI) is not a single technology but an integration
+of several subfields, including machine learning, neural networks, deep
+learning, natural language processing (NLP), and computer vision
+\cite{lecun2015deep}. Combined, these components produce systems that can
+retrieve information, complete text, automate routine transactions,
+generate written content, and perform analytical tasks such as financial
+verification far faster than a human can. As a result, AI tools can
+either substantially increase an individual's productivity or make
+certain roles obsolete.
+
+The effects on the workforce are already measurable. In a controlled
+experiment, access to a generative AI assistant significantly reduced the
+time professionals needed to complete writing tasks while improving
+output quality \cite{noy2023experimental}, and analyses of the labor
+market suggest that a large share of occupations contain tasks that
+large language models could perform or accelerate \cite{eloundou2024gpts}.
+These gains change not only how much work is completed but how work is
+structured, shifting human effort from producing content toward
+directing, reviewing, and verifying the output of AI systems.
+
+This productivity has a computational cost, measured in tokens, the basic
+units of text that language models process \cite{sennrich2016neural}.
+The compute required to train and run a model scales with the number of
+tokens it processes \cite{hoffmann2022training}, so token consumption
+determines both how much work a model can complete and what it costs to
+operate. Token usage therefore limits the output of an increasingly
+AI-reliant workforce and shapes the market price of AI services as
+companies continue to identify where AI creates value and a return on
+investment (ROI).
+
+Token usage also has environmental consequences
+\cite{strubell2019energy, patterson2022carbon}. Data centers, along with
+the specialized hardware inside them, serve as the physical
+infrastructure of AI systems, and their growth increases demand on
+electrical grids \cite{masanet2020recalibrating}. Data centers also
+consume water, both directly for cooling and indirectly through the
+electricity that powers them \cite{mytton2021data}. The hardware itself
+carries a material footprint: manufacturing it depends on mined metals
+such as copper, gallium, and rare earth elements, and the rapid
+replacement cycle of AI servers is projected to generate millions of
+tons of electronic waste by 2030 \cite{wang2024ewaste}. As AI adoption
+grows, so does the demand on these facilities and the strain they place
+on the resources around them.
+
+This paper examines these effects across three areas. First, we analyze
+the environmental impact of AI, from mineral extraction and hardware
+manufacturing to data center energy and water use. Second, we examine how
+AI is reshaping workforce structure and work patterns. Third, we assess
+the economics of data centers, including construction costs and the
+relationship between token usage and the price of AI services, as AI use
+cases continue to evolve.
+
+
+
+
+
+\section{Literature Review}
+
+The economics of AI spans many dimensions. This review focuses on two:
+the recurring cost of token consumption as organizations use AI to
+accelerate everyday work, and the capital cost of the infrastructure
+that makes this capability widely available. A useful historical
+parallel is the U.S.\ Interstate Highway System. Authorized by the
+Federal-Aid Highway Act of 1956, the interstate network lowered the
+cost of moving goods between businesses and customers, and its
+construction has been linked to measurable gains in national
+productivity~\cite{fernald1999}. Frame et al.~\cite{frame2026} draw a structural analogy between the
+AI infrastructure build-out and the federal highway program, estimating
+that AI infrastructure is expanding roughly ten times faster than the
+highway network did. In this view, data centers act as an
+``intelligence highway'' that delivers compute at scale to a workforce
+increasingly reliant on AI models. The same authors caution, however,
+that the analogy extends to the costs: just as highway expansion made
+opting out of car-dependent life difficult, opting out of AI may become
+increasingly constrained, and the public may carry financial
+obligations that disproportionately benefit private AI firms.
+
+Evidence on how AI affects workers is mixed. Drawing on 96 case
+studies of AI adoption in the finance and manufacturing sectors of
+eight OECD countries, Milanez~\cite{oecd2023} found that job
+reorganisation was more common than job displacement. Employment
+levels remained largely stable, though job growth slowed, and where
+roles declined, firms relied on reassignment, attrition, and reduced
+hiring rather than layoffs. As AI automated specific tasks, demand
+rose for the surrounding tasks in which humans retain a comparative
+advantage, and skill requirements frequently increased or broadened.
+Workers reported real improvements in job quality, including less
+tedious work, greater engagement, and safer working conditions.
+However, the same study documented costs: higher performance targets
+increased work intensity, and workers described stress from learning
+new systems and concern over increased monitoring. Because these case
+studies largely predate the widespread adoption of generative AI,
+more recent evidence is needed to determine whether this pattern of
+reorganisation over displacement still holds.
+Because these case studies largely predate the widespread adoption of
+generative AI, more recent evidence suggests the picture may be
+shifting, particularly for entry-level workers. Using payroll records
+from ADP, the largest payroll software provider in the United States,
+Brynjolfsson, Chandar, and Chen~\cite{brynjolfsson2025canaries} found
+that since generative AI became widely available, workers aged 22 to
+25 in the most AI-exposed occupations experienced a 16 percent
+relative decline in employment, even after controlling for firm-level
+shocks. Employment for more experienced workers in the same
+occupations, and for workers in less exposed fields, remained stable
+or continued to grow. The declines were concentrated in occupations
+where AI automates tasks rather than augments workers, and firms
+adjusted by hiring fewer people rather than by lowering pay. Taken
+together with the OECD findings, this suggests that AI's early labor
+market effects may fall less on current employees, who are often
+reassigned, and more on new entrants seeking their first jobs.
+
+
+
+
+
+\section{The Proposed Sleep Scheduling Algorithm}
+
+As explained in the previous section, the two challenges of wireless sensor networks are the high deployment cost and the limited battery life. One way to solve these challenges is to deploy sensors in high density and let the sensors to sleep at certain probability. In order to cover a surveillance area, many sensors are deployed in one operation in high-density. We assume that the sensors are static,i.e., each sensor node will stay in the same location in its lifetime. We further assume that the sensors can communicate with their neighbors, exchange information about their relative locations, detect the sleep status of their neighbors, and relay alarm when an  event is detected.
+
+
+
+Since the sensors are deployed in high density, any point in the surveillance area can be covered by many sensors. An event occurring in the area can be detected simultaneously by many sensors. If the sensors are active all the time, their battery can exhaust quickly. The CS algorithm is designed to solve the following problem: how can nodes be scheduled to sleep so that the cluster can still achieve high coverage and maintain the longest possible lifetime?
+
+
+\subsection{Principle of the Coverage Aware Sleep Scheduling}
+
+The coverage-aware sleep scheduling algorithm is based on the overlap sensing areas of neighboring nodes. If a large portion of a sensor's sensing area is covered by its neighbors, then letting this sensor go to sleep in the next cycle can extend the node's battery life, while not significantly affecting the event detection. If all sensor nodes follow the same algorithm to set their sleep probability, the overall life time of the network can be greatly increased.
+
+\begin{figure}[htb]
+  \begin{center}
+    \caption{Overlap area C(k) with neighbors}
+    \label{fig:cass}
+  \end{center}
+\end{figure}
+
+
+
+Figure \ref{fig:cass} illustrates the idea of CS. The underlying principle of the CS algorithm is that the greater the overlap of a sensor node k's sensing coverage with its neighbors, the higher the probability that a sensor node can be placed in a sleep state without affecting the overall network performance. In each cycle, the sensor node detects how many sensors are active in its neighborhood, and calculate the total area $C(k)$ in its sensing range that is covered by the active neighbor sensors. Then sensor $k$ goes to sleep in the next cycle according to a probability $p(k)$ that is proportional to $C(k)$.
+
+\begin{equation}
+  p(k) \sim C(k)
+  \label{coverage}
+\end{equation}
+
+
+%\subsection{Difficulty of Calculating the Overlapped Area}
+
+\begin{figure}[htb]
+  \begin{center}
+
+    \caption{Overlap area with one neighbor}
+    \label{fig:overlap2}
+  \end{center}
+\end{figure}
+
+The overlap area of two neighboring sensors can be calculated analytically, as shown in Figure \ref{fig:overlap2}. Suppose their sensing range is $r$, and their distance is $d$. Their overlapping area can be calculated as
+\begin{equation}
+  \mbox{overlap}=2r^2\arccos {\frac d {2r}} - d\sqrt{r^2-\frac {d^2} 4}
+  \label{overlap}
+\end{equation}
+
+When a sensor has two neighbors, we have to analyze whether the two neighbors have a common overlap area. If they don't, we can apply Equation (\ref{overlap}) twice to find the total overlap. If they do, we have to calculate the area of the common overlap area and then subtract it from the total.
+
+As the number of neighbors grows, the analytical calculation of the overlapped coverage area becomes extremely difficult. Even if an analytical algorithm can be found, a complicated algorithm is unlikely to fit into the small computational power of the sensors. So in the next subsection, we develop an heuristic test-point method to examine the performance of the CS algorithm.
+
+\subsection{The Test Point Method}
+
+To estimate the degree of overlap for a sensing area, we preset a
+number of test-points in the sensing field according to the uniform
+distribution. We assume that there are $n$ test points inside the
+boundary of a cluster, denoted as $\{p_1, p_2, \ldots, p_n \}$. The
+indicator function $I_k(i)$ represents whether an active sensor node
+$k$ covers a point $i$, which is defined in Equation~\ref{eq1}.
+
+\begin{equation}
+  \label{eq1} I_{k}(i) = \left\{
+    \begin{array}{ll}
+      1, & \mbox{if $i \in S(k) \wedge i$ is active} \\
+      0, & \mbox{otherwise}
+    \end{array}
+    \right.
+  \end{equation}
+
+  The overlap degree of a test point $i$, denoted as $O(i)$, is the
+  number of active sensor nodes that cover point $i$, which can be
+  obtained from Equation~\ref{eq2}.
+
+  \begin{equation}
+    \label{eq2} O(i) = \sum^{\forall k}_{i \in S(k)} I_{k}(i)
+  \end{equation}
+
+  For sensing node $k$ inside the cluster with cluster head $h$, the
+  set of its test points inside $S(k)$ is denoted as $Z(k)$. The
+  overlap degree of node $k$, denoted as $C(k)$, is defined in
+  Equation~\ref{eq3}.
+
+  \begin{equation}
+    \label{eq3} C(k) = \sum^{\forall p}_{p \in Z(k)} O(p)
+  \end{equation}
+
+  %\begin{figure}[htb]
+  %\begin{center}
+  %    \includegraphics[scale=.33]{fig/newcluster.eps}
+  %    \caption{Test points in the sensing area of node $k_1$ and $k_2$}
+  %\label{fig:cluster}
+  %\end{center}
+  %\end{figure}
+  %
+  %For instance, in Figure~\ref{fig:cluster}, the small crosses are
+  %$Z(k_1)$ and the small circles are $Z(k_2)$. The overlap degrees of
+  %the test points located inside the intersection of the sensing areas
+  %of $k_1$ and $k_2$ are at least 2. The overlap degree of node $k_1$
+  %will be the summation of the overlap degree of all its test points
+  %(indicated by crosses).
+
+  The probability of node $k$ inside the cluster with cluster head $h$
+  to be in the sleep state, $p(k)$, can be computed from $C(k)$ using
+  Equation~\ref{eq7}.
+
+  \begin{equation}
+    \label{eq7} p(k) = \theta C(k)
+  \end{equation}
+
+  In Equation~\ref{eq7}, $\theta$ is a constant, which will be set
+  appropriately so that the number of nodes to sleep reaches the
+  expected level of $\beta_s$ percent. In other words, if the density
+  of nodes in the cluster is denoted as $\rho$ and cluster head is
+  $h$, $\theta$ can be set according to Equation~\ref{eq5}.
+
+  \begin{equation}
+    \label{eq5} \theta = \frac{\beta_{s} \rho \pi R^2}{\sum_{k \in
+    Z(h)}C(k)}
+  \end{equation}
+
+  According to \cite{monet}, the Euclidean distance between two points
+  $i$ and $j$ is $D(i, j)$, the average packet transmission rate per
+  second for a sensor node sending data to the cluster head is
+  $\lambda$, the constant on energy consumption due to transmission of
+  each packet is $\kappa_1$, the idle/receive energy consumption per
+  second is $\kappa_2$, the minimum transmission range for the minimum
+  allowable transmission energy is $x_{min}$, and the path loss
+  exponent is $\gamma$, the average energy consumption per second of
+  active node $x$ for sensing and data communications can be obtained
+  from Equation~\ref{eq8}.
+
+  \begin{equation}
+    \label{eq8} E_{active}(x) = \lambda \kappa_{1} [max(x_{min},D(x,
+    h))]^{\gamma} + \kappa_{2}
+  \end{equation}
+
+  %It is important to note that this approach does not guarantee that a
+  %sensor node will be assigned to a sleep state even if its sensing
+  %range is fully covered by its neighbors.  However, the CS algorithm
+  %addresses the following two key issues: First, the more often a
+  %sensor's sensing range is covered by its neighbors, the higher
+  %probability of that sensor being assigned to sleep. Second, the
+  %greater the percentage of a sensor's sensing range that is covered
+  %by its neighbors, the higher probability the sensor will be assigned
+  %to sleep. This strategy is not directly related to the distance
+  %between a sensor node and its cluster head. A major advantage of
+  %this approach is that it can be applied to sensor nodes with
+  %different sensing ranges, which is not addressed by either the RS or
+  %the DS scheme. The CS algorithm also maintains a higher level of
+  %coverage than either of the other two approaches.
+  %
+  %The time complexity of the RS scheme is $O(1)$ and that of the DS
+  %scheme is $O(\rho)$. On the other hand, the time complexity of the
+  %CS algorithm is $O(\rho \cdot n)$. To achieve better coverage
+  %estimation accuracy, the value of $n$ is normally set to be large,
+  %so the running time of the CS algorithm is longer than those of the
+  %RS and DS schemes. However, there is no need for a cluster head to
+  %coordinate with other clusters when conducting the sleep scheduling
+  %in its cluster using the CS algorithm, as all the information needed
+  %for the computation can be obtained locally.
+
+
+
+  \section{Simulation Results}
+
+  %\subsection{Simulation settings for all three algorithms}
+  %add a table here
+  \subsection{Simulation Settings}
+  We use Matlab to implement CS, RS and DS algorithms. The default
+  values used are as follows: $R = 100$ meters, minimum transmission
+  range for each sensor = $5$ meters, $\gamma = 2$, average total
+  number of nodes is set to be 500, $k_1 = 0.000001J$, $k_2 = 0.1$
+  J/sec, $\lambda = 100$ frame/sec. For DS scheme, $\alpha$ is set to
+  be $1.0$.
+
+  \subsection{Impact of $\beta_{s}$ on Coverage}
+
+  In Figure~\ref{fig:coverage}, the percentage of $\beta_{s}$ is set
+  as $5$, $10$, $15$, $20$, $25$, $30$, $35$, and $40$.  It is evident
+  that the coverage of a cluster achieved by all three algorithms
+  degrades as the percentage of sensor nodes in the sleep state
+  increases. Figure~\ref{fig:coverage} reveals that the CS algorithm
+  not only achieves the best performance in terms of coverage but also
+  has a lower tendency to suffer from decreased coverage with
+  increasing number of nodes in a sleep state. This is because the
+  sensing area of the CS algorithm takes into account overlapping
+  coverage among nodes, and so performance suffers less in terms of
+  coverage.
+  \begin{figure}[htb]
+    \begin{center}
+
+      \caption{Coverage for RS, DS, and CS Algorithms}
+      \label{fig:coverage}
+    \end{center}
+  \end{figure}
+  %\subsubsection{Impact of Number of Nodes on Coverage}
+  %
+  %Figure %\ref{fig:node1} and
+  %\ref{fig:node3} show the correlation between the number of nodes and
+  %the coverage of a cluster. The simulation settings of the figure
+  %again use the default values, except that Figure \ref{fig:node3}
+  %sets $\beta_{s} = 0.30$. The values of P are set as $300$, $350$,
+  %$400$, and $450$. From the figure, we can see that the coverage of
+  %the cluster gradually increases with an increase in the number of
+  %nodes for all three algorithms. One important observation is that
+  %the coverage achieved by the DS algorithm decreases sharply as the
+  %number of nodes in the cluster decreases. This is because the DS
+  %scheme shuts down nodes which are far away from the cluster head
+  %with higher probabilities, and the sensing ranges for these nodes
+  %are less likely to be covered by their neighbors. The RS scheme
+  %performs better because it selects nodes to be put into a sleep
+  %state with a random probability between $0$ and $1$, which results
+  %in a uniform distribution of sleeping nodes in the cluster. On the
+  %whole, the CS algorithm achieves the best performance because the CS
+  %algorithm puts those nodes with the highest overlap with their
+  %neighbors to sleep. Hence, even as the number of nodes steadily
+  %decreases, the coverage achieved does not become as bad, as the
+  %sensing areas of the sleeping nodes are covered by their active
+  %neighbors. This also means that the CS algorithm adapts better to
+  %changing numbers of nodes in a cluster and can achieve a better
+  %coverage using fewer nodes than either of the other two algorithms.
+  %
+  %%\begin{figure}[htb]
+  %%\begin{center}
+  %%    \includegraphics[scale=.58]{fig/node1.eps}
+  %%    \caption{Coverage for RS, DS, and CS Algorithms, $\beta_{s} = 0.10$}
+  %%\label{fig:node1}
+  %%\end{center}
+  %%\end{figure}
+  %
+  %\begin{figure}[htb]
+  %\begin{center}
+  %    \includegraphics[scale=.5]{fig/node3.eps}
+  %    \caption{Coverage for RS, DS, and CS Algorithms, $\beta_{s} = 0.30$}
+  %\label{fig:node3}
+  %\end{center}
+  %\end{figure}
+  %
+  %\subsubsection{Impact of Sensing Range on Coverage}
+  %In order to evaluate the performance of different protocols for
+  %different sensing ranges, simulations were conducted using different
+  %sensing ranges for the sensor nodes, ranging from 6 to 14 meters. In
+  %each of the experiments, all the sensors had the same sensing range,
+  %for example, $6$ meters or $8$ meters. Other settings used were the
+  %default values. The results are presented in
+  % \ref{fig:sensing3}.
+  %Figure~\ref{fig:sensing3} shows the coverage of the three algorithms
+  %for $\beta_{s} = 0.30$. Figure~\ref{fig:sensing3} reveals that the
+  %performance of all three algorithms is poor when the sensing ranges
+  %for all the sensors are below $10$ meters. This is because shutting
+  %down some portions of the sensor nodes will reduce the coverage when
+  %the sensing range for all the sensors is small. When sensing ranges
+  %are greater than $10$ meters, the three protocols achieve almost the
+  %same performance, because nodes have relatively large overlaps, so
+  %turning off a small number of nodes will not significantly degrade
+  %the performance of sensor networks. From the same graph, we can see
+  %that the total coverage for all the protocols is reduced
+  %proportionally more as a larger portion of nodes are switched to
+  %sleep state. Based on the data presented in Figure
+  %\ref{fig:sensing3}, we can conclude that a small sensing range is
+  %not good for any of the sleep scheduling protocols and a large
+  %sensing range also contributes little to the cluster's overall
+  %coverage, so the optimum balance can be achieved when the sensing
+  %range is around $10$ meters.
+  %
+  %%\begin{figure}[htb]
+  %%\begin{center}
+  %%    \includegraphics[scale=.58]{fig/sensing1.eps}
+  %%    \caption{Impact of sensing range, $\beta_{s} = 0.10$}
+  %%\label{fig:sensing1}
+  %%\end{center}
+  %%\end{figure}
+  %
+  %
+  %\begin{figure}[htb]
+  %\begin{center}
+  %    \includegraphics[scale=.5]{fig/sensing3.eps}
+  %    \caption{Impact of sensing range, $\beta_{s} = 0.30$}
+  %\label{fig:sensing3}
+  %\end{center}
+  %\end{figure}
+  %
+  %\subsubsection{Impact of Random Sensing Range on Coverage}
+  %To further test the ability of the CS algorithm to achieve a high
+  %coverage for the cluster, we conducted experiments on sensor nodes
+  %with randomly assigned sensing ranges of $6$ meters to $14$ meters.
+  %The difference of settings in this section from the experiment
+  %described in the previous section is that here all the sensors are
+  %assigned a random sensing range, while in the previous sections all
+  %the sensors used the same sensing range in each experiment. The
+  %simulation settings were once again the default settings, and the
+  %performance of the three algorithms was compared by setting
+  %$\beta_{s}$ to values in the range of  $5$\% $\sim$ $40$\%. The
+  %simulation results are presented in Figure~\ref{fig:random}. As the
+  %figure shows, the coverage of all the protocols decreases with an
+  %increase in the number of sleeping nodes. When less than $25$\% of
+  %nodes are in the sleep state, the RS and CS algorithms exhibit
+  %almost the same performance, but when the portion of nodes in a
+  %sleep state exceeds $25$\%, the CS algorithm performs slightly
+  %better than the RS algorithm. From the same graph, we can see that
+  %when $\beta_{s}$ is larger than $15$\%, the coverage of the DS
+  %algorithm becomes rapidly worse, dropping sharply with a gradually
+  %increasing percentage of nodes going to sleep. These results
+  %indicate that both the RS and CS algorithms are suitable for sensor
+  %networks with heterogeneous sensor nodes, with the CS algorithm
+  %achieving a slightly higher coverage. The DS scheme performs poorly
+  %in situations where sensors have different sensing ranges. Overall,
+  %the CS algorithm is best suited for networks made up of
+  %heterogeneous sensors with different sensing ranges.
+  %\begin{figure}[htb]
+  %\begin{center}
+  %    \includegraphics[scale=.5]{fig/random.eps}
+  %    \caption{Impact of random sensing range}
+  %\label{fig:random}
+  %\end{center}
+  %\end{figure}
+
+  \subsection{Impact of $\beta_{s}$ on Network Lifetime}
+
+  In Figure \ref{fig:lifetime5same}, each node was assigned an initial
+  energy of $10^6 J$. The percentage of $\beta_{s}$ is set as $5$,
+  $10$, $15$, $20$, $25$, $30$, $35$, and $40$.
+  Figure~\ref{fig:lifetime5same} sets $\beta_{d} = 0.5$. From
+  Figure~\ref{fig:lifetime5same}, with the increase of $\beta_{d}$,
+  and when there are less than $25\%$ of nodes in the sleep state, all
+  three algorithms achieve almost the same lifetime. If fewer than
+  $25\%$ of nodes are sleeping, and when the value of $\beta_{d}$ is
+  large, there is no significant difference between the three
+  algorithms in terms of lifetime.
+
+  %\begin{figure}[htb]
+  %\begin{center}
+  %    \includegraphics[scale=.58]{fig/lifetime2same.eps}
+  %    \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.2}
+  %\label{fig:lifetime2same}
+  %\end{center}
+  %\end{figure}
+
+
+  \begin{figure}[htb]
+    \begin{center}
+
+      \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.5}
+      \label{fig:lifetime5same}
+    \end{center}
+  \end{figure}
+
+  %\subsubsection{Impact of Different Initial Energy on Network Lifetime}
+  %
+  %%\begin{figure}[htb]
+  %%\begin{center}
+  %%    \includegraphics[scale=.58]{fig/dlifetime2final.eps}
+  %%    \caption{Impact of different initial energy, $\beta_{d}$=0.2}
+  %%\label{fig:dlifetime2final}
+  %%\end{center}
+  %%\end{figure}
+  %
+  %\begin{figure}[htb]
+  %\begin{center}
+  %    \includegraphics[scale=.5]{fig/dlifetime5final.eps}
+  %    \caption{Impact of different initial energy, $\beta_{d}$=0.5}
+  %\label{fig:dlifetime5final}
+  %\end{center}
+  %\end{figure}
+  %
+  %To further compare the effectiveness of the three algorithms, we
+  %tested their lifetimes for sensor nodes with different initial
+  %energies, once again using the default values for these experiments.
+  %Each node was randomly assigned an initial energy ranging from $5
+  %\cdot 10^5 J$ to $10^6 J$.  The percentage of $\beta_{s}$ is set as
+  %$5$, $10$, $15$, $20$, $25$, $30$, $35$ and $40$. The results are
+  %presented in Figure \ref{fig:dlifetime5final}.
+  %Figure~\ref{fig:dlifetime5final} uses $\beta_{d} = 0.5$. As the
+  %figures show, all three algorithms result in almost the same network
+  %lifetime for all the settings of $\beta_{s}$, no matter whether
+  %$\beta_{d}$ is large or small. This implies that none of the three
+  %algorithms adapt well to situations in which the nodes have
+  %different initial energies. These results also indicate that the DS
+  %algorithm is particularly ineffective in achieving better network
+  %lifetimes when nodes have different initial energies. The possible
+  %reason is as follows. There are more nodes with high initial
+  %energies which are far away from the cluster head, and the DS scheme
+  %puts a disproportionally large number of nodes with high initial
+  %energies to sleep. However, the nodes with lower initial energies
+  %remain active for most of the cycles, thus they exhaust their
+  %batteries quickly. This does not affect either the RS scheme or the
+  %CS algorithm, as neither is sensitive to nodes with different
+  %initial energies.
+
+
+
+  %The simulation results:
+  %
+  %Average energy consumption for each node
+  %
+  %Lifetime
+  %
+  %Coverage.
+  %
+  %To compare the following aspects.
+  %
+  %Number of nodes 400, 450, 500
+  %
+  %Percentage of node to sleep 10, 20, 30
+  %
+  %Percentage of node running out of energy 10, 20, 30, 40, 50,
+  %
+  %Minimum range:  5, 10, 15
+  %
+  %Y=2, Y=3, Y=4
+  %
+  %If it is Dong's Algorithm, then r'=0.1, 0.2 ....
+  %
+  %Draw the graph result of  area covered by CS schedule's active node
+  %
+  %
+  %Some important hints
+  %
+  %A big table to show all the simulation settings
+  %
+  %Different setting for simulations, not exactly the same setting as
+  %their paper.
+  %
+  %Get some mathematical formula referenced their two articles, but
+  %simulation results are more important,
+  %
+  %
+  %Two extra stuffs which are not addressed by their papers.
+  %
+  %Node with different transmission ranges
+  %
+  %Node with different initial energy
+  %
+  %Two things to address
+  %
+  %working for two to three simple examples to know the result is
+  %useful or not, then decide what is going on.
+  %
+  %for energy consumption, use average energy consumption.
+  %
+  %To see whether can make a good conclusion by using an important
+  %trade-off.
+  %
+  %Simulation first, because even math is not good, simulation is
+  %enough. The style is like the storage paper.
+  %
+  %
+  %May 9, 2008
+  %
+  %Three ways to improve the performance 1. Get the result of all
+  %points for small circle, including the ones outside, but only once.
+  %2. Improve accuracy, i=0.2 or i=0.1 interval, other than 1 3.
+  %Calculate many times and take the average.
+  %
+  %How to calculate CS algorithm
+  %
+  %1. Calculate all abc 2. Calculate all small circle.
+
+
+
+
+  \section{A Distributed Method}
+
+  The simulation results in the previous section indicate that the CS algorithm is effective in extending the lifetime of the wireless sensor network while maintaining a high level of coverage. The heuristic test-point algorithm, although a convenient way to simulate the coverage-aware sleep scheduling algorithm, requires centralized knowledge of all locations of the sensors and their sleep status. So in real deployment, it cannot be used by the sensors to calculate the coverage area and then to determine the sleep probability.
+
+  In real deployment, the sensors need a distributed algorithm that is based on only local knowledge of immediate neighbors. Instead of using calculating the exact overlapped coverage area using complicated analytical method, we propose to use an approximate method of the CS algorithm: the sum of overlaps method.  At each cycle, a sensor calculates the overlap area with each of its neighbors using Equation (\ref{overlap}), and uses the sum of overlaps with all neighbors as an approximation of the coverage area $C(k)$ in Equation (\ref{coverage}).
+
+
+  %Simulations show this distributed method is also effective in extending network lifetime while maintaining a high-level coverage.
+
+
+
+  \section{Conclusions}
+  In this paper, we proposed the coverage-aware sleep scheduling (CS)
+  algorithm to improve coverage for the cluster with no adverse effect
+  on lifetime. The simulations revealed that the CS algorithm
+  maintained higher coverage than either the RS or DS schemes, while
+  guaranteeing the same lifetime for the cluster. The CS algorithm
+  thus improves the overall performance of the cluster-based sensor
+  networks.
+
+  %In the future, we plan to apply the CS algorithm to cluster of
+  %dynamic formation.
+
+  %\IEEEtriggercmd{\enlargethispage{-7in}}
+
+  \begin{thebibliography}{99}
+
+
+
+
+
+    % \bibitem{HowAIWorks}
+    % % author = {CSU Global},
+    % title = {How Does {AI} Actully Work?},
+    % year = {2026},
+    % journal = {CSU Global Blog},
+    % howpublished = {url{https://csuglobal.edu/blog/how-does-ai-actually-work}},
+    % note = {accessed: Oct. 23, 2026},
+    % pages = {1--5}
+
+    % \bibitem{tokens}
+    % author = {Pivot Point Security},
+    % title = {{AI} Tokens: How They Impact Usage Costs},
+    % howpublished = {url{https://www.pivotpointsecurity.com/ai-tokens-how-they-impact-usage-costs/}},
+    % note = {accessed: Oct. 23, 2026},
+    % "what are AI tokens and how do they impact usage costs?"
+    % \url{https://www.pivotpointsecurity.com/ai-tokens-how-they-impact-usage-costs/}
+
+
+
+    \bibitem{strubell2019energy}
+    author = {Strubell, Emma and Ganesh, Ananya and McCallum, Andrew},
+    title = {Energy and Policy Considerations for {Deep Learning} in {NLP}},
+    booktitle = {Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics},
+    year = {2019},
+    pages = {3645--3650},
+    doi = {10.18653/v1/P19-1355},
+    address = {Florence, Italy},
+    publisher = {Association for Computational Linguistics},
+
+
+    \bibitem{patterson2021carbon}
+    author = {Patterson, David and Gonzalez, Jose and Le, Frank and Liang, Chau and Munguia, Luke and Rothchild, David and Tatikonda, Sharan and Tomkins, Andrew and Yoon, Peter},
+    title = {Carbon Emissions and Large Neural Network Training},
+    year = {2021},
+    eprint = {arXiv:2104.10350},
+    archivePrefix = {arXiv},
+    primaryClass = {cs.LG},
+
+    \bibitem{iea2025energy}
+    author = {International Energy Agency},
+    title = {Energy and {AI}},
+    institution = {International Energy Agency},
+    year = {2025},
+    howpublished = {url{https://www.iea.org/reports/energy-and-ai}},
+    address = {Paris, France},
+
+    \bibitem{frame2026}
+    @misc{frame2026,}
+    author       = {Frame, Jonathan and Amanambu, Amobichukwu Chukwudi and
+      Courchesne, Eric and Rapp, Jeremy and Olaseinde, Adeyinka
+    and Jones, Steven},
+    title        = {{AI} Infrastructure Superhighway},
+    howpublished = {SSRN Working Paper No.~6584699},
+    year         = {2026},
+    month        = may,
+    % url          = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6584699}
+
+
+    \bibitem{oecd2023}
+    @techreport{oecd2023,
+      author      = {Milanez, Anna},
+      title       = {The Impact of {AI} on the Workplace: Evidence from
+      {OECD} Case Studies of {AI} Implementation},
+      institution = {OECD Publishing},
+      address     = {Paris},
+      type        = {OECD Social, Employment and Migration Working Papers},
+      number      = {289},
+      year        = {2023}
+    }
+
+
+
+    \bibitem{brynjolfsson2025canaries}
+    @techreport{brynjolfsson2025canaries,
+      author      = {Brynjolfsson, Erik and Chandar, Bharat and Chen, Ruyu},
+      title       = {Canaries in the Coal Mine? {Six} Facts about the Recent
+      Employment Effects of Artificial Intelligence},
+      year        = {2025},
+      month       = {November},
+      institution = {Stanford Digital Economy Lab},
+      url         = {https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/}
+    }
+
+
+    \bibitem{survey}
+    I. F. Akyildiz, W. Su, Y. Sankarasubramaniam, and E. Cayirci,
+    ``Wireless Sensor Networks: A Survey,'' {\it Computer Networks},
+    vol. 38, no. 4, pp. 393--422, Mar. 2002.
+
+
+
+    \bibitem{zigbee}
+    ``IEEE 802.15. 4, ZigBee standard,''
+    http://www.zigbee.org/en/index.asp, 2004.
+
+    \bibitem{cluster}
+    O. Younis, S. Fahmy, ``HEED: a hybrid, energy-efficient, distributed
+    clustering approach for ad hoc sensor networks,'' {\it IEEE Trans.
+    Mobile Computing}, vol. 3, no. 4, pp. 366--379, Dec. 2004.
+
+
+    \bibitem{lecun2015deep}
+    Y. LeCun, Y. Bengio, and G. Hinton, ``Deep learning,'' \textit{Nature},
+    vol. 521, no. 7553, pp. 436--444, 2015, doi: 10.1038/nature14539.
+
+    \bibitem{noy2023experimental}
+    S. Noy and W. Zhang, ``Experimental evidence on the productivity effects
+    of generative artificial intelligence,'' \textit{Science}, vol. 381,
+    no. 6654, pp. 187--192, 2023, doi: 10.1126/science.adh2586.
+
+    \bibitem{eloundou2024gpts}
+    T. Eloundou, S. Manning, P. Mishkin, and D. Rock, ``GPTs are GPTs: Labor
+    market impact potential of LLMs,'' \textit{Science}, vol. 384, no. 6702,
+    pp. 1306--1308, 2024, doi: 10.1126/science.adj0998.
+
+    \bibitem{sennrich2016neural}
+    R. Sennrich, B. Haddow, and A. Birch, ``Neural machine translation of rare
+    words with subword units,'' in \textit{Proc. 54th Annu. Meeting Assoc.
+    Comput. Linguistics (ACL)}, 2016, pp. 1715--1725,
+    doi: 10.18653/v1/P16-1162.
+
+    \bibitem{hoffmann2022training}
+    J. Hoffmann \textit{et al.}, ``Training compute-optimal large language
+    models,'' in \textit{Advances in Neural Information Processing Systems},
+    vol. 35, 2022, pp. 30016--30030.
+
+    \bibitem{strubell2019energy}
+    E. Strubell, A. Ganesh, and A. McCallum, ``Energy and policy
+    considerations for deep learning in NLP,'' in \textit{Proc. 57th Annu.
+    Meeting Assoc. Comput. Linguistics (ACL)}, 2019, pp. 3645--3650,
+    doi: 10.18653/v1/P19-1355.
+
+    \bibitem{patterson2022carbon}
+    D. Patterson \textit{et al.}, ``The carbon footprint of machine learning
+    training will plateau, then shrink,'' \textit{Computer}, vol. 55, no. 7,
+    pp. 18--28, 2022, doi: 10.1109/MC.2022.3148714.
+
+    \bibitem{masanet2020recalibrating}
+    E. Masanet, A. Shehabi, N. Lei, S. Smith, and J. Koomey, ``Recalibrating
+    global data center energy-use estimates,'' \textit{Science}, vol. 367,
+    no. 6481, pp. 984--986, 2020, doi: 10.1126/science.aba3758.
+
+    \bibitem{mytton2021data}
+    D. Mytton, ``Data centre water consumption,'' \textit{npj Clean Water},
+    vol. 4, art. no. 11, 2021, doi: 10.1038/s41545-021-00101-w.
+
+    \bibitem{wang2024ewaste}
+    P. Wang, L.-Y. Zhang, A. Tzachor, and W.-Q. Chen, ``E-waste challenges of
+    generative artificial intelligence,'' \textit{Nature Computational
+    Science}, vol. 4, pp. 818--823, 2024, doi: 10.1038/s43588-024-00712-6.
+
+
+    %\bibitem{zhang}
+    %H. Zhang and J. Hou, ``On Deriving the Upper Bound of Lifetime for
+    %Large Sensor Networks,'' {\it The ACM Int'l Symp. Mobile Ad Hoc
+    %Networking and Computing}, pp. 121-132, 2004.
+    %
+    %\bibitem{chen1}
+    %Y. Chen and Q. Zhao, ``Maximizing the Lifetime of Sensor Network
+    %using Local Information on Channel State and Residual Energy,'' {\it
+    %Proc. 39th Conf. Information Science and Systems}, Mar. 2005.
+    %
+    %\bibitem{Bh1}
+    %M. Bhardwaj and A. Chandrakasan, ``Bounding the Lifetime of Sensor
+    %Networks via Optimal Role Assignments,'' {\it The 21th Conf.
+    %Computer Commu.}, pp. 1587-1596, Jun. 2002.
+    %
+    %\bibitem{Bh2}
+    %M. Bhardwaj, T. Garnett, and A. Chandrakasan, ``Upper Bounds on the
+    %Lifetime of Sensor Networks,'' {\it Proc. 2001 IEEE Int'l Conf.
+    %Comm.}, pp. 785-790, 2001.
+
+    \bibitem{Rai}
+    V. Rai and R. N. Mahapatra, ``Lifetime Modeling of a Sensor
+    Network,'' {\it Proc. Conf. Design, Automation and Test in Europe},
+    vol. 1, pp.202--203, Mar.2005.
+
+    %\bibitem{Bl}
+    %D.M. Blough, and P. Santi, ``Investigating Upper Bounds on Network
+    %Lifetime Extension for Cell-based Energy Conservation Techniques in
+    %Adhoc Networks,'' {\it The Annual Int'l Conf. Mobile Computing and
+    %Networking}, pp.183-192, 2002.
+
+    %\bibitem{Ri}
+    %H. Ritter, T. Voigt, ``Experimental Evaluation of Lifetime Bounds
+    %for Wireless Sensor Networks,'' {\it Proc. Second European Workshop
+    %Wireless Sensor Networks}, pp. 25--32, Feb. 2005.
+
+    %\bibitem{Huang}
+    %C. F. Huang and Y. C. Tseng, ``The Coverage Problem in A Wireless
+    %Sensor Networks,'' {\it ACM Int'l Workshop on Wireless Sensor
+    %Networks and Applications (WSNA)}, pp. 115-121, 2003.
+    %
+    %\bibitem{Wang}
+    %X. Wang, G. Xing, Y. Zhang, C. Lu, R. Pless, and C. Gill,
+    %``Integrated Coverage and Connectivity Configuration in Wireless
+    %Sensor Networks,'' {\it ACM Transactions on Sensor Networks},vol. 1,
+    %no. 1, pp.36-72, 2005.
+    %
+    %\bibitem{Liu}
+    %J. Liu, X.  Koutsoukos, J. Reich, and F. Zhao, ``Sensing Field:
+    %Coverage Characterization in Distributed Sensor Networks,'' {\it
+    %IEEE Int'l Conf.  Acoustics, Speech, and Signal Processing}, pp.
+    %17-176, 2003.
+    %
+    %\bibitem{Lu}
+    %J. Lu, L. Bao and T. Suda, ``Probabilistic Self-Scheduling for
+    %Coverage Configuration in Sensor Networks,'' {\it Proc. Int'l  Conf.
+    %Sensing Technology (ICST)}, Nov. 2005.
+    %
+    %\bibitem{Me1}
+    %S. Meguerdichian, F. Koushanfar, G. Qu, and M. Potkonjak, ``Exposure
+    %in Wireless Ad-hoc Sensor Networks,'' {\it Mobile Computing and
+    %Networking}, pp. 139-150, 2001.
+
+    \bibitem{Me2}
+    S. Meguerdichian, F. Koushanfar, M. Potkonjak, and M. B. Srivastava,
+    ``Coverage Problems in Wireless Ad-hoc Sensor Networks,'' {\it The
+    20th Conf. Computer Comm.}, pp. 1380--1387, 2001.
+
+    %\bibitem{Tcl}
+    %T. Clouqueur, V. Phipatanasuphorn, P. Ramanathan, and K. K. Saluja,
+    %``Sensor Deployment Stategy for Target Detection,'' {\it First ACM
+    %Int'l Workshop on Wireless Sensor Networks and Applications},
+    %pp.42-48, 2002.
+
+    \bibitem{NA}
+    N. Ahmed, S. S. Kanhere, S. Jha, ``Probabilistic Coverage in
+    Wireless Sensor Networks,'' {\it Proc.  IEEE Conf. Local Computer
+    Networks 30th Anniversary}, 2005.
+
+    %\bibitem{Ho}
+    %H. Zhang, J. Hou, ``Maintaining Sensing Coverage and Connectivity in
+    %Sensor Networks,'' {\it Int'l Workshop on Theoretical and
+    %Algorithmic Aspects of Sensor, Ad Hoc Wireless and Peer-to-Peer
+    %Networks}, Feb. 2004.
+
+    \bibitem{To}
+    B. Liu, D. Towsley, ``On the Coverage and Detectability of Wireless
+    Sensor Networks,'' {\it Proc. of WiOpt'03: Modeling and Optimization
+    in Mobile, Ad Hoc and Wireless Networks}, 2003.
+
+    %\bibitem{Ye}
+    %F. Ye, H. Luo, J. Cheng, S. Lu, and L. Zhang, ``A Two-tier Data
+    %Dissemination Model for Large-scale Wireless Sensor Networks,'' {\it
+    %The Annual Int'l Conf. Mobile Computing and Networking },
+    %pp.148--159, 2002.
+
+    %\bibitem{Se}
+    %S. Seetharaman and A. A. Minai, ``Self-Organized Scheduling of Node
+    %Activity in Large Scale Sensor Networks,'' {\it Proc.  Fifth
+    %International Conf. Complex Systems}, May 2004.
+    %
+    %\bibitem{Su}
+    %V. Subraminian, R. Arumugam, and A. A. Minai, ``Self-Organization of
+    %Geographical Routing in Large-Scale Sensor Networks,'' {\it Proc.
+    %the 4th Int'l Conf. Complex Systems}, 2002.
+
+
+
+  \end{thebibliography}
+  \end{document}
