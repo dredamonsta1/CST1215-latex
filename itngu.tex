@@ -112,139 +112,6 @@ cases continue to evolve.
 
 \section{Literature Review}
 
-% The effects of AI span many dimensions. This review focuses on three:
-% the economics of AI, including the recurring cost of token consumption
-% as organizations use AI to accelerate everyday work; the effects of AI
-% on the workforce; and the environmental impact of AI, including the
-% data centers that supply its computing power. A useful historical
-% parallel for the scale of this shift is the U.S.\ Interstate Highway
-% System. Authorized by the Federal-Aid Highway Act of 1956, the
-% interstate network lowered the cost of moving goods between businesses
-% and customers, and its construction has been linked to measurable gains
-% in national productivity~\cite{fernald1999}. Frame et
-% al.~\cite{frame2026} draw a structural analogy between the AI
-% infrastructure build-out and the federal highway program, estimating
-% that AI infrastructure is expanding roughly ten times faster than the
-% highway network did. In this view, data centers act as an
-% ``intelligence highway'' that delivers compute at scale to a workforce
-% increasingly reliant on AI models. The same authors caution, however,
-% that the analogy extends to the costs: just as highway expansion made
-% opting out of car-dependent life difficult, opting out of AI may become
-% increasingly constrained, and the public may carry financial
-% obligations that disproportionately benefit private AI firms. The speed
-% of this build-out has also intensified competition for physical
-% resources, most notably rare earth elements and other mined metals used
-% in hardware, and the water required to cool data centers. These
-% environmental costs are reviewed in the sections that follow.
-
-% Evidence on how AI affects workers is mixed. Drawing on 96 case
-% studies of AI adoption in the finance and manufacturing sectors of
-% eight OECD countries, Milanez~\cite{oecd2023} found that job
-% reorganization was more common than job displacement. Employment
-% levels remained largely stable, though job growth slowed, and where
-% roles declined, firms relied on reassignment, attrition, and reduced
-% hiring rather than layoffs. As AI automated specific tasks, demand
-% rose for the surrounding tasks in which humans retain a comparative
-% advantage, and skill requirements frequently increased or broadened.
-% Workers reported real improvements in job quality, including less
-% tedious work, greater engagement, and safer working conditions.
-% However, the same study documented costs: higher performance targets
-% increased work intensity, and workers described stress from learning
-% new systems and concern over increased monitoring.
-
-% Because these case studies largely predate the widespread adoption of
-% generative AI, more recent research has examined generative tools
-% directly. In a study of 5,172 customer-support agents at a large
-% software firm, Brynjolfsson, Li, and Raymond~\cite{brynjolfsson2025genai}
-% found that access to a generative AI assistant increased productivity,
-% measured as issues resolved per hour, by 15 percent on average. The
-% gains were uneven: less experienced and lower-skilled agents improved
-% both the speed and quality of their work, while the most experienced
-% and highest-skilled agents saw only small gains in speed and small
-% declines in quality. The authors also found evidence that the
-% assistant helped agents learn on the job, and that customers were
-% more polite and less likely to ask to speak to a manager, improving
-% the experience of work itself.
-
-% Evidence from the broader labor market, however, suggests that these
-% gains may not extend to workers trying to enter the workforce. Using
-% payroll records from ADP, the largest payroll software provider in the
-% United States, Brynjolfsson, Chandar, and
-% Chen~\cite{brynjolfsson2025canaries} found that since generative AI
-% became widely available, workers aged 22 to 25 in the most AI-exposed
-% occupations experienced a 16 percent relative decline in employment,
-% even after controlling for firm-level shocks. Employment for more
-% experienced workers in the same occupations, and for workers in less
-% exposed fields, remained stable or continued to grow. The declines
-% were concentrated in occupations where AI automates tasks rather than
-% augments workers, and firms adjusted by hiring fewer people rather
-% than by lowering pay. Taken together, these studies suggest a tension:
-% AI can most help less experienced workers who already hold jobs, yet
-% its early labor market effects may fall most heavily on new entrants
-% seeking their first jobs.
-
-% For organizations adopting AI, the most direct cost is token
-% consumption. Tokens are the basic units of text that language models
-% process~\cite{REF10}, and the compute required to run a model scales
-% with the number of tokens it handles~\cite{REF11}. Zhu~\cite{zhu2026}
-% argues that tokens have become the practical accounting unit for
-% foundation model services, linking computation, memory, energy use,
-% and pricing. Crucially, Zhu distinguishes token expenditure from
-% economic value: the value of a token depends on its marginal
-% productivity, its position within a workflow, hidden reasoning
-% activity, risk, and downstream effects. This distinction implies that
-% lower token prices do not automatically translate into greater
-% returns, and that organizations must measure what token spending
-% actually produces in order to assess the return on investment of AI
-% adoption.
-
-% This distinction is becoming practically urgent as token costs rise.
-% In a June 2026 analysis, Gartner projected that spending on AI coding
-% agents will surpass the average software developer's salary by 2028,
-% driven by growing token consumption and a shift from seat-based to
-% consumption-based pricing~\cite{plumb2026}. Early evidence of this
-% trend is already visible: 23 percent of software engineering leaders
-% surveyed reported token costs of US\$200 to US\$500 per developer per
-% month for AI coding agents. Gartner attributes rising prices in part
-% to the infrastructure investment and profitability pressures facing
-% AI providers, linking the cost of everyday AI use directly to the
-% data center build-out discussed above. Rather than recommending that
-% organizations abandon AI, the analysis emphasizes governing token
-% consumption so that spending tracks the value it produces.
-
-% The environmental costs of AI are concentrated in its physical
-% infrastructure. LaGrandeur~\cite{lagrandeur2026} observes that AI data
-% centers concentrate land, power, and water demand at a scale most host
-% communities have never experienced: a single hyperscale campus can
-% draw gigawatt-scale power and millions of gallons of cooling water per
-% year, with knock-on effects for electrical grids, utility rates, and
-% local aquifers. Many facilities rely on evaporative cooling, which
-% consumes large volumes of water and adds to water stress in regions
-% already facing scarcity~\cite{lemes2025}. Water demand also begins
-% earlier in the hardware life cycle: semiconductor fabrication uses
-% ultra-pure water to rinse silicon wafers, and a single fabrication
-% plant can consume millions of liters per day~\cite{lemes2025}.
-
-% The hardware itself depends on rare earth elements such as neodymium,
-% lanthanum, and dysprosium, whose extraction is associated with habitat
-% destruction, soil and water contamination, and toxic byproducts,
-% particularly in countries where environmental regulations are weak or
-% poorly enforced~\cite{lemes2025}. Short device lifespans add to growing
-% volumes of electronic waste, a significant portion of which is
-% exported from wealthier nations to developing countries and dismantled
-% under unsafe conditions. Lemeš further warns of two indirect risks: a
-% rebound effect, in which efficiency gains are offset by increased
-% demand, and greenwashing, in which firms claim carbon neutrality by
-% purchasing offsets rather than reducing actual emissions. Both authors
-% nonetheless identify paths toward mitigation. LaGrandeur points to
-% renewable-anchored power, water-aware cooling and sourcing, adaptive
-% siting, transparency rules, and community benefit agreements, while
-% Lemeš highlights ``Green AI'' techniques that reduce the computation
-% models require.
-
-% ***************************************************
-
-
 The effects of AI span many dimensions. This review focuses on three:
 the economics of AI, including the recurring cost of token consumption
 as organizations use AI to accelerate everyday work; the effects of AI
@@ -382,6 +249,139 @@ toward mitigation. LaGrandeur points to renewable-anchored power,
 water-aware cooling and sourcing, adaptive siting, transparency rules,
 and community benefit agreements, while Leme\v{s} highlights
 ``Green AI'' techniques that reduce the computation models require.
+
+
+\section{The Economics of AI}
+\label{sec:economics}
+
+The economics of AI operate at two levels. For an individual user or
+organization, AI is purchased by the token, and the price of a token has
+fallen faster than almost any technology in history. For the economy as
+a whole, delivering those tokens requires one of the largest capital
+build-outs of the century, financed by a handful of firms and,
+increasingly, by the public through electricity rates. This section
+examines both levels and the gap between them.
+
+\subsection{The Falling Price of a Token}
+
+Commercial AI services are typically priced per million tokens, with
+separate rates for input and output tokens. Measured this way, AI has
+become dramatically cheaper. Appenzeller~\cite{appenzeller2024llmflation}
+estimated that the cost of LLM inference at a fixed level of performance
+fell by a factor of 1,000 in the three years following the release of
+GPT-3, or roughly tenfold per year, a trend he termed ``LLMflation.'' A
+later analysis by Epoch AI~\cite{epoch2026plunging} found that the cost
+of achieving a given level of AI performance has fallen about 47 percent
+per quarter since 2023, or roughly 13 times per year, concluding that AI
+has become cheaper more quickly than any other transformative technology
+in history.
+
+Two caveats limit what this decline means in practice. First, prices
+fall fastest for capabilities that have just reached the frontier and
+more slowly as those capabilities mature: averaged across five
+benchmarks, costs fall about 75-fold per year when a level of
+performance first appears, but only about 4.7-fold per year two years
+later~\cite{epoch2026plunging}. Second, falling prices for a fixed level
+of performance do not make the newest models cheap. At the time of
+Appenzeller's analysis, OpenAI's leading model, o1, carried the same
+price per output token, \$60 per million, as GPT-3 had at its
+launch~\cite{appenzeller2024llmflation}. Organizations that require
+frontier capability therefore continue to pay frontier prices, even as
+older capabilities become nearly free.
+
+\subsection{Why Total Spending Still Rises}
+
+Cheaper tokens have not produced smaller AI bills. The Jevons paradox
+describes how efficiency gains that lower the price of a resource can
+increase total consumption of it, and usage data from OpenRouter, a
+marketplace that routes requests to many model providers, illustrates
+this dynamic. Between January and mid-November 2026, the average price
+per token on the platform fell 83 percent, but token volume grew
+44-fold and total spending grew 7.6-fold~\cite{openrouter2026jevons}.
+The same data suggest the effect may be weakening: usage responded
+strongly to falling prices in the first half of 2026, but by the fourth
+quarter, the response was only slightly larger than the price decline,
+and total spending had been roughly flat since early October. Because
+OpenRouter represents one segment of the market, these figures
+illustrate the trend rather than measure the industry as a whole.
+
+A second driver of rising spending is how modern models consume tokens.
+Reasoning models generate internal ``thinking'' tokens before producing
+an answer, and these tokens are billed even though the user may never
+see them. Chen et al.~\cite{chen2026reversal} found that on the same
+query, one reasoning model may use 900 percent more thinking tokens than
+another, and that in 21.8 percent of model comparisons, the model with
+the lower listed price incurred the higher total cost. The listed price
+per token is therefore an unreliable guide to what a task will actually
+cost. This finding reinforces Zhu's distinction between token
+expenditure and economic value~\cite{zhu2026}, and helps explain the
+rising token budgets that Gartner projects for AI coding
+agents~\cite{plumb2026}.
+
+\subsection{The Cost of Building the Infrastructure}
+
+Behind every token is physical infrastructure, and spending on it is
+accelerating. Alphabet, Amazon, Meta, and Microsoft collectively plan
+to spend about \$725 billion on capital expenditures in 2026, up 77
+percent from \$410 billion in 2025, with most of that spending directed
+toward data centers, chips, and networking
+equipment~\cite{yahoo2026capex}. Goldman Sachs projects that the same
+four firms will spend a combined \$5.3 trillion on capital expenditures
+between 2025 and 2030~\cite{yahoo2026capex}.
+
+Estimates of the cost of a single gigawatt of AI data center capacity,
+roughly the output of a large nuclear reactor, vary with what they
+include. Bernstein estimates about \$35 billion per gigawatt, while
+Nvidia has put the figure at \$50 to \$60 billion~\cite{investing2026gw}.
+Investment on this scale is what leads Frame et al.\ to compare the
+build-out to the federal highway program~\cite{frame2026}. Unlike the
+interstate network, however, most of this infrastructure is privately
+owned, and the firms that own it must recover their investment through
+the price of AI services.
+
+\subsection{Who Pays: Electricity Rates and Public Costs}
+
+Not all of these costs remain with the companies building data centers.
+In the PJM Interconnection, the largest power grid in the United States,
+annual capacity auctions set the price power plants receive for
+committing to supply electricity at times of peak demand, and those
+costs are passed on to customers' bills. PJM's independent market
+monitor estimated that data centers were responsible for 63 percent of
+the price increase in the 2025/2026 auction, amounting to \$9.3 billion
+in costs recovered from customers across PJM through higher electric
+rates~\cite{ieefa2025pjm}. In the July 2026 auction, the market monitor
+attributed about \$6.3 billion of \$16.4 billion in total capacity
+payments to data centers, and state utility commissions are now under
+pressure to create tariffs that prevent residential customers from
+subsidizing data centers and other large energy
+loads~\cite{egan2026pjm}. These figures give concrete form to the
+concern raised by Frame et al.~\cite{frame2026} and
+LaGrandeur~\cite{lagrandeur2026} that the public may bear part of the
+cost of infrastructure that primarily benefits private firms.
+
+\subsection{The Return on Investment Question}
+
+The remaining question is whether this spending pays off, and the
+evidence so far is mixed. A 2025 report from MIT's NANDA initiative,
+based on 52 interviews with enterprise leaders, an analysis of more than
+300 public AI initiatives, and a survey of 153 professionals, found that
+despite \$30 to \$40 billion in enterprise spending on generative AI,
+about 95 percent of organizations reported no measurable return on their
+profit and loss statements~\cite{challapally2025genai}. The authors
+attributed this not to the quality of the models but to a ``learning
+gap'' in how organizations integrate AI into their workflows. The
+report's sample is small, but its findings are consistent with
+Gartner's emphasis on governing token spending so that it tracks
+value~\cite{plumb2026}, and with the uneven productivity gains
+documented in Section~II~\cite{brynjolfsson2025genai}.
+
+Taken together, the economics of AI reveal a paradox: the price of a
+token is collapsing, while the total cost of AI, measured in enterprise
+budgets, capital expenditure, and public electricity costs, is rising.
+Whether this investment produces returns large enough to justify it,
+and who ultimately pays for it, remain open questions.
+
+
 
 
 \section{The Proposed Sleep Scheduling Algorithm}
