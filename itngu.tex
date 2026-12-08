@@ -382,7 +382,7 @@ Whether this investment produces returns large enough to justify it,
 and who ultimately pays for it, remain open questions.
 
 
-
+% ********************************************************************************
 
 \section{The Proposed Sleep Scheduling Algorithm}
 
@@ -538,140 +538,20 @@ $k$ covers a point $i$, which is defined in Equation~\ref{eq1}.
       \label{fig:coverage}
     \end{center}
   \end{figure}
-  %\subsubsection{Impact of Number of Nodes on Coverage}
-  %
-  %Figure %\ref{fig:node1} and
-  %\ref{fig:node3} show the correlation between the number of nodes and
-  %the coverage of a cluster. The simulation settings of the figure
-  %again use the default values, except that Figure \ref{fig:node3}
-  %sets $\beta_{s} = 0.30$. The values of P are set as $300$, $350$,
-  %$400$, and $450$. From the figure, we can see that the coverage of
-  %the cluster gradually increases with an increase in the number of
-  %nodes for all three algorithms. One important observation is that
-  %the coverage achieved by the DS algorithm decreases sharply as the
-  %number of nodes in the cluster decreases. This is because the DS
-  %scheme shuts down nodes which are far away from the cluster head
-  %with higher probabilities, and the sensing ranges for these nodes
-  %are less likely to be covered by their neighbors. The RS scheme
-  %performs better because it selects nodes to be put into a sleep
-  %state with a random probability between $0$ and $1$, which results
-  %in a uniform distribution of sleeping nodes in the cluster. On the
-  %whole, the CS algorithm achieves the best performance because the CS
-  %algorithm puts those nodes with the highest overlap with their
-  %neighbors to sleep. Hence, even as the number of nodes steadily
-  %decreases, the coverage achieved does not become as bad, as the
-  %sensing areas of the sleeping nodes are covered by their active
-  %neighbors. This also means that the CS algorithm adapts better to
-  %changing numbers of nodes in a cluster and can achieve a better
-  %coverage using fewer nodes than either of the other two algorithms.
-  %
-  %%\begin{figure}[htb]
-  %%\begin{center}
-  %%    \includegraphics[scale=.58]{fig/node1.eps}
-  %%    \caption{Coverage for RS, DS, and CS Algorithms, $\beta_{s} = 0.10$}
-  %%\label{fig:node1}
-  %%\end{center}
-  %%\end{figure}
-  %
-  %\begin{figure}[htb]
-  %\begin{center}
-  %    \includegraphics[scale=.5]{fig/node3.eps}
-  %    \caption{Coverage for RS, DS, and CS Algorithms, $\beta_{s} = 0.30$}
-  %\label{fig:node3}
-  %\end{center}
-  %\end{figure}
-  %
-  %\subsubsection{Impact of Sensing Range on Coverage}
-  %In order to evaluate the performance of different protocols for
-  %different sensing ranges, simulations were conducted using different
-  %sensing ranges for the sensor nodes, ranging from 6 to 14 meters. In
-  %each of the experiments, all the sensors had the same sensing range,
-  %for example, $6$ meters or $8$ meters. Other settings used were the
-  %default values. The results are presented in
-  % \ref{fig:sensing3}.
-  %Figure~\ref{fig:sensing3} shows the coverage of the three algorithms
-  %for $\beta_{s} = 0.30$. Figure~\ref{fig:sensing3} reveals that the
-  %performance of all three algorithms is poor when the sensing ranges
-  %for all the sensors are below $10$ meters. This is because shutting
-  %down some portions of the sensor nodes will reduce the coverage when
-  %the sensing range for all the sensors is small. When sensing ranges
-  %are greater than $10$ meters, the three protocols achieve almost the
-  %same performance, because nodes have relatively large overlaps, so
-  %turning off a small number of nodes will not significantly degrade
-  %the performance of sensor networks. From the same graph, we can see
-  %that the total coverage for all the protocols is reduced
-  %proportionally more as a larger portion of nodes are switched to
-  %sleep state. Based on the data presented in Figure
-  %\ref{fig:sensing3}, we can conclude that a small sensing range is
-  %not good for any of the sleep scheduling protocols and a large
-  %sensing range also contributes little to the cluster's overall
-  %coverage, so the optimum balance can be achieved when the sensing
-  %range is around $10$ meters.
-  %
-  %%\begin{figure}[htb]
-  %%\begin{center}
-  %%    \includegraphics[scale=.58]{fig/sensing1.eps}
-  %%    \caption{Impact of sensing range, $\beta_{s} = 0.10$}
-  %%\label{fig:sensing1}
-  %%\end{center}
-  %%\end{figure}
-  %
-  %
-  %\begin{figure}[htb]
-  %\begin{center}
-  %    \includegraphics[scale=.5]{fig/sensing3.eps}
-  %    \caption{Impact of sensing range, $\beta_{s} = 0.30$}
-  %\label{fig:sensing3}
-  %\end{center}
-  %\end{figure}
-  %
-  %\subsubsection{Impact of Random Sensing Range on Coverage}
-  %To further test the ability of the CS algorithm to achieve a high
-  %coverage for the cluster, we conducted experiments on sensor nodes
-  %with randomly assigned sensing ranges of $6$ meters to $14$ meters.
-  %The difference of settings in this section from the experiment
-  %described in the previous section is that here all the sensors are
-  %assigned a random sensing range, while in the previous sections all
-  %the sensors used the same sensing range in each experiment. The
-  %simulation settings were once again the default settings, and the
-  %performance of the three algorithms was compared by setting
-  %$\beta_{s}$ to values in the range of  $5$\% $\sim$ $40$\%. The
-  %simulation results are presented in Figure~\ref{fig:random}. As the
-  %figure shows, the coverage of all the protocols decreases with an
-  %increase in the number of sleeping nodes. When less than $25$\% of
-  %nodes are in the sleep state, the RS and CS algorithms exhibit
-  %almost the same performance, but when the portion of nodes in a
-  %sleep state exceeds $25$\%, the CS algorithm performs slightly
-  %better than the RS algorithm. From the same graph, we can see that
-  %when $\beta_{s}$ is larger than $15$\%, the coverage of the DS
-  %algorithm becomes rapidly worse, dropping sharply with a gradually
-  %increasing percentage of nodes going to sleep. These results
-  %indicate that both the RS and CS algorithms are suitable for sensor
-  %networks with heterogeneous sensor nodes, with the CS algorithm
-  %achieving a slightly higher coverage. The DS scheme performs poorly
-  %in situations where sensors have different sensing ranges. Overall,
-  %the CS algorithm is best suited for networks made up of
-  %heterogeneous sensors with different sensing ranges.
-  %\begin{figure}[htb]
-  %\begin{center}
-  %    \includegraphics[scale=.5]{fig/random.eps}
-  %    \caption{Impact of random sensing range}
-  %\label{fig:random}
-  %\end{center}
-  %\end{figure}
 
-  \subsection{Impact of $\beta_{s}$ on Network Lifetime}
 
-  In Figure \ref{fig:lifetime5same}, each node was assigned an initial
-  energy of $10^6 J$. The percentage of $\beta_{s}$ is set as $5$,
-  $10$, $15$, $20$, $25$, $30$, $35$, and $40$.
-  Figure~\ref{fig:lifetime5same} sets $\beta_{d} = 0.5$. From
-  Figure~\ref{fig:lifetime5same}, with the increase of $\beta_{d}$,
-  and when there are less than $25\%$ of nodes in the sleep state, all
-  three algorithms achieve almost the same lifetime. If fewer than
-  $25\%$ of nodes are sleeping, and when the value of $\beta_{d}$ is
-  large, there is no significant difference between the three
-  algorithms in terms of lifetime.
+  % \subsection{Impact of $\beta_{s}$ on Network Lifetime}
+
+  % In Figure \ref{fig:lifetime5same}, each node was assigned an initial
+  % energy of $10^6 J$. The percentage of $\beta_{s}$ is set as $5$,
+  % $10$, $15$, $20$, $25$, $30$, $35$, and $40$.
+  % Figure~\ref{fig:lifetime5same} sets $\beta_{d} = 0.5$. From
+  % Figure~\ref{fig:lifetime5same}, with the increase of $\beta_{d}$,
+  % and when there are less than $25\%$ of nodes in the sleep state, all
+  % three algorithms achieve almost the same lifetime. If fewer than
+  % $25\%$ of nodes are sleeping, and when the value of $\beta_{d}$ is
+  % large, there is no significant difference between the three
+  % algorithms in terms of lifetime.
 
   %\begin{figure}[htb]
   %\begin{center}

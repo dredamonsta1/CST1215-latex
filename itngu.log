@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  8 DEC 2026 15:52
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  8 DEC 2026 15:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -220,91 +220,91 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 LaTeX Warning: Citation `monet' on page 5 undefined on input line 492.
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 688.
+(Font)              <8> on input line 568.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 688.
-[5]
-Underfull \hbox (badness 1616) in paragraph at lines 708--715
+(Font)              <6> on input line 568.
+
+Underfull \hbox (badness 1616) in paragraph at lines 588--595
 []\OT1/ptm/m/n/10 In this pa-per, we pro-posed the coverage-aware sleep
  []
 
-
-Underfull \hbox (badness 6063) in paragraph at lines 897--900
+[5]
+Underfull \hbox (badness 6063) in paragraph at lines 777--780
 \OT1/ptm/m/n/8 able: $https : / / epoch . ai / publications / the-[]plunging-[]price-[]of-[]thought$ (ac-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 902--906
+Underfull \hbox (badness 10000) in paragraph at lines 782--786
 []\OT1/ptm/m/n/8 OpenRouter, ``Is Jevons para-dox hold-ing?'' Open-Router Blog,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 902--906
+Underfull \hbox (badness 10000) in paragraph at lines 782--786
 \OT1/ptm/m/n/8 2026. [On-line]. Avail-able: $https : / / openrouter . ai / blog / insights /
  []
 
 
-Underfull \hbox (badness 6300) in paragraph at lines 913--917
+Underfull \hbox (badness 6300) in paragraph at lines 793--797
 \OT1/ptm/m/n/8 line]. Avail-able: $https : / / ^^Lnance . yahoo . com / sectors / technology / article /
  []
 
 
-Overfull \hbox (172.7045pt too wide) in paragraph at lines 913--917
+Overfull \hbox (172.7045pt too wide) in paragraph at lines 793--797
 \OT1/ptm/m/n/8 meta-[]microsoft-[]amazon-[]and-[]alphabet-[]are-[]about-[]to-[]spend-[]a-[]shocking-[]amount-[]of-[]money-[]to-[]dominate-[]the-[]ai-[]era-[]115359575 .
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 919--923
+Underfull \hbox (badness 10000) in paragraph at lines 799--803
 []\OT1/ptm/m/n/8 Investing.com, ``How much does a GW of data
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 919--923
+Underfull \hbox (badness 10000) in paragraph at lines 799--803
 \OT1/ptm/m/n/8 cen-ter ca-pac-ity ac-tu-ally cost?'' [On-line]. Avail-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 919--923
+Underfull \hbox (badness 10000) in paragraph at lines 799--803
 \OT1/ptm/m/n/8 able: $https : / / www . investing . com / news / stock-[]market-[]news /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 919--923
+Underfull \hbox (badness 10000) in paragraph at lines 799--803
 \OT1/ptm/m/n/8 how-[]much-[]does-[]a-[]gw-[]of-[]data-[]center-[]capacity-[]actually-[]cost-[]4314046$
  []
 
 
-Underfull \hbox (badness 5189) in paragraph at lines 925--929
+Underfull \hbox (badness 5189) in paragraph at lines 805--809
 []\OT1/ptm/m/n/8 Institute for En-ergy Eco-nomics and Fi-nan-cial Anal-y-sis, ``Pro-
  []
 
 
-Underfull \hbox (badness 2165) in paragraph at lines 925--929
+Underfull \hbox (badness 2165) in paragraph at lines 805--809
 \OT1/ptm/m/n/8 jected data cen-ter growth spurs PJM ca-pac-ity prices by fac-tor
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 931--935
+Underfull \hbox (badness 10000) in paragraph at lines 811--815
 []\OT1/ptm/m/n/8 J. Egan, ``Re-port: Data cen-ters cre-ate about US\TS1/ptm/m/n/8 $\OT1/ptm/m/n/8 6.3
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 931--935
+Underfull \hbox (badness 10000) in paragraph at lines 811--815
 \OT1/ptm/m/n/8 bil-lion in elec-tric costs for PJM cus-tomers,'' IIR News
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 931--935
+Underfull \hbox (badness 10000) in paragraph at lines 811--815
 \OT1/ptm/m/n/8 In-tel-li-gence, Jul. 17, 2026. [On-line]. Avail-able: $https :
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 931--935
+Underfull \hbox (badness 10000) in paragraph at lines 811--815
 \OT1/ptm/m/n/8 / / www . industrialinfo . com / iirenergy / industry-[]news / article /
  []
 
 
-Overfull \hbox (62.4127pt too wide) in paragraph at lines 931--935
+Overfull \hbox (62.4127pt too wide) in paragraph at lines 811--815
 \OT1/ptm/m/n/8 report-[]data-[]centers-[]create-[]about-[]us63-[]billion-[]in-[]electric-[]costs-[]for-[]pjm-[]customers-[]-[]360334$ 
  []
 
@@ -319,26 +319,18 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[leftcolumn badness]: 1000000 on 23.26817pt
-[rightcolumn badness]: 1000000 on 23.26817pt
-[leftcolumn badness]: 1000000 on 23.26817pt
-[rightcolumn badness]: 1000000 on 23.26817pt
-[leftcolumn badness]: 1000000 on 23.26817pt
-[rightcolumn badness]: 1000000 on 23.26817pt
-[leftcolumn badness]: 1000000 on 23.26817pt
-[rightcolumn badness]: 1000000 on 23.26817pt
 - LAST -
-Extra skip:0.0pt
-Left:562.4999pt/1.73193pt
-Right:552.0pt/0.0pt
-Split: 559.74994pt
-Output:559.74994pt
+Extra skip:2.3319pt
+Left:498.59996pt/1.73193pt
+Right:498.0pt/0.0pt
+Split: 496.79997pt
+Output:496.79997pt
 Pageshrink: 1.0pt
-Pagestretch: 8.0pt
+Pagestretch: 5.5pt
 @colht:672.0pt
-FLUSHEND [output]: 559.74994pt
-FLUSHEND [leftcolumn badness]: 7
-FUSHEND [rightcolumn badness]: 90
+FLUSHEND [output]: 496.79997pt
+FLUSHEND [leftcolumn badness]: 12
+FUSHEND [rightcolumn badness]: 1000000
 [6] (./itngu.aux)
  ***********
 LaTeX2e <2025-11-01>
@@ -352,13 +344,13 @@ LaTeX Warning: There were undefined references.
 Here is how much of TeX's memory you used:
  2506 strings out of 467525
  44404 string characters out of 5418982
- 513550 words of memory out of 5000000
+ 494035 words of memory out of 5000000
  31425 multiletter control sequences out of 15000+600000
  659579 words of font info for 96 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 59i,8n,65p,754b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 58i,8n,65p,754b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on itngu.pdf (6 pages, 2511832 bytes).
+Output written on itngu.pdf (6 pages, 2510329 bytes).
 PDF statistics:
  87 PDF objects out of 1000 (max. 8388607)
  52 compressed objects within 1 object stream

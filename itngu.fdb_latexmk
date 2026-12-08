@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1796763128.94479 "/Users/andrefullstack/Git/CST1215/itngu.tex" "itngu.pdf" "itngu" 1796763129.72495 0
-  "/Users/andrefullstack/Git/CST1215/itngu.tex" 1796763126.73647 47838 55af8ad0fd349733a1b4b76ff1993a88 ""
+["pdflatex"] 1796763484.77858 "/Users/andrefullstack/Git/CST1215/itngu.tex" "itngu.pdf" "itngu" 1796763485.51496 0
+  "/Users/andrefullstack/Git/CST1215/itngu.tex" 1796763484.37239 41562 98c20904edc463bd8c6ef5e1e931466d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm" 1136768653 2172 fd0c924230362ff848a33632ed45dc23 ""
@@ -56,8 +56,8 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "AIDataCenter.png" 1792098758.5356 1817833 252b95a036093101b5af7248c9afc300 ""
-  "itngu.aux" 1796763129.62115 6119 b5dbad4f10c64501b3c9198fa02a05dd "pdflatex"
-  "itngu.tex" 1796763126.73647 47838 55af8ad0fd349733a1b4b76ff1993a88 ""
+  "itngu.aux" 1796763485.46032 5975 0f95a24220bdb630f1d3b3e85415b418 "pdflatex"
+  "itngu.tex" 1796763484.37239 41562 98c20904edc463bd8c6ef5e1e931466d ""
   (generated)
   "itngu.aux"
   "itngu.log"
