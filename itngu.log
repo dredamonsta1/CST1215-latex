@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  28 NOV 2026 09:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  9 DEC 2026 22:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -209,23 +209,22 @@ LaTeX Warning: Citation `brynjolfsson2025genai' on page 2 undefined on input lin
 
 [2]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 409.
+(Font)              <7> on input line 445.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 409.
+(Font)              <5> on input line 445.
  [3]
 
-LaTeX Warning: Citation `monet' on page 4 undefined on input line 506.
+LaTeX Warning: Citation `monet' on page 4 undefined on input line 542.
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 702.
+(Font)              <8> on input line 738.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 702.
-
-Underfull \hbox (badness 1616) in paragraph at lines 722--729
+(Font)              <6> on input line 738.
+[4]
+Underfull \hbox (badness 1616) in paragraph at lines 758--765
 []\OT1/ptm/m/n/10 In this pa-per, we pro-posed the coverage-aware sleep
  []
 
-[4]
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -237,21 +236,41 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[leftcolumn badness]: 1000000 on 16.26807pt
-[rightcolumn badness]: 1000000 on 16.26807pt
-[leftcolumn badness]: 1000000 on 16.26807pt
-[rightcolumn badness]: 1000000 on 16.26807pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
+[leftcolumn badness]: 1000000 on 17.11821pt
+[rightcolumn badness]: 1000000 on 17.11821pt
 - LAST -
 Extra skip:0.0pt
-Left:336.0pt/1.73193pt
-Right:336.0pt/0.0pt
-Split: 336.5pt
-Output:336.5pt
-Pageshrink: 0.0pt
-Pagestretch: 0.0pt
+Left:550.64986pt/1.73193pt
+Right:570.0pt/0.0pt
+Split: 570.82492pt
+Output:570.82492pt
+Pageshrink: 1.0pt
+Pagestretch: 9.0pt
 @colht:672.0pt
-FLUSHEND [output]: 336.5pt
-FLUSHEND [leftcolumn badness]: 0
+FLUSHEND [output]: 570.82492pt
+FLUSHEND [leftcolumn badness]: 18
 FUSHEND [rightcolumn badness]: 0
 [5] (./itngu.aux)
  ***********
@@ -264,15 +283,15 @@ LaTeX Warning: There were undefined references.
 
  ) 
 Here is how much of TeX's memory you used:
- 2498 strings out of 467525
- 44204 string characters out of 5418982
- 476247 words of memory out of 5000000
- 31417 multiletter control sequences out of 15000+600000
+ 2499 strings out of 467525
+ 44226 string characters out of 5418982
+ 503604 words of memory out of 5000000
+ 31418 multiletter control sequences out of 15000+600000
  659265 words of font info for 95 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 57i,8n,65p,754b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 60i,8n,65p,754b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on itngu.pdf (5 pages, 2505508 bytes).
+Output written on itngu.pdf (5 pages, 2506830 bytes).
 PDF statistics:
  84 PDF objects out of 1000 (max. 8388607)
  50 compressed objects within 1 object stream
