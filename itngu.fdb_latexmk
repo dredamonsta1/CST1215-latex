@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1796876241.71002 "/Users/andrefullstack/Git/CST1215/itngu.tex" "itngu.pdf" "itngu" 1796876242.31221 0
-  "/Users/andrefullstack/Git/CST1215/itngu.tex" 1796876239.86815 43382 723ff3e8090722a0d3c3ef45c74563d4 ""
+["pdflatex"] 1796932579.30146 "/Users/andrefullstack/Git/CST1215/itngu.tex" "itngu.pdf" "itngu" 1796932579.80046 0
+  "/Users/andrefullstack/Git/CST1215/itngu.tex" 1796932578.49797 39662 6a87104e64601e050fc2c385086a2b7d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm" 1136768653 2172 fd0c924230362ff848a33632ed45dc23 ""
@@ -18,10 +18,6 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr8.tfm" 1136768653 1292 21c1c5bfeaebccffdb478fd231a0997d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1136768653 1116 933a60c408fc0a863a92debe84b2d294 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
-  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
-  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb" 1248133631 37166 8ab3487cbe3ab49ebce74c29ea2418db ""
-  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb" 1248133631 35469 70d41d2b9ea31d5d813066df7c99281c ""
-  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb" 1136849748 44729 811d6c62865936705a31c797a1d5dada ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb" 1136849748 46026 6dab18b61c907687b520c72847215a68 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb" 1136849748 45458 a3faba884469519614ca56ba5f6b1de1 ""
@@ -51,8 +47,8 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "AIDataCenter.png" 1792098758.5356 1817833 252b95a036093101b5af7248c9afc300 ""
-  "itngu.aux" 1796876242.26592 4435 ee1bdb9f18bbbfadcc56094196fb31f6 "pdflatex"
-  "itngu.tex" 1796876239.86815 43382 723ff3e8090722a0d3c3ef45c74563d4 ""
+  "itngu.aux" 1796932579.76596 4099 cd88fb06a80bc4302376698fa47e5f94 "pdflatex"
+  "itngu.tex" 1796932578.49797 39662 6a87104e64601e050fc2c385086a2b7d ""
   (generated)
   "itngu.aux"
   "itngu.log"

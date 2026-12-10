@@ -418,206 +418,98 @@ Whether this investment produces returns large enough to justify it,
 and who ultimately pays for it, remain open questions.
 
 
+
+\section{AI in the Workplace}
+Artificial intelligence is increasingly changing the way people perform
+their jobs. Across different industries, AI systems are being introduced
+to assist with tasks such as writing, customer service, data analysis, research,
+and decision-making. These technologies have the potential to improve productivity
+and reduce the amount of time employees spend on repetitive tasks. However, their
+impact on the workforce is more complicated than simply making employees more
+efficient. AI also changes job responsibilities, workplace expectations, required
+skills, and opportunities for employment.
+One important question is whether AI is primarily replacing workers or changing the
+nature of their jobs. Research from the Organisation for Economic Co-operation and
+Development provides useful evidence on this issue. In a 2023 study, Alexandre Milanez
+examined 96 case studies of AI implementation in the finance and manufacturing industries
+across eight OECD countries. The research found that job reorganization was more common
+than direct job displacement. In many cases, companies did not immediately eliminate
+positions. Instead, they reassigned employees, allowed positions to disappear through
+normal employee turnover, or reduced the number of new workers they hired.
+This suggests that AI often changes the tasks employees are responsible for rather than
+completely removing the need for human workers. As certain tasks become automated,
+employees may be expected to focus on responsibilities that require human judgment,
+communication, problem-solving, and decision-making. At the same time, the study found
+that skill requirements frequently increased or expanded. Employees were expected to learn
+new technologies and adapt to changing workplace responsibilities.
+The effects on working conditions were also mixed. On one hand, workers reported that AI
+reduced repetitive and tedious tasks, increased engagement, and sometimes improved workplace
+safety. This can make certain jobs more productive and less physically or mentally exhausting.
+On the other hand, the introduction of AI also created new pressures. Some employees experienced
+higher performance expectations, increased work intensity, stress associated with learning
+new systems, and concerns about greater workplace monitoring. Therefore, even when AI does not
+eliminate a position, it can significantly change the experience of performing that job.
+More recent research provides additional evidence of how generative AI affects employee
+productivity. In a 2025 study, Erik Brynjolfsson, Danielle Li, and Lindsey Raymond examined
+5,172 customer-support agents working at a large software company. Their research found that
+access to a generative AI assistant increased productivity by an average of 15 percent,
+measured by the number of customer issues resolved per hour.
+However, the productivity improvements were not distributed equally. Less experienced
+and lower-skilled employees experienced the greatest improvements in both speed
+and quality. More experienced employees, on the other hand, saw only small
+improvements in speed and slight declines in quality. One important explanation
+is that AI can provide less experienced workers with guidance and information that
+they might otherwise gain only through years of experience. In this way, AI can
+function as a learning tool, helping employees develop their skills while performing
+their jobs.
+The study also identified improvements in certain aspects of customer interactions. Customers
+working with AI-assisted agents were more polite and less likely to request a manager.
+This suggests that AI can influence not only how quickly work is completed, but also
+the overall experience of employees and customers. Nevertheless, it is important to
+recognize that these findings come from one large software company and one particular
+type of work. They should not automatically be treated as representative of every industry
+or occupation.
+Although AI can improve the performance of people who are already employed, its effects
+on individuals entering the labor market may be more concerning. A 2025 study by Erik
+Brynjolfsson, Bharat Chandar, and Ruyu Chen examined employment trends using payroll
+records from ADP, one of the largest payroll software providers in the United States.
+The researchers found that workers between the ages of 22 and 25 in the most AI-exposed
+occupations experienced a 16 percent relative decline in employment after generative
+AI became widely available. This figure does not mean that 16 percent of all young
+workers lost their jobs. It describes a relative decline in employment among young
+workers in occupations most exposed to AI.
+The researchers also found that employment among more experienced workers in the same
+occupations, as well as workers in less AI-exposed fields, remained stable or continued
+to grow. The decline was especially concentrated in occupations where AI was more likely
+to automate tasks rather than support employees in completing them. Companies appeared to
+respond by hiring fewer new workers rather than reducing the wages of existing employees.
+These findings reveal an important contradiction in the relationship between AI and
+employment. AI can help less experienced employees become more productive once they have
+a job, but the same technology may reduce the number of entry-level positions available
+to people trying to begin their careers. Traditionally, entry-level jobs have allowed workers
+to gain experience, develop professional skills, and gradually move into more advanced
+positions. If AI systems take over some of the tasks that previously provided this
+initial experience, it may become more difficult for young workers to enter certain
+professions.
+Overall, the research suggests that AI should not be understood only as a technology
+that either replaces workers or makes their jobs easier. Its effects depend on the
+type of occupation, the tasks being automated, and the way companies choose to implement
+it. AI can improve productivity, support employee learning, and reduce repetitive work.
+At the same time, it can increase workplace pressure, change skill requirements, and
+limit opportunities for new workers.
+The central challenge is ensuring that the benefits of AI adoption are shared by
+employees as well as employers. Companies that introduce AI should also invest in
+employee training, provide opportunities to develop new skills, and consider how
+entry-level workers can gain the experience needed to advance in their careers.
+Ultimately, the long-term impact of AI in the workplace will depend not only on
+what these systems can accomplish, but also on how organizations choose to use
+them and how they support the people whose work is changing.
+
+
+
+
+
 % ********************************************************************************
-
-\section{The Proposed Sleep Scheduling Algorithm}
-
-% As explained in the previous section, the two challenges of wireless sensor networks are the high deployment cost and the limited battery life. One way to solve these challenges is to deploy sensors in high density and let the sensors to sleep at certain probability. In order to cover a surveillance area, many sensors are deployed in one operation in high-density. We assume that the sensors are static,i.e., each sensor node will stay in the same location in its lifetime. We further assume that the sensors can communicate with their neighbors, exchange information about their relative locations, detect the sleep status of their neighbors, and relay alarm when an  event is detected.
-
-
-
-% Since the sensors are deployed in high density, any point in the surveillance area can be covered by many sensors. An event occurring in the area can be detected simultaneously by many sensors. If the sensors are active all the time, their battery can exhaust quickly. The CS algorithm is designed to solve the following problem: how can nodes be scheduled to sleep so that the cluster can still achieve high coverage and maintain the longest possible lifetime?
-
-
-% \subsection{Principle of the Coverage Aware Sleep Scheduling}
-
-% The coverage-aware sleep scheduling algorithm is based on the overlap sensing areas of neighboring nodes. If a large portion of a sensor's sensing area is covered by its neighbors, then letting this sensor go to sleep in the next cycle can extend the node's battery life, while not significantly affecting the event detection. If all sensor nodes follow the same algorithm to set their sleep probability, the overall life time of the network can be greatly increased.
-
-% \begin{figure}[htb]
-%   \begin{center}
-%     \caption{Overlap area C(k) with neighbors}
-%     \label{fig:cass}
-%   \end{center}
-% \end{figure}
-
-
-
-% Figure \ref{fig:cass} illustrates the idea of CS. The underlying principle of the CS algorithm is that the greater the overlap of a sensor node k's sensing coverage with its neighbors, the higher the probability that a sensor node can be placed in a sleep state without affecting the overall network performance. In each cycle, the sensor node detects how many sensors are active in its neighborhood, and calculate the total area $C(k)$ in its sensing range that is covered by the active neighbor sensors. Then sensor $k$ goes to sleep in the next cycle according to a probability $p(k)$ that is proportional to $C(k)$.
-
-% \begin{equation}
-%   p(k) \sim C(k)
-%   \label{coverage}
-% \end{equation}
-
-
-% %\subsection{Difficulty of Calculating the Overlapped Area}
-
-% \begin{figure}[htb]
-%   \begin{center}
-
-%     \caption{Overlap area with one neighbor}
-%     \label{fig:overlap2}
-%   \end{center}
-% \end{figure}
-
-% The overlap area of two neighboring sensors can be calculated analytically, as shown in Figure \ref{fig:overlap2}. Suppose their sensing range is $r$, and their distance is $d$. Their overlapping area can be calculated as
-% \begin{equation}
-%   \mbox{overlap}=2r^2\arccos {\frac d {2r}} - d\sqrt{r^2-\frac {d^2} 4}
-%   \label{overlap}
-% \end{equation}
-
-% When a sensor has two neighbors, we have to analyze whether the two neighbors have a common overlap area. If they don't, we can apply Equation (\ref{overlap}) twice to find the total overlap. If they do, we have to calculate the area of the common overlap area and then subtract it from the total.
-
-% As the number of neighbors grows, the analytical calculation of the overlapped coverage area becomes extremely difficult. Even if an analytical algorithm can be found, a complicated algorithm is unlikely to fit into the small computational power of the sensors. So in the next subsection, we develop an heuristic test-point method to examine the performance of the CS algorithm.
-
-% \subsection{The Test Point Method}
-
-% To estimate the degree of overlap for a sensing area, we preset a
-% number of test-points in the sensing field according to the uniform
-% distribution. We assume that there are $n$ test points inside the
-% boundary of a cluster, denoted as $\{p_1, p_2, \ldots, p_n \}$. The
-% indicator function $I_k(i)$ represents whether an active sensor node
-% $k$ covers a point $i$, which is defined in Equation~\ref{eq1}.
-
-% \begin{equation}
-%   \label{eq1} I_{k}(i) = \left\{
-%     \begin{array}{ll}
-%       1, & \mbox{if $i \in S(k) \wedge i$ is active} \\
-%       0, & \mbox{otherwise}
-%     \end{array}
-%     \right.
-%   \end{equation}
-
-%   The overlap degree of a test point $i$, denoted as $O(i)$, is the
-%   number of active sensor nodes that cover point $i$, which can be
-%   obtained from Equation~\ref{eq2}.
-
-%   \begin{equation}
-%     \label{eq2} O(i) = \sum^{\forall k}_{i \in S(k)} I_{k}(i)
-%   \end{equation}
-
-%   For sensing node $k$ inside the cluster with cluster head $h$, the
-%   set of its test points inside $S(k)$ is denoted as $Z(k)$. The
-%   overlap degree of node $k$, denoted as $C(k)$, is defined in
-%   Equation~\ref{eq3}.
-
-%   \begin{equation}
-%     \label{eq3} C(k) = \sum^{\forall p}_{p \in Z(k)} O(p)
-%   \end{equation}
-
-
-%   The probability of node $k$ inside the cluster with cluster head $h$
-%   to be in the sleep state, $p(k)$, can be computed from $C(k)$ using
-%   Equation~\ref{eq7}.
-
-%   \begin{equation}
-%     \label{eq7} p(k) = \theta C(k)
-%   \end{equation}
-
-%   In Equation~\ref{eq7}, $\theta$ is a constant, which will be set
-%   appropriately so that the number of nodes to sleep reaches the
-%   expected level of $\beta_s$ percent. In other words, if the density
-%   of nodes in the cluster is denoted as $\rho$ and cluster head is
-%   $h$, $\theta$ can be set according to Equation~\ref{eq5}.
-
-%   \begin{equation}
-%     \label{eq5} \theta = \frac{\beta_{s} \rho \pi R^2}{\sum_{k \in
-%     Z(h)}C(k)}
-%   \end{equation}
-
-%   According to \cite{monet}, the Euclidean distance between two points
-%   $i$ and $j$ is $D(i, j)$, the average packet transmission rate per
-%   second for a sensor node sending data to the cluster head is
-%   $\lambda$, the constant on energy consumption due to transmission of
-%   each packet is $\kappa_1$, the idle/receive energy consumption per
-%   second is $\kappa_2$, the minimum transmission range for the minimum
-%   allowable transmission energy is $x_{min}$, and the path loss
-%   exponent is $\gamma$, the average energy consumption per second of
-%   active node $x$ for sensing and data communications can be obtained
-%   from Equation~\ref{eq8}.
-
-%   \begin{equation}
-%     \label{eq8} E_{active}(x) = \lambda \kappa_{1} [max(x_{min},D(x,
-%     h))]^{\gamma} + \kappa_{2}
-%   \end{equation}
-
-
-%   \section{Simulation Results}
-
-%   %\subsection{Simulation settings for all three algorithms}
-%   %add a table here
-%   \subsection{Simulation Settings}
-%   We use Matlab to implement CS, RS and DS algorithms. The default
-%   values used are as follows: $R = 100$ meters, minimum transmission
-%   range for each sensor = $5$ meters, $\gamma = 2$, average total
-%   number of nodes is set to be 500, $k_1 = 0.000001J$, $k_2 = 0.1$
-%   J/sec, $\lambda = 100$ frame/sec. For DS scheme, $\alpha$ is set to
-%   be $1.0$.
-
-%   \subsection{Impact of $\beta_{s}$ on Coverage}
-
-%   In Figure~\ref{fig:coverage}, the percentage of $\beta_{s}$ is set
-%   as $5$, $10$, $15$, $20$, $25$, $30$, $35$, and $40$.  It is evident
-%   that the coverage of a cluster achieved by all three algorithms
-%   degrades as the percentage of sensor nodes in the sleep state
-%   increases. Figure~\ref{fig:coverage} reveals that the CS algorithm
-%   not only achieves the best performance in terms of coverage but also
-%   has a lower tendency to suffer from decreased coverage with
-%   increasing number of nodes in a sleep state. This is because the
-%   sensing area of the CS algorithm takes into account overlapping
-%   coverage among nodes, and so performance suffers less in terms of
-%   coverage.
-%   \begin{figure}[htb]
-%     \begin{center}
-
-%       \caption{Coverage for RS, DS, and CS Algorithms}
-%       \label{fig:coverage}
-%     \end{center}
-%   \end{figure}
-
-
-% \subsection{Impact of $\beta_{s}$ on Network Lifetime}
-
-% In Figure \ref{fig:lifetime5same}, each node was assigned an initial
-% energy of $10^6 J$. The percentage of $\beta_{s}$ is set as $5$,
-% $10$, $15$, $20$, $25$, $30$, $35$, and $40$.
-% Figure~\ref{fig:lifetime5same} sets $\beta_{d} = 0.5$. From
-% Figure~\ref{fig:lifetime5same}, with the increase of $\beta_{d}$,
-% and when there are less than $25\%$ of nodes in the sleep state, all
-% three algorithms achieve almost the same lifetime. If fewer than
-% $25\%$ of nodes are sleeping, and when the value of $\beta_{d}$ is
-% large, there is no significant difference between the three
-% algorithms in terms of lifetime.
-
-%\begin{figure}[htb]
-%\begin{center}
-%    \includegraphics[scale=.58]{fig/lifetime2same.eps}
-%    \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.2}
-%\label{fig:lifetime2same}
-%\end{center}
-%\end{figure}
-
-
-\begin{figure}[htb]
-  \begin{center}
-
-    \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.5}
-    \label{fig:lifetime5same}
-  \end{center}
-\end{figure}
-
-
-
-
-\section{A Distributed Method}
-
-The simulation results in the previous section indicate that the CS algorithm is effective in extending the lifetime of the wireless sensor network while maintaining a high level of coverage. The heuristic test-point algorithm, although a convenient way to simulate the coverage-aware sleep scheduling algorithm, requires centralized knowledge of all locations of the sensors and their sleep status. So in real deployment, it cannot be used by the sensors to calculate the coverage area and then to determine the sleep probability.
-
-In real deployment, the sensors need a distributed algorithm that is based on only local knowledge of immediate neighbors. Instead of using calculating the exact overlapped coverage area using complicated analytical method, we propose to use an approximate method of the CS algorithm: the sum of overlaps method.  At each cycle, a sensor calculates the overlap area with each of its neighbors using Equation (\ref{overlap}), and uses the sum of overlaps with all neighbors as an approximation of the coverage area $C(k)$ in Equation (\ref{coverage}).
-
-
-%Simulations show this distributed method is also effective in extending network lifetime while maintaining a high-level coverage.
-
 
 
 \section{Conclusions}
