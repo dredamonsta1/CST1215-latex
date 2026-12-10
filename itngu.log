@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 14:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 14:59
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -212,93 +212,93 @@ LaTeX Warning: Citation `brynjolfsson2025genai' on page 2 undefined on input lin
 LaTeX Warning: Citation `brynjolfsson2025genai' on page 4 undefined on input line 412.
 
 [4]
-Underfull \hbox (badness 1616) in paragraph at lines 516--523
+Underfull \hbox (badness 1616) in paragraph at lines 513--520
 []\OT1/ptm/m/n/10 In this pa-per, we pro-posed the coverage-aware sleep
  []
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 537.
+(Font)              <8> on input line 534.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 537.
+(Font)              <6> on input line 534.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 537.
+(Font)              <5> on input line 534.
 [5]
-Underfull \hbox (badness 6063) in paragraph at lines 705--708
+Underfull \hbox (badness 6063) in paragraph at lines 702--705
 \OT1/ptm/m/n/8 able: $https : / / epoch . ai / publications / the-[]plunging-[]price-[]of-[]thought$ (ac-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 710--714
+Underfull \hbox (badness 10000) in paragraph at lines 707--711
 []\OT1/ptm/m/n/8 OpenRouter, ``Is Jevons para-dox hold-ing?'' Open-Router Blog,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 710--714
+Underfull \hbox (badness 10000) in paragraph at lines 707--711
 \OT1/ptm/m/n/8 2026. [On-line]. Avail-able: $https : / / openrouter . ai / blog / insights /
  []
 
 
-Underfull \hbox (badness 6300) in paragraph at lines 721--725
+Underfull \hbox (badness 6300) in paragraph at lines 718--722
 \OT1/ptm/m/n/8 line]. Avail-able: $https : / / ^^Lnance . yahoo . com / sectors / technology / article /
  []
 
 
-Overfull \hbox (172.7045pt too wide) in paragraph at lines 721--725
+Overfull \hbox (172.7045pt too wide) in paragraph at lines 718--722
 \OT1/ptm/m/n/8 meta-[]microsoft-[]amazon-[]and-[]alphabet-[]are-[]about-[]to-[]spend-[]a-[]shocking-[]amount-[]of-[]money-[]to-[]dominate-[]the-[]ai-[]era-[]115359575 .
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 727--731
+Underfull \hbox (badness 10000) in paragraph at lines 724--728
 []\OT1/ptm/m/n/8 Investing.com, ``How much does a GW of data
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 727--731
+Underfull \hbox (badness 10000) in paragraph at lines 724--728
 \OT1/ptm/m/n/8 cen-ter ca-pac-ity ac-tu-ally cost?'' [On-line]. Avail-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 727--731
+Underfull \hbox (badness 10000) in paragraph at lines 724--728
 \OT1/ptm/m/n/8 able: $https : / / www . investing . com / news / stock-[]market-[]news /
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 727--731
+Underfull \hbox (badness 10000) in paragraph at lines 724--728
 \OT1/ptm/m/n/8 how-[]much-[]does-[]a-[]gw-[]of-[]data-[]center-[]capacity-[]actually-[]cost-[]4314046$
  []
 
 
-Underfull \hbox (badness 5189) in paragraph at lines 733--737
+Underfull \hbox (badness 5189) in paragraph at lines 730--734
 []\OT1/ptm/m/n/8 Institute for En-ergy Eco-nomics and Fi-nan-cial Anal-y-sis, ``Pro-
  []
 
 
-Underfull \hbox (badness 2165) in paragraph at lines 733--737
+Underfull \hbox (badness 2165) in paragraph at lines 730--734
 \OT1/ptm/m/n/8 jected data cen-ter growth spurs PJM ca-pac-ity prices by fac-tor
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 739--743
+Underfull \hbox (badness 10000) in paragraph at lines 736--740
 []\OT1/ptm/m/n/8 J. Egan, ``Re-port: Data cen-ters cre-ate about US\TS1/ptm/m/n/8 $\OT1/ptm/m/n/8 6.3
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 739--743
+Underfull \hbox (badness 10000) in paragraph at lines 736--740
 \OT1/ptm/m/n/8 bil-lion in elec-tric costs for PJM cus-tomers,'' IIR News
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 739--743
+Underfull \hbox (badness 10000) in paragraph at lines 736--740
 \OT1/ptm/m/n/8 In-tel-li-gence, Jul. 17, 2026. [On-line]. Avail-able: $https :
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 739--743
+Underfull \hbox (badness 10000) in paragraph at lines 736--740
 \OT1/ptm/m/n/8 / / www . industrialinfo . com / iirenergy / industry-[]news / article /
  []
 
 
-Overfull \hbox (62.4127pt too wide) in paragraph at lines 739--743
+Overfull \hbox (62.4127pt too wide) in paragraph at lines 736--740
 \OT1/ptm/m/n/8 report-[]data-[]centers-[]create-[]about-[]us63-[]billion-[]in-[]electric-[]costs-[]for-[]pjm-[]customers-[]-[]360334$ 
  []
 
