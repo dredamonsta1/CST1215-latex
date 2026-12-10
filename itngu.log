@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  9 DEC 2026 22:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  9 DEC 2026 23:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -212,23 +212,25 @@ LaTeX Warning: Citation `brynjolfsson2025genai' on page 2 undefined on input lin
 LaTeX Warning: Citation `brynjolfsson2025genai' on page 4 undefined on input line 412.
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 445.
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 445.
-[4]
-
-LaTeX Warning: Citation `monet' on page 5 undefined on input line 528.
-
-LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <8> on input line 604.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <6> on input line 604.
-[5]
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 604.
+
+LaTeX Warning: Reference `overlap' on page 4 undefined on input line 616.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 616.
+
+LaTeX Warning: Reference `coverage' on page 4 undefined on input line 616.
+
+
 Underfull \hbox (badness 1616) in paragraph at lines 624--631
 []\OT1/ptm/m/n/10 In this pa-per, we pro-posed the coverage-aware sleep
  []
 
-
+[4]
 Underfull \hbox (badness 6063) in paragraph at lines 813--816
 \OT1/ptm/m/n/8 able: $https : / / epoch . ai / publications / the-[]plunging-[]price-[]of-[]thought$ (ac-
  []
@@ -319,33 +321,41 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
-[leftcolumn badness]: 1000000 on 62.72221pt
-[rightcolumn badness]: 1000000 on 62.72221pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
+[leftcolumn badness]: 1000000 on 15.76807pt
+[rightcolumn badness]: 1000000 on 15.76807pt
 - LAST -
-Extra skip:25.64986pt
-Left:667.64986pt/0.0pt
-Right:642.0pt/0.0pt
-Split: 660.32492pt
-Output:660.32492pt
+Extra skip:19.73193pt
+Left:453.0pt/1.73193pt
+Right:435.0pt/0.0pt
+Split: 453.5pt
+Output:453.5pt
 Pageshrink: 1.0pt
-Pagestretch: 11.5pt
+Pagestretch: 3.5pt
 @colht:672.0pt
-FLUSHEND [output]: 660.32492pt
-FLUSHEND [leftcolumn badness]: 87
-FUSHEND [rightcolumn badness]: 530
-[6] (./itngu.aux)
+FLUSHEND [output]: 453.5pt
+FLUSHEND [leftcolumn badness]: 0
+FUSHEND [rightcolumn badness]: 2922
+[5] (./itngu.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -356,18 +366,18 @@ LaTeX Warning: There were undefined references.
 
  ) 
 Here is how much of TeX's memory you used:
- 2506 strings out of 467525
- 44404 string characters out of 5418982
- 523997 words of memory out of 5000000
- 31425 multiletter control sequences out of 15000+600000
+ 2492 strings out of 467525
+ 44215 string characters out of 5418982
+ 499083 words of memory out of 5000000
+ 31411 multiletter control sequences out of 15000+600000
  659579 words of font info for 96 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 60i,8n,65p,754b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on itngu.pdf (6 pages, 2511793 bytes).
+ 73i,8n,67p,737b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on itngu.pdf (5 pages, 2449627 bytes).
 PDF statistics:
- 87 PDF objects out of 1000 (max. 8388607)
- 52 compressed objects within 1 object stream
+ 59 PDF objects out of 1000 (max. 8388607)
+ 35 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  6 words of extra memory for PDF output out of 10000 (max. 10000000)
 

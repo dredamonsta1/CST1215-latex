@@ -422,467 +422,467 @@ and who ultimately pays for it, remain open questions.
 
 \section{The Proposed Sleep Scheduling Algorithm}
 
-As explained in the previous section, the two challenges of wireless sensor networks are the high deployment cost and the limited battery life. One way to solve these challenges is to deploy sensors in high density and let the sensors to sleep at certain probability. In order to cover a surveillance area, many sensors are deployed in one operation in high-density. We assume that the sensors are static,i.e., each sensor node will stay in the same location in its lifetime. We further assume that the sensors can communicate with their neighbors, exchange information about their relative locations, detect the sleep status of their neighbors, and relay alarm when an  event is detected.
+% As explained in the previous section, the two challenges of wireless sensor networks are the high deployment cost and the limited battery life. One way to solve these challenges is to deploy sensors in high density and let the sensors to sleep at certain probability. In order to cover a surveillance area, many sensors are deployed in one operation in high-density. We assume that the sensors are static,i.e., each sensor node will stay in the same location in its lifetime. We further assume that the sensors can communicate with their neighbors, exchange information about their relative locations, detect the sleep status of their neighbors, and relay alarm when an  event is detected.
 
 
 
-Since the sensors are deployed in high density, any point in the surveillance area can be covered by many sensors. An event occurring in the area can be detected simultaneously by many sensors. If the sensors are active all the time, their battery can exhaust quickly. The CS algorithm is designed to solve the following problem: how can nodes be scheduled to sleep so that the cluster can still achieve high coverage and maintain the longest possible lifetime?
+% Since the sensors are deployed in high density, any point in the surveillance area can be covered by many sensors. An event occurring in the area can be detected simultaneously by many sensors. If the sensors are active all the time, their battery can exhaust quickly. The CS algorithm is designed to solve the following problem: how can nodes be scheduled to sleep so that the cluster can still achieve high coverage and maintain the longest possible lifetime?
 
 
-\subsection{Principle of the Coverage Aware Sleep Scheduling}
+% \subsection{Principle of the Coverage Aware Sleep Scheduling}
 
-The coverage-aware sleep scheduling algorithm is based on the overlap sensing areas of neighboring nodes. If a large portion of a sensor's sensing area is covered by its neighbors, then letting this sensor go to sleep in the next cycle can extend the node's battery life, while not significantly affecting the event detection. If all sensor nodes follow the same algorithm to set their sleep probability, the overall life time of the network can be greatly increased.
+% The coverage-aware sleep scheduling algorithm is based on the overlap sensing areas of neighboring nodes. If a large portion of a sensor's sensing area is covered by its neighbors, then letting this sensor go to sleep in the next cycle can extend the node's battery life, while not significantly affecting the event detection. If all sensor nodes follow the same algorithm to set their sleep probability, the overall life time of the network can be greatly increased.
+
+% \begin{figure}[htb]
+%   \begin{center}
+%     \caption{Overlap area C(k) with neighbors}
+%     \label{fig:cass}
+%   \end{center}
+% \end{figure}
+
+
+
+% Figure \ref{fig:cass} illustrates the idea of CS. The underlying principle of the CS algorithm is that the greater the overlap of a sensor node k's sensing coverage with its neighbors, the higher the probability that a sensor node can be placed in a sleep state without affecting the overall network performance. In each cycle, the sensor node detects how many sensors are active in its neighborhood, and calculate the total area $C(k)$ in its sensing range that is covered by the active neighbor sensors. Then sensor $k$ goes to sleep in the next cycle according to a probability $p(k)$ that is proportional to $C(k)$.
+
+% \begin{equation}
+%   p(k) \sim C(k)
+%   \label{coverage}
+% \end{equation}
+
+
+% %\subsection{Difficulty of Calculating the Overlapped Area}
+
+% \begin{figure}[htb]
+%   \begin{center}
+
+%     \caption{Overlap area with one neighbor}
+%     \label{fig:overlap2}
+%   \end{center}
+% \end{figure}
+
+% The overlap area of two neighboring sensors can be calculated analytically, as shown in Figure \ref{fig:overlap2}. Suppose their sensing range is $r$, and their distance is $d$. Their overlapping area can be calculated as
+% \begin{equation}
+%   \mbox{overlap}=2r^2\arccos {\frac d {2r}} - d\sqrt{r^2-\frac {d^2} 4}
+%   \label{overlap}
+% \end{equation}
+
+% When a sensor has two neighbors, we have to analyze whether the two neighbors have a common overlap area. If they don't, we can apply Equation (\ref{overlap}) twice to find the total overlap. If they do, we have to calculate the area of the common overlap area and then subtract it from the total.
+
+% As the number of neighbors grows, the analytical calculation of the overlapped coverage area becomes extremely difficult. Even if an analytical algorithm can be found, a complicated algorithm is unlikely to fit into the small computational power of the sensors. So in the next subsection, we develop an heuristic test-point method to examine the performance of the CS algorithm.
+
+% \subsection{The Test Point Method}
+
+% To estimate the degree of overlap for a sensing area, we preset a
+% number of test-points in the sensing field according to the uniform
+% distribution. We assume that there are $n$ test points inside the
+% boundary of a cluster, denoted as $\{p_1, p_2, \ldots, p_n \}$. The
+% indicator function $I_k(i)$ represents whether an active sensor node
+% $k$ covers a point $i$, which is defined in Equation~\ref{eq1}.
+
+% \begin{equation}
+%   \label{eq1} I_{k}(i) = \left\{
+%     \begin{array}{ll}
+%       1, & \mbox{if $i \in S(k) \wedge i$ is active} \\
+%       0, & \mbox{otherwise}
+%     \end{array}
+%     \right.
+%   \end{equation}
+
+%   The overlap degree of a test point $i$, denoted as $O(i)$, is the
+%   number of active sensor nodes that cover point $i$, which can be
+%   obtained from Equation~\ref{eq2}.
+
+%   \begin{equation}
+%     \label{eq2} O(i) = \sum^{\forall k}_{i \in S(k)} I_{k}(i)
+%   \end{equation}
+
+%   For sensing node $k$ inside the cluster with cluster head $h$, the
+%   set of its test points inside $S(k)$ is denoted as $Z(k)$. The
+%   overlap degree of node $k$, denoted as $C(k)$, is defined in
+%   Equation~\ref{eq3}.
+
+%   \begin{equation}
+%     \label{eq3} C(k) = \sum^{\forall p}_{p \in Z(k)} O(p)
+%   \end{equation}
+
+
+%   The probability of node $k$ inside the cluster with cluster head $h$
+%   to be in the sleep state, $p(k)$, can be computed from $C(k)$ using
+%   Equation~\ref{eq7}.
+
+%   \begin{equation}
+%     \label{eq7} p(k) = \theta C(k)
+%   \end{equation}
+
+%   In Equation~\ref{eq7}, $\theta$ is a constant, which will be set
+%   appropriately so that the number of nodes to sleep reaches the
+%   expected level of $\beta_s$ percent. In other words, if the density
+%   of nodes in the cluster is denoted as $\rho$ and cluster head is
+%   $h$, $\theta$ can be set according to Equation~\ref{eq5}.
+
+%   \begin{equation}
+%     \label{eq5} \theta = \frac{\beta_{s} \rho \pi R^2}{\sum_{k \in
+%     Z(h)}C(k)}
+%   \end{equation}
+
+%   According to \cite{monet}, the Euclidean distance between two points
+%   $i$ and $j$ is $D(i, j)$, the average packet transmission rate per
+%   second for a sensor node sending data to the cluster head is
+%   $\lambda$, the constant on energy consumption due to transmission of
+%   each packet is $\kappa_1$, the idle/receive energy consumption per
+%   second is $\kappa_2$, the minimum transmission range for the minimum
+%   allowable transmission energy is $x_{min}$, and the path loss
+%   exponent is $\gamma$, the average energy consumption per second of
+%   active node $x$ for sensing and data communications can be obtained
+%   from Equation~\ref{eq8}.
+
+%   \begin{equation}
+%     \label{eq8} E_{active}(x) = \lambda \kappa_{1} [max(x_{min},D(x,
+%     h))]^{\gamma} + \kappa_{2}
+%   \end{equation}
+
+
+%   \section{Simulation Results}
+
+%   %\subsection{Simulation settings for all three algorithms}
+%   %add a table here
+%   \subsection{Simulation Settings}
+%   We use Matlab to implement CS, RS and DS algorithms. The default
+%   values used are as follows: $R = 100$ meters, minimum transmission
+%   range for each sensor = $5$ meters, $\gamma = 2$, average total
+%   number of nodes is set to be 500, $k_1 = 0.000001J$, $k_2 = 0.1$
+%   J/sec, $\lambda = 100$ frame/sec. For DS scheme, $\alpha$ is set to
+%   be $1.0$.
+
+%   \subsection{Impact of $\beta_{s}$ on Coverage}
+
+%   In Figure~\ref{fig:coverage}, the percentage of $\beta_{s}$ is set
+%   as $5$, $10$, $15$, $20$, $25$, $30$, $35$, and $40$.  It is evident
+%   that the coverage of a cluster achieved by all three algorithms
+%   degrades as the percentage of sensor nodes in the sleep state
+%   increases. Figure~\ref{fig:coverage} reveals that the CS algorithm
+%   not only achieves the best performance in terms of coverage but also
+%   has a lower tendency to suffer from decreased coverage with
+%   increasing number of nodes in a sleep state. This is because the
+%   sensing area of the CS algorithm takes into account overlapping
+%   coverage among nodes, and so performance suffers less in terms of
+%   coverage.
+%   \begin{figure}[htb]
+%     \begin{center}
+
+%       \caption{Coverage for RS, DS, and CS Algorithms}
+%       \label{fig:coverage}
+%     \end{center}
+%   \end{figure}
+
+
+% \subsection{Impact of $\beta_{s}$ on Network Lifetime}
+
+% In Figure \ref{fig:lifetime5same}, each node was assigned an initial
+% energy of $10^6 J$. The percentage of $\beta_{s}$ is set as $5$,
+% $10$, $15$, $20$, $25$, $30$, $35$, and $40$.
+% Figure~\ref{fig:lifetime5same} sets $\beta_{d} = 0.5$. From
+% Figure~\ref{fig:lifetime5same}, with the increase of $\beta_{d}$,
+% and when there are less than $25\%$ of nodes in the sleep state, all
+% three algorithms achieve almost the same lifetime. If fewer than
+% $25\%$ of nodes are sleeping, and when the value of $\beta_{d}$ is
+% large, there is no significant difference between the three
+% algorithms in terms of lifetime.
+
+%\begin{figure}[htb]
+%\begin{center}
+%    \includegraphics[scale=.58]{fig/lifetime2same.eps}
+%    \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.2}
+%\label{fig:lifetime2same}
+%\end{center}
+%\end{figure}
+
 
 \begin{figure}[htb]
   \begin{center}
-    \caption{Overlap area C(k) with neighbors}
-    \label{fig:cass}
+
+    \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.5}
+    \label{fig:lifetime5same}
   \end{center}
 \end{figure}
 
 
 
-Figure \ref{fig:cass} illustrates the idea of CS. The underlying principle of the CS algorithm is that the greater the overlap of a sensor node k's sensing coverage with its neighbors, the higher the probability that a sensor node can be placed in a sleep state without affecting the overall network performance. In each cycle, the sensor node detects how many sensors are active in its neighborhood, and calculate the total area $C(k)$ in its sensing range that is covered by the active neighbor sensors. Then sensor $k$ goes to sleep in the next cycle according to a probability $p(k)$ that is proportional to $C(k)$.
-
-\begin{equation}
-  p(k) \sim C(k)
-  \label{coverage}
-\end{equation}
-
-
-%\subsection{Difficulty of Calculating the Overlapped Area}
-
-\begin{figure}[htb]
-  \begin{center}
-
-    \caption{Overlap area with one neighbor}
-    \label{fig:overlap2}
-  \end{center}
-\end{figure}
-
-The overlap area of two neighboring sensors can be calculated analytically, as shown in Figure \ref{fig:overlap2}. Suppose their sensing range is $r$, and their distance is $d$. Their overlapping area can be calculated as
-\begin{equation}
-  \mbox{overlap}=2r^2\arccos {\frac d {2r}} - d\sqrt{r^2-\frac {d^2} 4}
-  \label{overlap}
-\end{equation}
-
-When a sensor has two neighbors, we have to analyze whether the two neighbors have a common overlap area. If they don't, we can apply Equation (\ref{overlap}) twice to find the total overlap. If they do, we have to calculate the area of the common overlap area and then subtract it from the total.
-
-As the number of neighbors grows, the analytical calculation of the overlapped coverage area becomes extremely difficult. Even if an analytical algorithm can be found, a complicated algorithm is unlikely to fit into the small computational power of the sensors. So in the next subsection, we develop an heuristic test-point method to examine the performance of the CS algorithm.
-
-\subsection{The Test Point Method}
-
-To estimate the degree of overlap for a sensing area, we preset a
-number of test-points in the sensing field according to the uniform
-distribution. We assume that there are $n$ test points inside the
-boundary of a cluster, denoted as $\{p_1, p_2, \ldots, p_n \}$. The
-indicator function $I_k(i)$ represents whether an active sensor node
-$k$ covers a point $i$, which is defined in Equation~\ref{eq1}.
-
-\begin{equation}
-  \label{eq1} I_{k}(i) = \left\{
-    \begin{array}{ll}
-      1, & \mbox{if $i \in S(k) \wedge i$ is active} \\
-      0, & \mbox{otherwise}
-    \end{array}
-    \right.
-  \end{equation}
-
-  The overlap degree of a test point $i$, denoted as $O(i)$, is the
-  number of active sensor nodes that cover point $i$, which can be
-  obtained from Equation~\ref{eq2}.
-
-  \begin{equation}
-    \label{eq2} O(i) = \sum^{\forall k}_{i \in S(k)} I_{k}(i)
-  \end{equation}
-
-  For sensing node $k$ inside the cluster with cluster head $h$, the
-  set of its test points inside $S(k)$ is denoted as $Z(k)$. The
-  overlap degree of node $k$, denoted as $C(k)$, is defined in
-  Equation~\ref{eq3}.
-
-  \begin{equation}
-    \label{eq3} C(k) = \sum^{\forall p}_{p \in Z(k)} O(p)
-  \end{equation}
-
-
-  The probability of node $k$ inside the cluster with cluster head $h$
-  to be in the sleep state, $p(k)$, can be computed from $C(k)$ using
-  Equation~\ref{eq7}.
-
-  \begin{equation}
-    \label{eq7} p(k) = \theta C(k)
-  \end{equation}
-
-  In Equation~\ref{eq7}, $\theta$ is a constant, which will be set
-  appropriately so that the number of nodes to sleep reaches the
-  expected level of $\beta_s$ percent. In other words, if the density
-  of nodes in the cluster is denoted as $\rho$ and cluster head is
-  $h$, $\theta$ can be set according to Equation~\ref{eq5}.
 
-  \begin{equation}
-    \label{eq5} \theta = \frac{\beta_{s} \rho \pi R^2}{\sum_{k \in
-    Z(h)}C(k)}
-  \end{equation}
+\section{A Distributed Method}
+
+The simulation results in the previous section indicate that the CS algorithm is effective in extending the lifetime of the wireless sensor network while maintaining a high level of coverage. The heuristic test-point algorithm, although a convenient way to simulate the coverage-aware sleep scheduling algorithm, requires centralized knowledge of all locations of the sensors and their sleep status. So in real deployment, it cannot be used by the sensors to calculate the coverage area and then to determine the sleep probability.
+
+In real deployment, the sensors need a distributed algorithm that is based on only local knowledge of immediate neighbors. Instead of using calculating the exact overlapped coverage area using complicated analytical method, we propose to use an approximate method of the CS algorithm: the sum of overlaps method.  At each cycle, a sensor calculates the overlap area with each of its neighbors using Equation (\ref{overlap}), and uses the sum of overlaps with all neighbors as an approximation of the coverage area $C(k)$ in Equation (\ref{coverage}).
+
+
+%Simulations show this distributed method is also effective in extending network lifetime while maintaining a high-level coverage.
+
+
+
+\section{Conclusions}
+In this paper, we proposed the coverage-aware sleep scheduling (CS)
+algorithm to improve coverage for the cluster with no adverse effect
+on lifetime. The simulations revealed that the CS algorithm
+maintained higher coverage than either the RS or DS schemes, while
+guaranteeing the same lifetime for the cluster. The CS algorithm
+thus improves the overall performance of the cluster-based sensor
+networks.
+
+
+
+\begin{thebibliography}{99}
+
+  % KEEP
+
+  \bibitem{patterson2021carbon}
+  D. Patterson \textit{et al.}, ``Carbon emissions and large neural
+  network training,'' arXiv:2104.10350, 2021.
+
+  % KEEP
+  \bibitem{iea2025energy}
+  International Energy Agency, ``Energy and AI,'' IEA, Paris, France,
+  2025. [Online]. Available: \url{https://www.iea.org/reports/energy-and-ai}
+
+  % KEEP
+  \bibitem{fernald1999}
+  J. G. Fernald, ``Roads to prosperity? Assessing the link between
+  public capital and productivity,'' \textit{American Economic Review},
+  vol. 89, no. 3, pp. 619--638, Jun. 1999.
+
+  % KEEP
+  \bibitem{frame2026}
+  J. Frame, A. C. Amanambu, E. Courchesne, J. Rapp, A. Olaseinde, and
+  S. Jones, ``AI infrastructure superhighway,'' SSRN Working Paper
+  No.~6584699, May 2026.
+
+  % KEEP
+  \bibitem{oecd2023}
+  A. Milanez, ``The impact of AI on the workplace: Evidence from OECD
+  case studies of AI implementation,'' OECD Social, Employment and
+  Migration Working Papers, no. 289, OECD Publishing, Paris, 2023.
+
+  % KEEP
+  \bibitem{brynjolfsson2025canaries}
+  E. Brynjolfsson, B. Chandar, and R. Chen, ``Canaries in the coal mine?
+  Six facts about the recent employment effects of artificial
+  intelligence,'' Stanford Digital Economy Lab, Nov. 2025. [Online].
+  Available:
+  \url{https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/}
+
+
+  \bibitem{zhu2026}
+  @misc{zhu2026,
+    author        = {Zhu, Quanyan},
+    title         = {{AI} Tokenomics: The Economics of Tokens, Computation,
+    and Pricing in Foundation Models},
+    year          = {2026},
+    eprint        = {2606.24616},
+    archivePrefix = {arXiv},
+    primaryClass  = {cs.AI},
+    url           = {https://arxiv.org/abs/2606.24616}
+  }
+
+  \bibitem{plumb2026}
+  @misc{plumb2026,
+    author       = {Plumb, T.},
+    title        = {{AI} Coding Token Costs Are on Track to Rival Human Payroll},
+    howpublished = {CIO},
+    year         = {2026},
+    month        = jun,
+    day          = {24},
+    url          = {https://www.cio.com/article/4189149/ai-coding-token-costs-are-on-track-to-rival-human-payroll.html}
+  }
 
-  According to \cite{monet}, the Euclidean distance between two points
-  $i$ and $j$ is $D(i, j)$, the average packet transmission rate per
-  second for a sensor node sending data to the cluster head is
-  $\lambda$, the constant on energy consumption due to transmission of
-  each packet is $\kappa_1$, the idle/receive energy consumption per
-  second is $\kappa_2$, the minimum transmission range for the minimum
-  allowable transmission energy is $x_{min}$, and the path loss
-  exponent is $\gamma$, the average energy consumption per second of
-  active node $x$ for sensing and data communications can be obtained
-  from Equation~\ref{eq8}.
+  \bibitem{lagrandeur2026}
+  @incollection{lagrandeur2026,
+    author    = {LaGrandeur, Kevin},
+    title     = {{AI} Data Centers' Use of Natural Resources},
+    booktitle = {{AI} and Ethics Handbook},
+    publisher = {Springer},
+    address   = {Cham},
+    year      = {2026},
+    pages     = {383--400},
+    % doi       = {10.1007/978-3-032-12201-8_20}
+  }
 
-  \begin{equation}
-    \label{eq8} E_{active}(x) = \lambda \kappa_{1} [max(x_{min},D(x,
-    h))]^{\gamma} + \kappa_{2}
-  \end{equation}
+  \bibitem{lemes2025}
+  @incollection{lemes2025,
+    author    = {Leme{\v{s}}, Samir},
+    title     = {Evaluating the Environmental Impact of {AI} and
+    Information Technologies},
+    booktitle = {Special Editions {ANUBIH}},
+    volume    = {CCXX},
+    number    = {24},
+    pages     = {169--184},
+    publisher = {Academy of Sciences and Arts of Bosnia and Herzegovina},
+    address   = {Sarajevo},
+    year      = {2025}
+  }
 
 
-  \section{Simulation Results}
 
-  %\subsection{Simulation settings for all three algorithms}
-  %add a table here
-  \subsection{Simulation Settings}
-  We use Matlab to implement CS, RS and DS algorithms. The default
-  values used are as follows: $R = 100$ meters, minimum transmission
-  range for each sensor = $5$ meters, $\gamma = 2$, average total
-  number of nodes is set to be 500, $k_1 = 0.000001J$, $k_2 = 0.1$
-  J/sec, $\lambda = 100$ frame/sec. For DS scheme, $\alpha$ is set to
-  be $1.0$.
+  % REMOVE
+  \bibitem{survey}
+  I. F. Akyildiz, W. Su, Y. Sankarasubramaniam, and E. Cayirci,
+  ``Wireless Sensor Networks: A Survey,'' {\it Computer Networks},
+  vol. 38, no. 4, pp. 393--422, Mar. 2002.
 
-  \subsection{Impact of $\beta_{s}$ on Coverage}
+  % REMOVE
+  \bibitem{zigbee}
+  ``IEEE 802.15. 4, ZigBee standard,''
+  http://www.zigbee.org/en/index.asp, 2004.
 
-  In Figure~\ref{fig:coverage}, the percentage of $\beta_{s}$ is set
-  as $5$, $10$, $15$, $20$, $25$, $30$, $35$, and $40$.  It is evident
-  that the coverage of a cluster achieved by all three algorithms
-  degrades as the percentage of sensor nodes in the sleep state
-  increases. Figure~\ref{fig:coverage} reveals that the CS algorithm
-  not only achieves the best performance in terms of coverage but also
-  has a lower tendency to suffer from decreased coverage with
-  increasing number of nodes in a sleep state. This is because the
-  sensing area of the CS algorithm takes into account overlapping
-  coverage among nodes, and so performance suffers less in terms of
-  coverage.
-  \begin{figure}[htb]
-    \begin{center}
+  % REMOVE
+  \bibitem{cluster}
+  O. Younis, S. Fahmy, ``HEED: a hybrid, energy-efficient, distributed
+  clustering approach for ad hoc sensor networks,'' {\it IEEE Trans.
+  Mobile Computing}, vol. 3, no. 4, pp. 366--379, Dec. 2004.
 
-      \caption{Coverage for RS, DS, and CS Algorithms}
-      \label{fig:coverage}
-    \end{center}
-  \end{figure}
 
 
-  % \subsection{Impact of $\beta_{s}$ on Network Lifetime}
+  \bibitem{lecun2015deep}
+  Y. LeCun, Y. Bengio, and G. Hinton, ``Deep learning,'' \textit{Nature},
+  vol. 521, no. 7553, pp. 436--444, 2015, doi: 10.1038/nature14539.
 
-  % In Figure \ref{fig:lifetime5same}, each node was assigned an initial
-  % energy of $10^6 J$. The percentage of $\beta_{s}$ is set as $5$,
-  % $10$, $15$, $20$, $25$, $30$, $35$, and $40$.
-  % Figure~\ref{fig:lifetime5same} sets $\beta_{d} = 0.5$. From
-  % Figure~\ref{fig:lifetime5same}, with the increase of $\beta_{d}$,
-  % and when there are less than $25\%$ of nodes in the sleep state, all
-  % three algorithms achieve almost the same lifetime. If fewer than
-  % $25\%$ of nodes are sleeping, and when the value of $\beta_{d}$ is
-  % large, there is no significant difference between the three
-  % algorithms in terms of lifetime.
-
-  %\begin{figure}[htb]
-  %\begin{center}
-  %    \includegraphics[scale=.58]{fig/lifetime2same.eps}
-  %    \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.2}
-  %\label{fig:lifetime2same}
-  %\end{center}
-  %\end{figure}
-
-
-  \begin{figure}[htb]
-    \begin{center}
-
-      \caption{Impact of $\beta_{s}$ on lifetime, $\beta_{d}$=0.5}
-      \label{fig:lifetime5same}
-    \end{center}
-  \end{figure}
-
-
-
-
-  \section{A Distributed Method}
-
-  The simulation results in the previous section indicate that the CS algorithm is effective in extending the lifetime of the wireless sensor network while maintaining a high level of coverage. The heuristic test-point algorithm, although a convenient way to simulate the coverage-aware sleep scheduling algorithm, requires centralized knowledge of all locations of the sensors and their sleep status. So in real deployment, it cannot be used by the sensors to calculate the coverage area and then to determine the sleep probability.
-
-  In real deployment, the sensors need a distributed algorithm that is based on only local knowledge of immediate neighbors. Instead of using calculating the exact overlapped coverage area using complicated analytical method, we propose to use an approximate method of the CS algorithm: the sum of overlaps method.  At each cycle, a sensor calculates the overlap area with each of its neighbors using Equation (\ref{overlap}), and uses the sum of overlaps with all neighbors as an approximation of the coverage area $C(k)$ in Equation (\ref{coverage}).
-
-
-  %Simulations show this distributed method is also effective in extending network lifetime while maintaining a high-level coverage.
-
-
-
-  \section{Conclusions}
-  In this paper, we proposed the coverage-aware sleep scheduling (CS)
-  algorithm to improve coverage for the cluster with no adverse effect
-  on lifetime. The simulations revealed that the CS algorithm
-  maintained higher coverage than either the RS or DS schemes, while
-  guaranteeing the same lifetime for the cluster. The CS algorithm
-  thus improves the overall performance of the cluster-based sensor
-  networks.
-
-
-
-  \begin{thebibliography}{99}
-
-    % KEEP
-
-    \bibitem{patterson2021carbon}
-    D. Patterson \textit{et al.}, ``Carbon emissions and large neural
-    network training,'' arXiv:2104.10350, 2021.
-
-    % KEEP
-    \bibitem{iea2025energy}
-    International Energy Agency, ``Energy and AI,'' IEA, Paris, France,
-    2025. [Online]. Available: \url{https://www.iea.org/reports/energy-and-ai}
-
-    % KEEP
-    \bibitem{fernald1999}
-    J. G. Fernald, ``Roads to prosperity? Assessing the link between
-    public capital and productivity,'' \textit{American Economic Review},
-    vol. 89, no. 3, pp. 619--638, Jun. 1999.
-
-    % KEEP
-    \bibitem{frame2026}
-    J. Frame, A. C. Amanambu, E. Courchesne, J. Rapp, A. Olaseinde, and
-    S. Jones, ``AI infrastructure superhighway,'' SSRN Working Paper
-    No.~6584699, May 2026.
-
-    % KEEP
-    \bibitem{oecd2023}
-    A. Milanez, ``The impact of AI on the workplace: Evidence from OECD
-    case studies of AI implementation,'' OECD Social, Employment and
-    Migration Working Papers, no. 289, OECD Publishing, Paris, 2023.
-
-    % KEEP
-    \bibitem{brynjolfsson2025canaries}
-    E. Brynjolfsson, B. Chandar, and R. Chen, ``Canaries in the coal mine?
-    Six facts about the recent employment effects of artificial
-    intelligence,'' Stanford Digital Economy Lab, Nov. 2025. [Online].
-    Available:
-    \url{https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/}
-
-
-    \bibitem{zhu2026}
-    @misc{zhu2026,
-      author        = {Zhu, Quanyan},
-      title         = {{AI} Tokenomics: The Economics of Tokens, Computation,
-      and Pricing in Foundation Models},
-      year          = {2026},
-      eprint        = {2606.24616},
-      archivePrefix = {arXiv},
-      primaryClass  = {cs.AI},
-      url           = {https://arxiv.org/abs/2606.24616}
-    }
-
-    \bibitem{plumb2026}
-    @misc{plumb2026,
-      author       = {Plumb, T.},
-      title        = {{AI} Coding Token Costs Are on Track to Rival Human Payroll},
-      howpublished = {CIO},
-      year         = {2026},
-      month        = jun,
-      day          = {24},
-      url          = {https://www.cio.com/article/4189149/ai-coding-token-costs-are-on-track-to-rival-human-payroll.html}
-    }
-
-    \bibitem{lagrandeur2026}
-    @incollection{lagrandeur2026,
-      author    = {LaGrandeur, Kevin},
-      title     = {{AI} Data Centers' Use of Natural Resources},
-      booktitle = {{AI} and Ethics Handbook},
-      publisher = {Springer},
-      address   = {Cham},
-      year      = {2026},
-      pages     = {383--400},
-      % doi       = {10.1007/978-3-032-12201-8_20}
-    }
 
-    \bibitem{lemes2025}
-    @incollection{lemes2025,
-      author    = {Leme{\v{s}}, Samir},
-      title     = {Evaluating the Environmental Impact of {AI} and
-      Information Technologies},
-      booktitle = {Special Editions {ANUBIH}},
-      volume    = {CCXX},
-      number    = {24},
-      pages     = {169--184},
-      publisher = {Academy of Sciences and Arts of Bosnia and Herzegovina},
-      address   = {Sarajevo},
-      year      = {2025}
-    }
-
-
-
-    % REMOVE
-    \bibitem{survey}
-    I. F. Akyildiz, W. Su, Y. Sankarasubramaniam, and E. Cayirci,
-    ``Wireless Sensor Networks: A Survey,'' {\it Computer Networks},
-    vol. 38, no. 4, pp. 393--422, Mar. 2002.
-
-    % REMOVE
-    \bibitem{zigbee}
-    ``IEEE 802.15. 4, ZigBee standard,''
-    http://www.zigbee.org/en/index.asp, 2004.
-
-    % REMOVE
-    \bibitem{cluster}
-    O. Younis, S. Fahmy, ``HEED: a hybrid, energy-efficient, distributed
-    clustering approach for ad hoc sensor networks,'' {\it IEEE Trans.
-    Mobile Computing}, vol. 3, no. 4, pp. 366--379, Dec. 2004.
-
-
-
-    \bibitem{lecun2015deep}
-    Y. LeCun, Y. Bengio, and G. Hinton, ``Deep learning,'' \textit{Nature},
-    vol. 521, no. 7553, pp. 436--444, 2015, doi: 10.1038/nature14539.
-
-
-    \bibitem{noy2023experimental}
-    S. Noy and W. Zhang, ``Experimental evidence on the productivity effects
-    of generative artificial intelligence,'' \textit{Science}, vol. 381,
-    no. 6654, pp. 187--192, 2023, doi: 10.1126/science.adh2586.
-
-
-    \bibitem{eloundou2024gpts}
-    T. Eloundou, S. Manning, P. Mishkin, and D. Rock, ``GPTs are GPTs: Labor
-    market impact potential of LLMs,'' \textit{Science}, vol. 384, no. 6702,
-    pp. 1306--1308, 2024, doi: 10.1126/science.adj0998.
-
-
-    \bibitem{sennrich2016neural}
-    R. Sennrich, B. Haddow, and A. Birch, ``Neural machine translation of rare
-    words with subword units,'' in \textit{Proc. 54th Annu. Meeting Assoc.
-    Comput. Linguistics (ACL)}, 2016, pp. 1715--1725,
-    doi: 10.18653/v1/P16-1162.
-
-
-    \bibitem{hoffmann2022training}
-    J. Hoffmann \textit{et al.}, ``Training compute-optimal large language
-    models,'' in \textit{Advances in Neural Information Processing Systems},
-    vol. 35, 2022, pp. 30016--30030.
-
+  \bibitem{noy2023experimental}
+  S. Noy and W. Zhang, ``Experimental evidence on the productivity effects
+  of generative artificial intelligence,'' \textit{Science}, vol. 381,
+  no. 6654, pp. 187--192, 2023, doi: 10.1126/science.adh2586.
 
-    \bibitem{strubell2019energy}
-    E. Strubell, A. Ganesh, and A. McCallum, ``Energy and policy
-    considerations for deep learning in NLP,'' in \textit{Proc. 57th Annu.
-    Meeting Assoc. Comput. Linguistics (ACL)}, 2019, pp. 3645--3650,
-    doi: 10.18653/v1/P19-1355.
-
-
-    \bibitem{patterson2022carbon}
-    D. Patterson \textit{et al.}, ``The carbon footprint of machine learning
-    training will plateau, then shrink,'' \textit{Computer}, vol. 55, no. 7,
-    pp. 18--28, 2022, doi: 10.1109/MC.2022.3148714.
-
-
-    \bibitem{masanet2020recalibrating}
-    E. Masanet, A. Shehabi, N. Lei, S. Smith, and J. Koomey, ``Recalibrating
-    global data center energy-use estimates,'' \textit{Science}, vol. 367,
-    no. 6481, pp. 984--986, 2020, doi: 10.1126/science.aba3758.
 
+  \bibitem{eloundou2024gpts}
+  T. Eloundou, S. Manning, P. Mishkin, and D. Rock, ``GPTs are GPTs: Labor
+  market impact potential of LLMs,'' \textit{Science}, vol. 384, no. 6702,
+  pp. 1306--1308, 2024, doi: 10.1126/science.adj0998.
 
-    \bibitem{mytton2021data}
-    D. Mytton, ``Data centre water consumption,'' \textit{npj Clean Water},
-    vol. 4, art. no. 11, 2021, doi: 10.1038/s41545-021-00101-w.
 
+  \bibitem{sennrich2016neural}
+  R. Sennrich, B. Haddow, and A. Birch, ``Neural machine translation of rare
+  words with subword units,'' in \textit{Proc. 54th Annu. Meeting Assoc.
+  Comput. Linguistics (ACL)}, 2016, pp. 1715--1725,
+  doi: 10.18653/v1/P16-1162.
 
-    \bibitem{wang2024ewaste}
-    P. Wang, L.-Y. Zhang, A. Tzachor, and W.-Q. Chen, ``E-waste challenges of
-    generative artificial intelligence,'' \textit{Nature Computational
-    Science}, vol. 4, pp. 818--823, 2024, doi: 10.1038/s43588-024-00712-6.
 
+  \bibitem{hoffmann2022training}
+  J. Hoffmann \textit{et al.}, ``Training compute-optimal large language
+  models,'' in \textit{Advances in Neural Information Processing Systems},
+  vol. 35, 2022, pp. 30016--30030.
 
-    % ---------- Economics section (add after brynjolfsson2025canaries,
-    % ---------- in this order) ----------
 
-    \bibitem{appenzeller2024llmflation}
-    G. Appenzeller, ``Welcome to LLMflation -- LLM inference cost is going
-    down fast,'' Andreessen Horowitz, Nov. 12, 2024. [Online]. Available:
-    \url{https://a16z.com/llmflation-llm-inference-cost/}
+  \bibitem{strubell2019energy}
+  E. Strubell, A. Ganesh, and A. McCallum, ``Energy and policy
+  considerations for deep learning in NLP,'' in \textit{Proc. 57th Annu.
+  Meeting Assoc. Comput. Linguistics (ACL)}, 2019, pp. 3645--3650,
+  doi: 10.18653/v1/P19-1355.
 
-    \bibitem{epoch2026plunging}
-    Epoch AI, ``The plunging price of thought,'' Epoch AI. [Online].
-    Available: \url{https://epoch.ai/publications/the-plunging-price-of-thought}
-    (accessed Dec. 3, 2026).
 
-    \bibitem{openrouter2026jevons}
-    OpenRouter, ``Is Jevons paradox holding?'' OpenRouter Blog, 2026.
-    [Online]. Available:
-    \url{https://openrouter.ai/blog/insights/is-jevons-paradox-holding}
-    (accessed Dec. 3, 2026).
+  \bibitem{patterson2022carbon}
+  D. Patterson \textit{et al.}, ``The carbon footprint of machine learning
+  training will plateau, then shrink,'' \textit{Computer}, vol. 55, no. 7,
+  pp. 18--28, 2022, doi: 10.1109/MC.2022.3148714.
 
-    \bibitem{chen2026reversal}
-    L. Chen, C. Zhang, Y. He, I. Stoica, M. Zaharia, and J. Zou, ``The price
-    reversal phenomenon: When cheaper reasoning models end up costing
-    more,'' arXiv:2603.23971, Mar. 2026.
 
-    \bibitem{yahoo2026capex}
-    Yahoo Finance, ``Meta, Microsoft, Amazon, and Alphabet are about to
-    spend a shocking amount of money to dominate the AI era,'' 2026.
-    [Online]. Available:
-    \url{https://finance.yahoo.com/sectors/technology/article/meta-microsoft-amazon-and-alphabet-are-about-to-spend-a-shocking-amount-of-money-to-dominate-the-ai-era-115359575.html}
+  \bibitem{masanet2020recalibrating}
+  E. Masanet, A. Shehabi, N. Lei, S. Smith, and J. Koomey, ``Recalibrating
+  global data center energy-use estimates,'' \textit{Science}, vol. 367,
+  no. 6481, pp. 984--986, 2020, doi: 10.1126/science.aba3758.
 
-    \bibitem{investing2026gw}
-    Investing.com, ``How much does a GW of data center capacity actually
-    cost?'' [Online]. Available:
-    \url{https://www.investing.com/news/stock-market-news/how-much-does-a-gw-of-data-center-capacity-actually-cost-4314046}
-    (accessed Dec. 3, 2026).
 
-    \bibitem{ieefa2025pjm}
-    Institute for Energy Economics and Financial Analysis, ``Projected data
-    center growth spurs PJM capacity prices by factor of 10,'' IEEFA, 2025.
-    [Online]. Available:
-    \url{https://ieefa.org/resources/projected-data-center-growth-spurs-pjm-capacity-prices-factor-10}
+  \bibitem{mytton2021data}
+  D. Mytton, ``Data centre water consumption,'' \textit{npj Clean Water},
+  vol. 4, art. no. 11, 2021, doi: 10.1038/s41545-021-00101-w.
 
-    \bibitem{egan2026pjm}
-    J. Egan, ``Report: Data centers create about US\$6.3 billion in electric
-    costs for PJM customers,'' IIR News Intelligence, Jul. 17, 2026.
-    [Online]. Available:
-    \url{https://www.industrialinfo.com/iirenergy/industry-news/article/report-data-centers-create-about-us63-billion-in-electric-costs-for-pjm-customers--360334}
 
-    \bibitem{challapally2025genai}
-    A. Challapally, C. Pease, R. Raskar, and P. Chari, ``The GenAI divide:
-    State of AI in business 2025,'' MIT NANDA, Jul. 2025.
+  \bibitem{wang2024ewaste}
+  P. Wang, L.-Y. Zhang, A. Tzachor, and W.-Q. Chen, ``E-waste challenges of
+  generative artificial intelligence,'' \textit{Nature Computational
+  Science}, vol. 4, pp. 818--823, 2024, doi: 10.1038/s43588-024-00712-6.
 
 
+  % ---------- Economics section (add after brynjolfsson2025canaries,
+  % ---------- in this order) ----------
 
+  \bibitem{appenzeller2024llmflation}
+  G. Appenzeller, ``Welcome to LLMflation -- LLM inference cost is going
+  down fast,'' Andreessen Horowitz, Nov. 12, 2024. [Online]. Available:
+  \url{https://a16z.com/llmflation-llm-inference-cost/}
 
-    % % REMOVE
-    % \bibitem{Rai}
-    % V. Rai and R. N. Mahapatra, ``Lifetime Modeling of a Sensor
-    % Network,'' {\it Proc. Conf. Design, Automation and Test in Europe},
-    % vol. 1, pp.202--203, Mar.2005.
+  \bibitem{epoch2026plunging}
+  Epoch AI, ``The plunging price of thought,'' Epoch AI. [Online].
+  Available: \url{https://epoch.ai/publications/the-plunging-price-of-thought}
+  (accessed Dec. 3, 2026).
 
+  \bibitem{openrouter2026jevons}
+  OpenRouter, ``Is Jevons paradox holding?'' OpenRouter Blog, 2026.
+  [Online]. Available:
+  \url{https://openrouter.ai/blog/insights/is-jevons-paradox-holding}
+  (accessed Dec. 3, 2026).
 
-    % % REMOVE
-    % \bibitem{Me2}
-    % S. Meguerdichian, F. Koushanfar, M. Potkonjak, and M. B. Srivastava,
-    % ``Coverage Problems in Wireless Ad-hoc Sensor Networks,'' {\it The
-    % 20th Conf. Computer Comm.}, pp. 1380--1387, 2001.
+  \bibitem{chen2026reversal}
+  L. Chen, C. Zhang, Y. He, I. Stoica, M. Zaharia, and J. Zou, ``The price
+  reversal phenomenon: When cheaper reasoning models end up costing
+  more,'' arXiv:2603.23971, Mar. 2026.
 
+  \bibitem{yahoo2026capex}
+  Yahoo Finance, ``Meta, Microsoft, Amazon, and Alphabet are about to
+  spend a shocking amount of money to dominate the AI era,'' 2026.
+  [Online]. Available:
+  \url{https://finance.yahoo.com/sectors/technology/article/meta-microsoft-amazon-and-alphabet-are-about-to-spend-a-shocking-amount-of-money-to-dominate-the-ai-era-115359575.html}
 
+  \bibitem{investing2026gw}
+  Investing.com, ``How much does a GW of data center capacity actually
+  cost?'' [Online]. Available:
+  \url{https://www.investing.com/news/stock-market-news/how-much-does-a-gw-of-data-center-capacity-actually-cost-4314046}
+  (accessed Dec. 3, 2026).
 
-    % % REMOVE
-    % \bibitem{NA}
-    % N. Ahmed, S. S. Kanhere, S. Jha, ``Probabilistic Coverage in
-    % Wireless Sensor Networks,'' {\it Proc.  IEEE Conf. Local Computer
-    % Networks 30th Anniversary}, 2005.
-    % % REMOVE
-    % \bibitem{To}
-    % B. Liu, D. Towsley, ``On the Coverage and Detectability of Wireless
-    % Sensor Networks,'' {\it Proc. of WiOpt'03: Modeling and Optimization
-    % in Mobile, Ad Hoc and Wireless Networks}, 2003.
+  \bibitem{ieefa2025pjm}
+  Institute for Energy Economics and Financial Analysis, ``Projected data
+  center growth spurs PJM capacity prices by factor of 10,'' IEEFA, 2025.
+  [Online]. Available:
+  \url{https://ieefa.org/resources/projected-data-center-growth-spurs-pjm-capacity-prices-factor-10}
 
+  \bibitem{egan2026pjm}
+  J. Egan, ``Report: Data centers create about US\$6.3 billion in electric
+  costs for PJM customers,'' IIR News Intelligence, Jul. 17, 2026.
+  [Online]. Available:
+  \url{https://www.industrialinfo.com/iirenergy/industry-news/article/report-data-centers-create-about-us63-billion-in-electric-costs-for-pjm-customers--360334}
 
+  \bibitem{challapally2025genai}
+  A. Challapally, C. Pease, R. Raskar, and P. Chari, ``The GenAI divide:
+  State of AI in business 2025,'' MIT NANDA, Jul. 2025.
 
-  \end{thebibliography}
-  \end{document}
+
+
+
+  % % REMOVE
+  % \bibitem{Rai}
+  % V. Rai and R. N. Mahapatra, ``Lifetime Modeling of a Sensor
+  % Network,'' {\it Proc. Conf. Design, Automation and Test in Europe},
+  % vol. 1, pp.202--203, Mar.2005.
+
+
+  % % REMOVE
+  % \bibitem{Me2}
+  % S. Meguerdichian, F. Koushanfar, M. Potkonjak, and M. B. Srivastava,
+  % ``Coverage Problems in Wireless Ad-hoc Sensor Networks,'' {\it The
+  % 20th Conf. Computer Comm.}, pp. 1380--1387, 2001.
+
+
+
+  % % REMOVE
+  % \bibitem{NA}
+  % N. Ahmed, S. S. Kanhere, S. Jha, ``Probabilistic Coverage in
+  % Wireless Sensor Networks,'' {\it Proc.  IEEE Conf. Local Computer
+  % Networks 30th Anniversary}, 2005.
+  % % REMOVE
+  % \bibitem{To}
+  % B. Liu, D. Towsley, ``On the Coverage and Detectability of Wireless
+  % Sensor Networks,'' {\it Proc. of WiOpt'03: Modeling and Optimization
+  % in Mobile, Ad Hoc and Wireless Networks}, 2003.
+
+
+
+\end{thebibliography}
+\end{document}
