@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 23:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 23:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -158,20 +158,20 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 ) (./itngu.aux)
 \openout1 = `itngu.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 10.
-LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 805.
+LaTeX Font Info:    ... okay on input line 805.
 
 -- Lines per column: 56 (exact).
 (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -196,22 +196,27 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 <AIDataCenter.png, id=1, 626.34pt x 416.55624pt>
 File: AIDataCenter.png Graphic file (type png)
 <use AIDataCenter.png>
-Package pdftex.def Info: AIDataCenter.png  used on input line 50.
+Package pdftex.def Info: AIDataCenter.png  used on input line 845.
 (pdftex.def)             Requested size: 252.00336pt x 142.26285pt.
  [1{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}
 
 
  <./AIDataCenter.png>]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 165.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 959.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
-) [2] [3] [4] [5]
+) [2] [3] [4]
+Underfull \hbox (badness 1748) in paragraph at lines 1251--1256
+\OT1/ptm/m/n/10 gen-er-a-tive AI af-fects em-ployee pro-duc-tiv-ity. In a 2025
+ []
+
+[5]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 576.
+(Font)              <8> on input line 1454.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 576.
+(Font)              <6> on input line 1454.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 576.
+(Font)              <5> on input line 1454.
 
 
 ** Conference Paper **
@@ -224,40 +229,34 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
-[leftcolumn badness]: 1000000 on 28.78812pt
-[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
+[leftcolumn badness]: 1000000 on 33.1681pt
+[rightcolumn badness]: 1000000 on 33.1681pt
 - LAST -
-Extra skip:26.3319pt
-Left:585.59996pt/1.73193pt
-Right:561.0pt/0.0pt
-Split: 582.79997pt
-Output:582.79997pt
+Extra skip:20.3319pt
+Left:552.59996pt/1.73193pt
+Right:534.0pt/0.0pt
+Split: 549.79997pt
+Output:549.79997pt
 Pageshrink: 1.0pt
-Pagestretch: 8.5pt
+Pagestretch: 7.5pt
 @colht:672.0pt
-FLUSHEND [output]: 582.79997pt
+FLUSHEND [output]: 549.79997pt
 FLUSHEND [leftcolumn badness]: 46
-FUSHEND [rightcolumn badness]: 1681
+FUSHEND [rightcolumn badness]: 768
 [6] (./itngu.aux)
  ***********
 LaTeX2e <2025-11-01>
@@ -265,15 +264,15 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 2511 strings out of 467525
- 44714 string characters out of 5418982
- 537778 words of memory out of 5000000
- 31427 multiletter control sequences out of 15000+600000
+ 2509 strings out of 467525
+ 44699 string characters out of 5418982
+ 536218 words of memory out of 5000000
+ 31425 multiletter control sequences out of 15000+600000
  658472 words of font info for 95 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 60i,8n,65p,251b,467s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 62i,8n,65p,251b,468s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on itngu.pdf (6 pages, 2416037 bytes).
+Output written on itngu.pdf (6 pages, 2416049 bytes).
 PDF statistics:
  37 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream

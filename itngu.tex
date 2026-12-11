@@ -1,3 +1,798 @@
+% \documentclass[conference]{IEEEtran}
+% % \usepackage[dvips]{epsfig}
+% \usepackage{xurl}
+% \usepackage{graphicx,cite,flushend,url}
+
+% %\renewcommand{\baselinestretch}{0.97}
+
+% \hyphenation{op-tical net-works semi-conduc-tor}
+
+% \begin{document}
+
+% \title{\LARGE The Rise of AI in the Workplace: Workplace AI, Infrastructure Economics, and Planetary Constraints}
+
+% \author{
+%   \IEEEauthorblockN{Andre Wilkinson, Egor Hrushevich, James Rattray}
+%   \IEEEauthorblockA{Department of CST\\
+%     New York City Technical College\\
+%     Brooklyn, NY 11201\\
+%   }
+% }
+
+% \maketitle
+
+
+% \subsection*{\centering Abstract}
+% %IEEE allows italicized abstract
+
+% {\em Artificial intelligence (AI) is often framed as the next stage of
+%   the software development toolchain, an abstraction of the syntactic layer
+%   in which users describe in natural language how they want a computer to
+%   solve a problem. AI is also changing work well beyond software development
+%   by enabling users across many industries to accomplish more in less time.
+%   This paper examines the broader costs of that shift. We analyze the
+%   environmental impact of AI, including rare earth metal mining for hardware
+%   and water consumption in data centers. We also examine how AI is reshaping
+%   workforce structure and work patterns, and how the economics of data centers
+%   change as AI use cases and work styles evolve.
+%   Keywords: Artificial Intelligence; Environmental Impact; Data Centers; Token
+%   Economics; Workforce; Water Usage
+
+% }
+% %end italics state
+
+
+
+% \section{Introduction}
+
+% \begin{figure}[!h]
+%   \centering
+%   \includegraphics[width=\columnwidth, height=5cm]{AIDataCenter.png}
+%   \caption{Microsoft's AI Data center campus in Mt Pleasant, Wisconsin
+%   }
+%   \label{fig:datacenter}
+
+% \end{figure}
+
+
+% Artificial intelligence (AI) is not a single technology but an integration
+% of several subfields, including machine learning, neural networks, deep
+% learning, natural language processing (NLP), and computer vision
+% \cite{lecun2015deep}. Combined, these components produce systems that can
+% retrieve information, complete text, automate routine transactions,
+% generate written content, and perform analytical tasks such as financial
+% verification far faster than a human can. As a result, AI tools can
+% either substantially increase an individual's productivity or make
+% certain roles obsolete.
+
+% The effects on the workforce are already measurable. In a controlled
+% experiment, access to a generative AI assistant significantly reduced the
+% time professionals needed to complete writing tasks while improving
+% output quality \cite{noy2023experimental}, and analyses of the labor
+% market suggest that a large share of occupations contain tasks that
+% large language models could perform or accelerate \cite{eloundou2024gpts}.
+% These gains change not only how much work is completed but how work is
+% structured, shifting human effort from producing content toward
+% directing, reviewing, and verifying the output of AI systems.
+
+% This productivity has a computational cost, measured in tokens, the basic
+% units of text that language models process \cite{sennrich2016neural}.
+% The compute required to train and run a model scales with the number of
+% tokens it processes \cite{hoffmann2022training}, so token consumption
+% determines both how much work a model can complete and what it costs to
+% operate. Token usage therefore limits the output of an increasingly
+% AI-reliant workforce and shapes the market price of AI services as
+% companies continue to identify where AI creates value and a return on
+% investment (ROI).
+
+% Token usage also has environmental consequences
+% \cite{strubell2019energy, patterson2022carbon}. Data centers, along with
+% the specialized hardware inside them, serve as the physical
+% infrastructure of AI systems, and their growth increases demand on
+% electrical grids \cite{masanet2020recalibrating}. Data centers also
+% consume water, both directly for cooling and indirectly through the
+% electricity that powers them \cite{mytton2021data}. The hardware itself
+% carries a material footprint: manufacturing it depends on mined metals
+% such as copper, gallium, and rare earth elements, and the rapid
+% replacement cycle of AI servers is projected to generate millions of
+% tons of electronic waste by 2030 \cite{wang2024ewaste}. As AI adoption
+% grows, so does the demand on these facilities and the strain they place
+% on the resources around them.
+
+% This paper examines these effects across three areas. First, we analyze
+% the environmental impact of AI, from mineral extraction and hardware
+% manufacturing to data center energy and water use. Second, we examine how
+% AI is reshaping workforce structure and work patterns. Third, we assess
+% the economics of data centers, including construction costs and the
+% relationship between token usage and the price of AI services, as AI use
+% cases continue to evolve.
+
+
+
+
+
+% \section{Literature Review}
+
+% The effects of AI span many dimensions. This review focuses on three:
+% the economics of AI, including the recurring cost of token consumption
+% as organizations use AI to accelerate everyday work; the effects of AI
+% on the workforce; and the environmental impact of AI, including the
+% data centers that supply its computing power. A useful historical
+% parallel for the scale of this shift is the U.S.\ Interstate Highway
+% System. Authorized by the Federal-Aid Highway Act of 1956, the
+% interstate network lowered the cost of moving goods between businesses
+% and customers, and its construction has been linked to measurable gains
+% in national productivity~\cite{fernald1999}. Frame et
+% al.~\cite{frame2026} draw a structural analogy between the AI
+% infrastructure build-out and the federal highway program, estimating
+% that AI infrastructure is expanding roughly ten times faster than the
+% highway network did. In this view, data centers act as an
+% ``intelligence highway'' that delivers compute at scale to a workforce
+% increasingly reliant on AI models. The same authors caution, however,
+% that the analogy extends to the costs: just as highway expansion made
+% opting out of car-dependent life difficult, opting out of AI may become
+% increasingly constrained, and the public may carry financial
+% obligations that disproportionately benefit private AI firms. The speed
+% of this build-out has also intensified competition for physical
+% resources, most notably rare earth elements and other mined metals used
+% in hardware, and the water required to cool data
+% centers~\cite{lagrandeur2026,lemes2025}. These environmental costs are
+% reviewed below.
+
+% \subsection{Economics of AI}
+
+% For organizations adopting AI, the most direct cost is token
+% consumption. Tokens are the basic units of text that language models
+% process~\cite{sennrich2016neural}, and the compute required to run a model scales
+% with the number of tokens it handles~\cite{hoffmann2022training}. Zhu~\cite{zhu2026}
+% argues that tokens have become the practical accounting unit for
+% foundation model services, linking computation, memory, energy use,
+% and pricing. Crucially, Zhu distinguishes token expenditure from
+% economic value: the value of a token depends on its marginal
+% productivity, its position within a workflow, hidden reasoning
+% activity, risk, and downstream effects. This distinction implies that
+% lower token prices do not automatically translate into greater
+% returns, and that organizations must measure what token spending
+% actually produces in order to assess the return on investment of AI
+% adoption.
+
+% This distinction is becoming practically urgent as token costs rise.
+% In a June 2026 analysis, Gartner projected that spending on AI coding
+% agents will surpass the average software developer's salary by 2028,
+% driven by growing token consumption and a shift from seat-based to
+% consumption-based pricing~\cite{plumb2026}. Early evidence of this
+% trend is already visible: 23 percent of software engineering leaders
+% surveyed reported token costs of US\$200 to US\$500 per developer per
+% month for AI coding agents~\cite{plumb2026}. Gartner attributes rising
+% prices in part to the infrastructure investment and profitability
+% pressures facing AI providers, linking the cost of everyday AI use
+% directly to the data center build-out discussed above. Rather than
+% recommending that organizations abandon AI, the analysis emphasizes
+% governing token consumption so that spending tracks the value it
+% produces.
+
+% \subsection{AI and the Workforce}
+
+% Evidence on how AI affects workers is mixed. Drawing on 96 case
+% studies of AI adoption in the finance and manufacturing sectors of
+% eight OECD countries, Milanez~\cite{oecd2023} found that job
+% reorganization was more common than job displacement. Employment
+% levels remained largely stable, though job growth slowed, and where
+% roles declined, firms relied on reassignment, attrition, and reduced
+% hiring rather than layoffs. As AI automated specific tasks, demand
+% rose for the surrounding tasks in which humans retain a comparative
+% advantage, and skill requirements frequently increased or broadened.
+% Workers reported real improvements in job quality, including less
+% tedious work, greater engagement, and safer working conditions.
+% However, the same study documented costs: higher performance targets
+% increased work intensity, and workers described stress from learning
+% new systems and concern over increased monitoring.
+
+% Because these case studies largely predate the widespread adoption of
+% generative AI, more recent research has examined generative tools
+% directly. In a study of 5,172 customer-support agents at a large
+% software firm, Brynjolfsson, Li, and Raymond~\cite{brynjolfsson2025genai}
+% found that access to a generative AI assistant increased productivity,
+% measured as issues resolved per hour, by 15 percent on average. The
+% gains were uneven: less experienced and lower-skilled agents improved
+% both the speed and quality of their work, while the most experienced
+% and highest-skilled agents saw only small gains in speed and small
+% declines in quality. The authors also found evidence that the
+% assistant helped agents learn on the job, and that customers were
+% more polite and less likely to ask to speak to a manager, improving
+% the experience of work itself.
+
+% Evidence from the broader labor market, however, suggests that these
+% gains may not extend to workers trying to enter the workforce. Using
+% payroll records from ADP, the largest payroll software provider in the
+% United States, Brynjolfsson, Chandar, and
+% Chen~\cite{brynjolfsson2025canaries} found that since generative AI
+% became widely available, workers aged 22 to 25 in the most AI-exposed
+% occupations experienced a 16 percent relative decline in employment,
+% even after controlling for firm-level shocks. Employment for more
+% experienced workers in the same occupations, and for workers in less
+% exposed fields, remained stable or continued to grow. The declines
+% were concentrated in occupations where AI automates tasks rather than
+% augments workers, and firms adjusted by hiring fewer people rather
+% than by lowering pay. Taken together, these studies suggest a tension:
+% AI can most help less experienced workers who already hold jobs, yet
+% its early labor market effects may fall most heavily on new entrants
+% seeking their first jobs.
+
+% \section{Environmental Impact of AI}
+
+% The rapid growth of artificial intelligence has driven a surge in
+% data center construction. These facilities now represent one of
+% the fastest-growing sources of electricity demand, with
+% consequences for greenhouse gas emissions, water supplies,
+% local ecosystems, and material resources. The impact is real
+% but uneven: it depends heavily on where facilities are built,
+% how they are powered, and how efficiently they operate.
+
+% The environmental costs of AI are concentrated in its physical
+% infrastructure. LaGrandeur~\cite{lagrandeur2026} observes that AI data
+% centers concentrate land, power, and water demand at a scale most host
+% communities have never experienced: a single hyperscale campus can
+% draw gigawatt-scale power and millions of gallons of cooling water per
+% year, with knock-on effects for electrical grids, utility rates, and
+% local aquifers. The International Energy Agency estimated that data
+% centers used roughly 415 TWh of electricity in 2024, about 1.5
+% of global consumption, and projected that figure could roughly
+% double to around 945 TWh by 2030, with AI the main driver. In
+% the United States, a Lawrence Berkeley National Laboratory
+% study found data centers consumed about 4.4 of national electricity
+% in 2023 and could reach 6.7 to 12 by 2028. Many facilities rely
+% on evaporative cooling, which consumes large volumes of water
+% and adds to water stress in regions already facing scarcity~\cite{lemes2025}.
+% Water demand also begins earlier in the hardware life cycle:
+% semiconductor fabrication uses ultra-pure water to rinse silicon-
+% wafers, and a single fabrication plant can consume millions of
+% liters per day~\cite{lemes2025},which consumes large quantities
+% of fresh water. LBNL estimated that U.S. data centers directly
+% consumed about 17 billion gallons in 2023, with hyperscale facilities
+% accounting for the majority and projected to grow sharply.
+
+% The hardware itself depends on rare earth elements such as neodymium,
+% lanthanum, and dysprosium, whose extraction is associated with habitat
+% destruction, soil and water contamination, and toxic byproducts,
+% particularly in countries where environmental regulations are weak or
+% poorly enforced~\cite{lemes2025}. AI hardware turns over quickly,
+% with GPUs and servers often replaced within three to five years.
+% This generates electronic waste and depends on mining for copper,
+% cobalt, rare earths, and other minerals, each with its own
+% ecological and social costs. A significant portion of which is
+% exported from wealthier nations to developing countries and dismantled
+% under unsafe conditions~\cite{lemes2025}. Leme\v{s}~\cite{lemes2025}
+% further warns of two indirect risks: a rebound effect, in which
+% efficiency gains are offset by increased demand, and greenwashing, in
+% which firms claim carbon neutrality by purchasing offsets rather than
+% reducing actual emissions. Both authors nonetheless identify paths
+% toward mitigation. LaGrandeur points to renewable-anchored power,
+% water-aware cooling and sourcing, adaptive siting, transparency rules,
+% and community benefit agreements, while Leme\v{s} highlights
+% ``Green AI'' techniques that reduce the computation models require.
+
+% Promising strategies include siting facilities near abundant clean
+% power and cool climates, matching consumption to renewable output
+% hour by hour, adopting more efficient chips and model architectures,
+% using recycled or non-potable water, reusing waste heat for district
+% heating, and requiring transparent public reporting of energy, water,
+% and emissions. Efficiency gains are significant but may be offset by
+% rising total demand, so policy and siting decisions matter as much as
+% technology. AI data centers are not inherently unsustainable, but
+% their current growth trajectory places meaningful pressure on energy
+% systems and local resources. Whether AI's environmental cost is
+% manageable will depend on clean energy build-out, responsible
+% siting, and honest measurement.
+
+
+
+
+% \section{The Economics of AI}
+% \label{sec:economics}
+
+% The economics of AI operate at two levels. For an individual user or
+% organization, AI is purchased by the token, and the price of a token has
+% fallen faster than almost any technology in history. For the economy as
+% a whole, delivering those tokens requires one of the largest capital
+% build-outs of the century, financed by a handful of firms and,
+% increasingly, by the public through electricity rates. This section
+% examines both levels and the gap between them.
+
+% \subsection{The Falling Price of a Token}
+
+% Commercial AI services are typically priced per million tokens, with
+% separate rates for input and output tokens. Measured this way, AI has
+% become dramatically cheaper. Appenzeller~\cite{appenzeller2024llmflation}
+% estimated that the cost of LLM inference at a fixed level of performance
+% fell by a factor of 1,000 in the three years following the release of
+% GPT-3, or roughly tenfold per year, a trend he termed ``LLMflation.'' A
+% later analysis by Epoch AI~\cite{epoch2026plunging} found that the cost
+% of achieving a given level of AI performance has fallen about 47 percent
+% per quarter since 2023, or roughly 13 times per year, concluding that AI
+% has become cheaper more quickly than any other transformative technology
+% in history.
+
+% Two caveats limit what this decline means in practice. First, prices
+% fall fastest for capabilities that have just reached the frontier and
+% more slowly as those capabilities mature: averaged across five
+% benchmarks, costs fall about 75-fold per year when a level of
+% performance first appears, but only about 4.7-fold per year two years
+% later~\cite{epoch2026plunging}. Second, falling prices for a fixed level
+% of performance do not make the newest models cheap. At the time of
+% Appenzeller's analysis, OpenAI's leading model, o1, carried the same
+% price per output token, \$60 per million, as GPT-3 had at its
+% launch~\cite{appenzeller2024llmflation}. Organizations that require
+% frontier capability therefore continue to pay frontier prices, even as
+% older capabilities become nearly free.
+
+% \subsection{Why Total Spending Still Rises}
+
+% Cheaper tokens have not produced smaller AI bills. The Jevons paradox
+% describes how efficiency gains that lower the price of a resource can
+% increase total consumption of it, and usage data from OpenRouter, a
+% marketplace that routes requests to many model providers, illustrates
+% this dynamic. Between January and mid-November 2026, the average price
+% per token on the platform fell 83 percent, but token volume grew
+% 44-fold and total spending grew 7.6-fold~\cite{openrouter2026jevons}.
+% The same data suggest the effect may be weakening: usage responded
+% strongly to falling prices in the first half of 2026, but by the fourth
+% quarter, the response was only slightly larger than the price decline,
+% and total spending had been roughly flat since early October. Because
+% OpenRouter represents one segment of the market, these figures
+% illustrate the trend rather than measure the industry as a whole.
+
+% A second driver of rising spending is how modern models consume tokens.
+% Reasoning models generate internal ``thinking'' tokens before producing
+% an answer, and these tokens are billed even though the user may never
+% see them. Chen et al.~\cite{chen2026reversal} found that on the same
+% query, one reasoning model may use 900 percent more thinking tokens than
+% another, and that in 21.8 percent of model comparisons, the model with
+% the lower listed price incurred the higher total cost. The listed price
+% per token is therefore an unreliable guide to what a task will actually
+% cost. This finding reinforces Zhu's distinction between token
+% expenditure and economic value~\cite{zhu2026}, and helps explain the
+% rising token budgets that Gartner projects for AI coding
+% agents~\cite{plumb2026}.
+
+% \subsection{The Cost of Building the Infrastructure}
+
+% Behind every token is physical infrastructure, and spending on it is
+% accelerating. Alphabet, Amazon, Meta, and Microsoft collectively plan
+% to spend about \$725 billion on capital expenditures in 2026, up 77
+% percent from \$410 billion in 2025, with most of that spending directed
+% toward data centers, chips, and networking
+% equipment~\cite{yahoo2026capex}. Goldman Sachs projects that the same
+% four firms will spend a combined \$5.3 trillion on capital expenditures
+% between 2025 and 2030~\cite{yahoo2026capex}.
+
+% Estimates of the cost of a single gigawatt of AI data center capacity,
+% roughly the output of a large nuclear reactor, vary with what they
+% include. Bernstein estimates about \$35 billion per gigawatt, while
+% Nvidia has put the figure at \$50 to \$60 billion~\cite{investing2026gw}.
+% Investment on this scale is what leads Frame et al.\ to compare the
+% build-out to the federal highway program~\cite{frame2026}. Unlike the
+% interstate network, however, most of this infrastructure is privately
+% owned, and the firms that own it must recover their investment through
+% the price of AI services.
+
+% \subsection{Who Pays: Electricity Rates and Public Costs}
+
+% Not all of these costs remain with the companies building data centers.
+% In the PJM Interconnection, the largest power grid in the United States,
+% annual capacity auctions set the price power plants receive for
+% committing to supply electricity at times of peak demand, and those
+% costs are passed on to customers' bills. PJM's independent market
+% monitor estimated that data centers were responsible for 63 percent of
+% the price increase in the 2025/2026 auction, amounting to \$9.3 billion
+% in costs recovered from customers across PJM through higher electric
+% rates~\cite{ieefa2025pjm}. In the July 2026 auction, the market monitor
+% attributed about \$6.3 billion of \$16.4 billion in total capacity
+% payments to data centers, and state utility commissions are now under
+% pressure to create tariffs that prevent residential customers from
+% subsidizing data centers and other large energy
+% loads~\cite{egan2026pjm}. These figures give concrete form to the
+% concern raised by Frame et al.~\cite{frame2026} and
+% LaGrandeur~\cite{lagrandeur2026} that the public may bear part of the
+% cost of infrastructure that primarily benefits private firms.
+
+% \subsection{The Return on Investment Question}
+
+% The remaining question is whether this spending pays off, and the
+% evidence so far is mixed. A 2025 report from MIT's NANDA initiative,
+% based on 52 interviews with enterprise leaders, an analysis of more than
+% 300 public AI initiatives, and a survey of 153 professionals, found that
+% despite \$30 to \$40 billion in enterprise spending on generative AI,
+% about 95 percent of organizations reported no measurable return on their
+% profit and loss statements~\cite{challapally2025genai}. The authors
+% attributed this not to the quality of the models but to a ``learning
+% gap'' in how organizations integrate AI into their workflows. The
+% report's sample is small, but its findings are consistent with
+% Gartner's emphasis on governing token spending so that it tracks
+% value~\cite{plumb2026}, and with the uneven productivity gains
+% documented in Section~II~\cite{brynjolfsson2025genai}.
+
+% Taken together, the economics of AI reveal a paradox: the price of a
+% token is collapsing, while the total cost of AI, measured in enterprise
+% budgets, capital expenditure, and public electricity costs, is rising.
+% Whether this investment produces returns large enough to justify it,
+% and who ultimately pays for it, remain open questions.
+
+
+
+% \section{AI in the Workplace}
+% Artificial intelligence is increasingly changing the way people perform
+% their jobs. Across different industries, AI systems are being introduced
+% to assist with tasks such as writing, customer service, data analysis, research,
+% and decision-making. These technologies have the potential to improve productivity
+% and reduce the amount of time employees spend on repetitive tasks. However, their
+% impact on the workforce is more complicated than simply making employees more
+% efficient. AI also changes job responsibilities, workplace expectations, required
+% skills, and opportunities for employment.
+% One important question is whether AI is primarily replacing workers or changing the
+% nature of their jobs. Research from the Organisation for Economic Co-operation and
+% Development provides useful evidence on this issue. In a 2023 study, Alexandre Milanez
+% examined 96 case studies of AI implementation in the finance and manufacturing industries
+% across eight OECD countries. The research found that job reorganization was more common
+% than direct job displacement. In many cases, companies did not immediately eliminate
+% positions. Instead, they reassigned employees, allowed positions to disappear through
+% normal employee turnover, or reduced the number of new workers they hired.
+% This suggests that AI often changes the tasks employees are responsible for rather than
+% completely removing the need for human workers. As certain tasks become automated,
+% employees may be expected to focus on responsibilities that require human judgment,
+% communication, problem-solving, and decision-making. At the same time, the study found
+% that skill requirements frequently increased or expanded. Employees were expected to learn
+% new technologies and adapt to changing workplace responsibilities.
+% The effects on working conditions were also mixed. On one hand, workers reported that AI
+% reduced repetitive and tedious tasks, increased engagement, and sometimes improved workplace
+% safety. This can make certain jobs more productive and less physically or mentally exhausting.
+% On the other hand, the introduction of AI also created new pressures. Some employees experienced
+% higher performance expectations, increased work intensity, stress associated with learning
+% new systems, and concerns about greater workplace monitoring. Therefore, even when AI does not
+% eliminate a position, it can significantly change the experience of performing that job.
+% More recent research provides additional evidence of how generative AI affects employee
+% productivity. In a 2025 study, Erik Brynjolfsson, Danielle Li, and Lindsey Raymond examined
+% 5,172 customer-support agents working at a large software company. Their research found that
+% access to a generative AI assistant increased productivity by an average of 15 percent,
+% measured by the number of customer issues resolved per hour.
+% However, the productivity improvements were not distributed equally. Less experienced
+% and lower-skilled employees experienced the greatest improvements in both speed
+% and quality. More experienced employees, on the other hand, saw only small
+% improvements in speed and slight declines in quality. One important explanation
+% is that AI can provide less experienced workers with guidance and information that
+% they might otherwise gain only through years of experience. In this way, AI can
+% function as a learning tool, helping employees develop their skills while performing
+% their jobs.
+% The study also identified improvements in certain aspects of customer interactions. Customers
+% working with AI-assisted agents were more polite and less likely to request a manager.
+% This suggests that AI can influence not only how quickly work is completed, but also
+% the overall experience of employees and customers. Nevertheless, it is important to
+% recognize that these findings come from one large software company and one particular
+% type of work. They should not automatically be treated as representative of every industry
+% or occupation.
+% Although AI can improve the performance of people who are already employed, its effects
+% on individuals entering the labor market may be more concerning. A 2025 study by Erik
+% Brynjolfsson, Bharat Chandar, and Ruyu Chen examined employment trends using payroll
+% records from ADP, one of the largest payroll software providers in the United States.
+% The researchers found that workers between the ages of 22 and 25 in the most AI-exposed
+% occupations experienced a 16 percent relative decline in employment after generative
+% AI became widely available. This figure does not mean that 16 percent of all young
+% workers lost their jobs. It describes a relative decline in employment among young
+% workers in occupations most exposed to AI.
+% The researchers also found that employment among more experienced workers in the same
+% occupations, as well as workers in less AI-exposed fields, remained stable or continued
+% to grow. The decline was especially concentrated in occupations where AI was more likely
+% to automate tasks rather than support employees in completing them. Companies appeared to
+% respond by hiring fewer new workers rather than reducing the wages of existing employees.
+% These findings reveal an important contradiction in the relationship between AI and
+% employment. AI can help less experienced employees become more productive once they have
+% a job, but the same technology may reduce the number of entry-level positions available
+% to people trying to begin their careers. Traditionally, entry-level jobs have allowed workers
+% to gain experience, develop professional skills, and gradually move into more advanced
+% positions. If AI systems take over some of the tasks that previously provided this
+% initial experience, it may become more difficult for young workers to enter certain
+% professions.
+% Overall, the research suggests that AI should not be understood only as a technology
+% that either replaces workers or makes their jobs easier. Its effects depend on the
+% type of occupation, the tasks being automated, and the way companies choose to implement
+% it. AI can improve productivity, support employee learning, and reduce repetitive work.
+% At the same time, it can increase workplace pressure, change skill requirements, and
+% limit opportunities for new workers.
+% The central challenge is ensuring that the benefits of AI adoption are shared by
+% employees as well as employers. Companies that introduce AI should also invest in
+% employee training, provide opportunities to develop new skills, and consider how
+% entry-level workers can gain the experience needed to advance in their careers.
+% Ultimately, the long-term impact of AI in the workplace will depend not only on
+% what these systems can accomplish, but also on how organizations choose to use
+% them and how they support the people whose work is changing.
+
+% % \section{Conclusions}
+
+% \section{Conclusion}
+% \label{sec:conclusion}
+
+% AI is often discussed as software, but this paper has shown that it
+% rests on one of the largest physical build-outs in modern history. The
+% four largest U.S. technology companies plan to spend about \$725
+% billion on capital expenditures in 2026 alone~\cite{yahoo2026capex},
+% and the comparison to the Interstate Highway System~\cite{frame2026}
+% captures both the scale of this investment and how deeply it may
+% reshape daily life. At this scale, the environmental concerns are not
+% hypothetical. Data centers draw gigawatt-scale power and millions of
+% gallons of cooling water~\cite{lagrandeur2026}, the hardware inside
+% them depends on rare earth mining with serious local
+% consequences~\cite{lemes2025}, and short hardware lifespans add to a
+% growing stream of electronic waste. Efficiency gains alone are unlikely
+% to resolve these concerns, because cheaper computation has so far led
+% to more consumption rather than less. Addressing them will require the
+% transparency rules, water-aware cooling, renewable power, and community
+% agreements that researchers have already identified, adopted as
+% standard practice rather than as exceptions.
+
+% The economic outlook is less certain. The price of a single token
+% continues to fall rapidly~\cite{epoch2026plunging}, yet total spending
+% on AI is rising, driven by growing usage, token-heavy reasoning models,
+% and the cost of new infrastructure. Two outcomes remain possible. If AI
+% delivers the productivity gains that early studies
+% suggest~\cite{brynjolfsson2025genai}, this investment may produce a
+% clear return, much as the highway network eventually did for American
+% commerce~\cite{fernald1999}. If it does not, companies may need to
+% readjust: slowing construction, governing token spending more
+% carefully~\cite{plumb2026}, and focusing AI on the tasks where it
+% creates measurable value. In either case, the question of who pays
+% remains open, as rising electricity rates already show that part of the
+% cost of this build-out is being shifted onto the
+% public~\cite{ieefa2025pjm}.
+
+% For workers, the evidence points to adjustment rather than collapse.
+% Across most of the workplaces studied, AI has so far reorganized jobs
+% more often than it has eliminated them, shifting human effort toward
+% tasks that require judgment, communication, and oversight of AI
+% systems~\cite{oecd2023}. Workers who already hold jobs, particularly
+% less experienced ones, can gain substantially from AI
+% assistance~\cite{brynjolfsson2025genai}. The transition is not without
+% cost: entry-level workers in AI-exposed occupations face a narrower path
+% into the workforce~\cite{brynjolfsson2025canaries}, and many workers
+% report higher workloads and the stress of continually learning new
+% tools~\cite{oecd2023}. Yet workers have adapted to every major wave of
+% technological change, and the evidence reviewed here suggests they are
+% already adapting to this one. The future of AI remains uncertain in its
+% costs and its returns, but the workforce is likely to adjust to it, as
+% long as employers, educators, and policymakers support that transition
+% rather than leave workers to manage it alone.
+
+
+% \begin{thebibliography}{99}
+
+%   % KEEP
+
+%   \bibitem{patterson2021carbon}
+%   D. Patterson \textit{et al.}, ``Carbon emissions and large neural
+%   network training,'' arXiv:2104.10350, 2021.
+
+%   % KEEP
+%   \bibitem{iea2025energy}
+%   International Energy Agency, ``Energy and AI,'' IEA, Paris, France,
+%   2025. [Online]. Available: \url{https://www.iea.org/reports/energy-and-ai}
+
+%   % KEEP
+%   \bibitem{fernald1999}
+%   J. G. Fernald, ``Roads to prosperity? Assessing the link between
+%   public capital and productivity,'' \textit{American Economic Review},
+%   vol. 89, no. 3, pp. 619--638, Jun. 1999.
+
+%   % KEEP
+%   \bibitem{frame2026}
+%   J. Frame, A. C. Amanambu, E. Courchesne, J. Rapp, A. Olaseinde, and
+%   S. Jones, ``AI infrastructure superhighway,'' SSRN Working Paper
+%   No.~6584699, May 2026.
+
+%   % KEEP
+%   \bibitem{oecd2023}
+%   A. Milanez, ``The impact of AI on the workplace: Evidence from OECD
+%   case studies of AI implementation,'' OECD Social, Employment and
+%   Migration Working Papers, no. 289, OECD Publishing, Paris, 2023.
+
+%   % KEEP
+%   \bibitem{brynjolfsson2025canaries}
+%   E. Brynjolfsson, B. Chandar, and R. Chen, ``Canaries in the coal mine?
+%   Six facts about the recent employment effects of artificial
+%   intelligence,'' Stanford Digital Economy Lab, Nov. 2025. [Online].
+%   Available:
+%   \url{https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/}
+
+
+%   \bibitem{zhu2026}
+%   @misc{zhu2026,
+%     author        = {Zhu, Quanyan},
+%     title         = {{AI} Tokenomics: The Economics of Tokens, Computation,
+%     and Pricing in Foundation Models},
+%     year          = {2026},
+%     eprint        = {2606.24616},
+%     archivePrefix = {arXiv},
+%     primaryClass  = {cs.AI},
+%     url           = {https://arxiv.org/abs/2606.24616}
+%   }
+
+%   \bibitem{plumb2026}
+%   @misc{plumb2026,
+%     author       = {Plumb, T.},
+%     title        = {{AI} Coding Token Costs Are on Track to Rival Human Payroll},
+%     howpublished = {CIO},
+%     year         = {2026},
+%     month        = jun,
+%     day          = {24},
+%     url          = {https://www.cio.com/article/4189149/ai-coding-token-costs-are-on-track-to-rival-human-payroll.html}
+%   }
+
+%   \bibitem{lagrandeur2026}
+%   @incollection{lagrandeur2026,
+%     author    = {LaGrandeur, Kevin},
+%     title     = {{AI} Data Centers' Use of Natural Resources},
+%     booktitle = {{AI} and Ethics Handbook},
+%     publisher = {Springer},
+%     address   = {Cham},
+%     year      = {2026},
+%     pages     = {383--400},
+%     % doi       = {10.1007/978-3-032-12201-8_20}
+%   }
+
+%   \bibitem{lemes2025}
+%   @incollection{lemes2025,
+%     author    = {Leme{\v{s}}, Samir},
+%     title     = {Evaluating the Environmental Impact of {AI} and
+%     Information Technologies},
+%     booktitle = {Special Editions {ANUBIH}},
+%     volume    = {CCXX},
+%     number    = {24},
+%     pages     = {169--184},
+%     publisher = {Academy of Sciences and Arts of Bosnia and Herzegovina},
+%     address   = {Sarajevo},
+%     year      = {2025}
+%   }
+
+%   \bibitem{brynjolfsson2025genai}
+%   E. Brynjolfsson, D. Li, and L. Raymond, ``Generative AI at work,''
+%   \textit{Quarterly Journal of Economics}, vol. 140, no. 2, pp. 889--942,
+%   2025, doi: 10.1093/qje/qjae044.
+
+%   % REMOVE
+%   \bibitem{survey}
+%   I. F. Akyildiz, W. Su, Y. Sankarasubramaniam, and E. Cayirci,
+%   ``Wireless Sensor Networks: A Survey,'' {\it Computer Networks},
+%   vol. 38, no. 4, pp. 393--422, Mar. 2002.
+
+%   % REMOVE
+%   \bibitem{zigbee}
+%   ``IEEE 802.15. 4, ZigBee standard,''
+%   http://www.zigbee.org/en/index.asp, 2004.
+
+%   % REMOVE
+%   \bibitem{cluster}
+%   O. Younis, S. Fahmy, ``HEED: a hybrid, energy-efficient, distributed
+%   clustering approach for ad hoc sensor networks,'' {\it IEEE Trans.
+%   Mobile Computing}, vol. 3, no. 4, pp. 366--379, Dec. 2004.
+
+
+
+%   \bibitem{lecun2015deep}
+%   Y. LeCun, Y. Bengio, and G. Hinton, ``Deep learning,'' \textit{Nature},
+%   vol. 521, no. 7553, pp. 436--444, 2015, doi: 10.1038/nature14539.
+
+
+%   \bibitem{noy2023experimental}
+%   S. Noy and W. Zhang, ``Experimental evidence on the productivity effects
+%   of generative artificial intelligence,'' \textit{Science}, vol. 381,
+%   no. 6654, pp. 187--192, 2023, doi: 10.1126/science.adh2586.
+
+
+%   \bibitem{eloundou2024gpts}
+%   T. Eloundou, S. Manning, P. Mishkin, and D. Rock, ``GPTs are GPTs: Labor
+%   market impact potential of LLMs,'' \textit{Science}, vol. 384, no. 6702,
+%   pp. 1306--1308, 2024, doi: 10.1126/science.adj0998.
+
+
+%   \bibitem{sennrich2016neural}
+%   R. Sennrich, B. Haddow, and A. Birch, ``Neural machine translation of rare
+%   words with subword units,'' in \textit{Proc. 54th Annu. Meeting Assoc.
+%   Comput. Linguistics (ACL)}, 2016, pp. 1715--1725,
+%   doi: 10.18653/v1/P16-1162.
+
+
+%   \bibitem{hoffmann2022training}
+%   J. Hoffmann \textit{et al.}, ``Training compute-optimal large language
+%   models,'' in \textit{Advances in Neural Information Processing Systems},
+%   vol. 35, 2022, pp. 30016--30030.
+
+
+%   \bibitem{strubell2019energy}
+%   E. Strubell, A. Ganesh, and A. McCallum, ``Energy and policy
+%   considerations for deep learning in NLP,'' in \textit{Proc. 57th Annu.
+%   Meeting Assoc. Comput. Linguistics (ACL)}, 2019, pp. 3645--3650,
+%   doi: 10.18653/v1/P19-1355.
+
+
+%   \bibitem{patterson2022carbon}
+%   D. Patterson \textit{et al.}, ``The carbon footprint of machine learning
+%   training will plateau, then shrink,'' \textit{Computer}, vol. 55, no. 7,
+%   pp. 18--28, 2022, doi: 10.1109/MC.2022.3148714.
+
+
+%   \bibitem{masanet2020recalibrating}
+%   E. Masanet, A. Shehabi, N. Lei, S. Smith, and J. Koomey, ``Recalibrating
+%   global data center energy-use estimates,'' \textit{Science}, vol. 367,
+%   no. 6481, pp. 984--986, 2020, doi: 10.1126/science.aba3758.
+
+
+%   \bibitem{mytton2021data}
+%   D. Mytton, ``Data centre water consumption,'' \textit{npj Clean Water},
+%   vol. 4, art. no. 11, 2021, doi: 10.1038/s41545-021-00101-w.
+
+
+%   \bibitem{wang2024ewaste}
+%   P. Wang, L.-Y. Zhang, A. Tzachor, and W.-Q. Chen, ``E-waste challenges of
+%   generative artificial intelligence,'' \textit{Nature Computational
+%   Science}, vol. 4, pp. 818--823, 2024, doi: 10.1038/s43588-024-00712-6.
+
+
+%   % ---------- Economics section (add after brynjolfsson2025canaries,
+%   % ---------- in this order) ----------
+
+%   \bibitem{appenzeller2024llmflation}
+%   G. Appenzeller, ``Welcome to LLMflation -- LLM inference cost is going
+%   down fast,'' Andreessen Horowitz, Nov. 12, 2024. [Online]. Available:
+%   \url{https://a16z.com/llmflation-llm-inference-cost/}
+
+%   \bibitem{epoch2026plunging}
+%   Epoch AI, ``The plunging price of thought,'' Epoch AI. [Online].
+%   Available: \url{https://epoch.ai/publications/the-plunging-price-of-thought}
+%   (accessed Dec. 3, 2026).
+
+%   \bibitem{openrouter2026jevons}
+%   OpenRouter, ``Is Jevons paradox holding?'' OpenRouter Blog, 2026.
+%   [Online]. Available:
+%   \url{https://openrouter.ai/blog/insights/is-jevons-paradox-holding}
+%   (accessed Dec. 3, 2026).
+
+%   \bibitem{chen2026reversal}
+%   L. Chen, C. Zhang, Y. He, I. Stoica, M. Zaharia, and J. Zou, ``The price
+%   reversal phenomenon: When cheaper reasoning models end up costing
+%   more,'' arXiv:2603.23971, Mar. 2026.
+
+%   \bibitem{yahoo2026capex}
+%   Yahoo Finance, ``Meta, Microsoft, Amazon, and Alphabet are about to
+%   spend a shocking amount of money to dominate the AI era,'' 2026.
+%   [Online]. Available:
+%   \url{https://finance.yahoo.com/sectors/technology/article/meta-microsoft-amazon-and-alphabet-are-about-to-spend-a-shocking-amount-of-money-to-dominate-the-ai-era-115359575.html}
+
+%   \bibitem{investing2026gw}
+%   Investing.com, ``How much does a GW of data center capacity actually
+%   cost?'' [Online]. Available:
+%   \url{https://www.investing.com/news/stock-market-news/how-much-does-a-gw-of-data-center-capacity-actually-cost-4314046}
+%   (accessed Dec. 3, 2026).
+
+%   \bibitem{ieefa2025pjm}
+%   Institute for Energy Economics and Financial Analysis, ``Projected data
+%   center growth spurs PJM capacity prices by factor of 10,'' IEEFA, 2025.
+%   [Online]. Available:
+%   \url{https://ieefa.org/resources/projected-data-center-growth-spurs-pjm-capacity-prices-factor-10}
+
+%   \bibitem{egan2026pjm}
+%   J. Egan, ``Report: Data centers create about US\$6.3 billion in electric
+%   costs for PJM customers,'' IIR News Intelligence, Jul. 17, 2026.
+%   [Online]. Available:
+%   \url{https://www.industrialinfo.com/iirenergy/industry-news/article/report-data-centers-create-about-us63-billion-in-electric-costs-for-pjm-customers--360334}
+
+%   \bibitem{challapally2025genai}
+%   A. Challapally, C. Pease, R. Raskar, and P. Chari, ``The GenAI divide:
+%   State of AI in business 2025,'' MIT NANDA, Jul. 2025.
+
+% \end{thebibliography}
+% \end{document}
+
+
+
+
 \documentclass[conference]{IEEEtran}
 % \usepackage[dvips]{epsfig}
 \usepackage{xurl}
@@ -32,9 +827,9 @@
   by enabling users across many industries to accomplish more in less time.
   This paper examines the broader costs of that shift. We analyze the
   environmental impact of AI, including rare earth metal mining for hardware
-  and water consumption in data centers. We also examine how AI is reshaping
-  workforce structure and work patterns, and how the economics of data centers
-  change as AI use cases and work styles evolve.
+  and water consumption in data centers. We also examine the economics of AI,
+  from the falling price of tokens to the rising cost of data centers, and how
+  AI is reshaping workforce structure and work patterns.
   Keywords: Artificial Intelligence; Environmental Impact; Data Centers; Token
   Economics; Workforce; Water Usage
 
@@ -101,11 +896,10 @@ on the resources around them.
 
 This paper examines these effects across three areas. First, we analyze
 the environmental impact of AI, from mineral extraction and hardware
-manufacturing to data center energy and water use. Second, we examine how
-AI is reshaping workforce structure and work patterns. Third, we assess
-the economics of data centers, including construction costs and the
-relationship between token usage and the price of AI services, as AI use
-cases continue to evolve.
+manufacturing to data center energy and water use. Second, we assess the
+economics of AI, including the cost of building data centers and the
+relationship between token usage and the price of AI services. Third, we
+examine how AI is reshaping workforce structure and work patterns.
 
 
 
@@ -236,33 +1030,33 @@ communities have never experienced: a single hyperscale campus can
 draw gigawatt-scale power and millions of gallons of cooling water per
 year, with knock-on effects for electrical grids, utility rates, and
 local aquifers. The International Energy Agency estimated that data
-centers used roughly 415 TWh of electricity in 2024, about 1.5
-of global consumption, and projected that figure could roughly
-double to around 945 TWh by 2030, with AI the main driver. In
-the United States, a Lawrence Berkeley National Laboratory
-study found data centers consumed about 4.4 of national electricity
-in 2023 and could reach 6.7 to 12 by 2028. Many facilities rely
-on evaporative cooling, which consumes large volumes of water
-and adds to water stress in regions already facing scarcity~\cite{lemes2025}.
-Water demand also begins earlier in the hardware life cycle:
-semiconductor fabrication uses ultra-pure water to rinse silicon-
-wafers, and a single fabrication plant can consume millions of
-liters per day~\cite{lemes2025},which consumes large quantities
-of fresh water. LBNL estimated that U.S. data centers directly
-consumed about 17 billion gallons in 2023, with hyperscale facilities
-accounting for the majority and projected to grow sharply.
+centers used roughly 415 TWh of electricity in 2024, about 1.5\%
+of global consumption, and projected that this figure could roughly
+double to around 945 TWh by 2030, with AI the main
+driver~\cite{iea2025energy}. In the United States, a Lawrence Berkeley
+National Laboratory (LBNL) study found that data centers consumed about
+4.4\% of national electricity in 2023 and could reach 6.7\% to 12\% by
+2028~\cite{shehabi2024}. Many facilities rely on evaporative cooling,
+which consumes large volumes of water and adds to water stress in
+regions already facing scarcity~\cite{lemes2025}. LBNL estimated that
+U.S. data centers directly consumed about 17 billion gallons of water
+in 2023, with hyperscale facilities accounting for the majority and
+projected to grow sharply~\cite{shehabi2024}. Water demand also begins
+earlier in the hardware life cycle: semiconductor fabrication uses
+ultra-pure water to rinse silicon wafers, and a single fabrication
+plant can consume millions of liters per day~\cite{lemes2025}.
 
 The hardware itself depends on rare earth elements such as neodymium,
 lanthanum, and dysprosium, whose extraction is associated with habitat
 destruction, soil and water contamination, and toxic byproducts,
 particularly in countries where environmental regulations are weak or
-poorly enforced~\cite{lemes2025}. AI hardware turns over quickly,
-with GPUs and servers often replaced within three to five years.
-This generates electronic waste and depends on mining for copper,
-cobalt, rare earths, and other minerals, each with its own
-ecological and social costs. A significant portion of which is
-exported from wealthier nations to developing countries and dismantled
-under unsafe conditions~\cite{lemes2025}. Leme\v{s}~\cite{lemes2025}
+poorly enforced~\cite{lemes2025}. AI hardware also turns over quickly,
+with GPUs and servers often replaced within three to five years. Each
+replacement cycle generates electronic waste~\cite{wang2024ewaste} and
+renews demand for copper, cobalt, rare earths, and other minerals, each
+with its own ecological and social costs. A significant portion of this
+electronic waste is exported from wealthier nations to developing
+countries and dismantled under unsafe conditions~\cite{lemes2025}. Leme\v{s}~\cite{lemes2025}
 further warns of two indirect risks: a rebound effect, in which
 efficiency gains are offset by increased demand, and greenwashing, in
 which firms claim carbon neutrality by purchasing offsets rather than
@@ -429,20 +1223,23 @@ and reduce the amount of time employees spend on repetitive tasks. However, thei
 impact on the workforce is more complicated than simply making employees more
 efficient. AI also changes job responsibilities, workplace expectations, required
 skills, and opportunities for employment.
+
 One important question is whether AI is primarily replacing workers or changing the
 nature of their jobs. Research from the Organisation for Economic Co-operation and
-Development provides useful evidence on this issue. In a 2023 study, Alexandre Milanez
+Development provides useful evidence on this issue. In a 2023 study, Milanez~\cite{oecd2023}
 examined 96 case studies of AI implementation in the finance and manufacturing industries
 across eight OECD countries. The research found that job reorganization was more common
 than direct job displacement. In many cases, companies did not immediately eliminate
 positions. Instead, they reassigned employees, allowed positions to disappear through
 normal employee turnover, or reduced the number of new workers they hired.
+
 This suggests that AI often changes the tasks employees are responsible for rather than
 completely removing the need for human workers. As certain tasks become automated,
 employees may be expected to focus on responsibilities that require human judgment,
 communication, problem-solving, and decision-making. At the same time, the study found
 that skill requirements frequently increased or expanded. Employees were expected to learn
 new technologies and adapt to changing workplace responsibilities.
+
 The effects on working conditions were also mixed. On one hand, workers reported that AI
 reduced repetitive and tedious tasks, increased engagement, and sometimes improved workplace
 safety. This can make certain jobs more productive and less physically or mentally exhausting.
@@ -450,11 +1247,13 @@ On the other hand, the introduction of AI also created new pressures. Some emplo
 higher performance expectations, increased work intensity, stress associated with learning
 new systems, and concerns about greater workplace monitoring. Therefore, even when AI does not
 eliminate a position, it can significantly change the experience of performing that job.
+
 More recent research provides additional evidence of how generative AI affects employee
-productivity. In a 2025 study, Erik Brynjolfsson, Danielle Li, and Lindsey Raymond examined
+productivity. In a 2025 study, Brynjolfsson, Li, and Raymond~\cite{brynjolfsson2025genai} examined
 5,172 customer-support agents working at a large software company. Their research found that
 access to a generative AI assistant increased productivity by an average of 15 percent,
 measured by the number of customer issues resolved per hour.
+
 However, the productivity improvements were not distributed equally. Less experienced
 and lower-skilled employees experienced the greatest improvements in both speed
 and quality. More experienced employees, on the other hand, saw only small
@@ -463,6 +1262,7 @@ is that AI can provide less experienced workers with guidance and information th
 they might otherwise gain only through years of experience. In this way, AI can
 function as a learning tool, helping employees develop their skills while performing
 their jobs.
+
 The study also identified improvements in certain aspects of customer interactions. Customers
 working with AI-assisted agents were more polite and less likely to request a manager.
 This suggests that AI can influence not only how quickly work is completed, but also
@@ -470,20 +1270,23 @@ the overall experience of employees and customers. Nevertheless, it is important
 recognize that these findings come from one large software company and one particular
 type of work. They should not automatically be treated as representative of every industry
 or occupation.
+
 Although AI can improve the performance of people who are already employed, its effects
-on individuals entering the labor market may be more concerning. A 2025 study by Erik
-Brynjolfsson, Bharat Chandar, and Ruyu Chen examined employment trends using payroll
+on individuals entering the labor market may be more concerning. A 2025 study by
+Brynjolfsson, Chandar, and Chen~\cite{brynjolfsson2025canaries} examined employment trends using payroll
 records from ADP, one of the largest payroll software providers in the United States.
 The researchers found that workers between the ages of 22 and 25 in the most AI-exposed
 occupations experienced a 16 percent relative decline in employment after generative
 AI became widely available. This figure does not mean that 16 percent of all young
 workers lost their jobs. It describes a relative decline in employment among young
 workers in occupations most exposed to AI.
+
 The researchers also found that employment among more experienced workers in the same
 occupations, as well as workers in less AI-exposed fields, remained stable or continued
 to grow. The decline was especially concentrated in occupations where AI was more likely
 to automate tasks rather than support employees in completing them. Companies appeared to
 respond by hiring fewer new workers rather than reducing the wages of existing employees.
+
 These findings reveal an important contradiction in the relationship between AI and
 employment. AI can help less experienced employees become more productive once they have
 a job, but the same technology may reduce the number of entry-level positions available
@@ -492,12 +1295,14 @@ to gain experience, develop professional skills, and gradually move into more ad
 positions. If AI systems take over some of the tasks that previously provided this
 initial experience, it may become more difficult for young workers to enter certain
 professions.
+
 Overall, the research suggests that AI should not be understood only as a technology
 that either replaces workers or makes their jobs easier. Its effects depend on the
 type of occupation, the tasks being automated, and the way companies choose to implement
 it. AI can improve productivity, support employee learning, and reduce repetitive work.
 At the same time, it can increase workplace pressure, change skill requirements, and
 limit opportunities for new workers.
+
 The central challenge is ensuring that the benefits of AI adoption are shared by
 employees as well as employers. Companies that introduce AI should also invest in
 employee training, provide opportunities to develop new skills, and consider how
@@ -564,133 +1369,21 @@ rather than leave workers to manage it alone.
 
 \begin{thebibliography}{99}
 
-  % KEEP
-
-  \bibitem{patterson2021carbon}
-  D. Patterson \textit{et al.}, ``Carbon emissions and large neural
-  network training,'' arXiv:2104.10350, 2021.
-
-  % KEEP
-  \bibitem{iea2025energy}
-  International Energy Agency, ``Energy and AI,'' IEA, Paris, France,
-  2025. [Online]. Available: \url{https://www.iea.org/reports/energy-and-ai}
-
-  % KEEP
-  \bibitem{fernald1999}
-  J. G. Fernald, ``Roads to prosperity? Assessing the link between
-  public capital and productivity,'' \textit{American Economic Review},
-  vol. 89, no. 3, pp. 619--638, Jun. 1999.
-
-  % KEEP
-  \bibitem{frame2026}
-  J. Frame, A. C. Amanambu, E. Courchesne, J. Rapp, A. Olaseinde, and
-  S. Jones, ``AI infrastructure superhighway,'' SSRN Working Paper
-  No.~6584699, May 2026.
-
-  % KEEP
-  \bibitem{oecd2023}
-  A. Milanez, ``The impact of AI on the workplace: Evidence from OECD
-  case studies of AI implementation,'' OECD Social, Employment and
-  Migration Working Papers, no. 289, OECD Publishing, Paris, 2023.
-
-  % KEEP
-  \bibitem{brynjolfsson2025canaries}
-  E. Brynjolfsson, B. Chandar, and R. Chen, ``Canaries in the coal mine?
-  Six facts about the recent employment effects of artificial
-  intelligence,'' Stanford Digital Economy Lab, Nov. 2025. [Online].
-  Available:
-  \url{https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/}
-
-
-  \bibitem{zhu2026}
-  @misc{zhu2026,
-    author        = {Zhu, Quanyan},
-    title         = {{AI} Tokenomics: The Economics of Tokens, Computation,
-    and Pricing in Foundation Models},
-    year          = {2026},
-    eprint        = {2606.24616},
-    archivePrefix = {arXiv},
-    primaryClass  = {cs.AI},
-    url           = {https://arxiv.org/abs/2606.24616}
-  }
-
-  \bibitem{plumb2026}
-  @misc{plumb2026,
-    author       = {Plumb, T.},
-    title        = {{AI} Coding Token Costs Are on Track to Rival Human Payroll},
-    howpublished = {CIO},
-    year         = {2026},
-    month        = jun,
-    day          = {24},
-    url          = {https://www.cio.com/article/4189149/ai-coding-token-costs-are-on-track-to-rival-human-payroll.html}
-  }
-
-  \bibitem{lagrandeur2026}
-  @incollection{lagrandeur2026,
-    author    = {LaGrandeur, Kevin},
-    title     = {{AI} Data Centers' Use of Natural Resources},
-    booktitle = {{AI} and Ethics Handbook},
-    publisher = {Springer},
-    address   = {Cham},
-    year      = {2026},
-    pages     = {383--400},
-    % doi       = {10.1007/978-3-032-12201-8_20}
-  }
-
-  \bibitem{lemes2025}
-  @incollection{lemes2025,
-    author    = {Leme{\v{s}}, Samir},
-    title     = {Evaluating the Environmental Impact of {AI} and
-    Information Technologies},
-    booktitle = {Special Editions {ANUBIH}},
-    volume    = {CCXX},
-    number    = {24},
-    pages     = {169--184},
-    publisher = {Academy of Sciences and Arts of Bosnia and Herzegovina},
-    address   = {Sarajevo},
-    year      = {2025}
-  }
-
-  \bibitem{brynjolfsson2025genai}
-  E. Brynjolfsson, D. Li, and L. Raymond, ``Generative AI at work,''
-  \textit{Quarterly Journal of Economics}, vol. 140, no. 2, pp. 889--942,
-  2025, doi: 10.1093/qje/qjae044.
-
-  % REMOVE
-  \bibitem{survey}
-  I. F. Akyildiz, W. Su, Y. Sankarasubramaniam, and E. Cayirci,
-  ``Wireless Sensor Networks: A Survey,'' {\it Computer Networks},
-  vol. 38, no. 4, pp. 393--422, Mar. 2002.
-
-  % REMOVE
-  \bibitem{zigbee}
-  ``IEEE 802.15. 4, ZigBee standard,''
-  http://www.zigbee.org/en/index.asp, 2004.
-
-  % REMOVE
-  \bibitem{cluster}
-  O. Younis, S. Fahmy, ``HEED: a hybrid, energy-efficient, distributed
-  clustering approach for ad hoc sensor networks,'' {\it IEEE Trans.
-  Mobile Computing}, vol. 3, no. 4, pp. 366--379, Dec. 2004.
-
-
+  % ---------- Introduction ----------
 
   \bibitem{lecun2015deep}
   Y. LeCun, Y. Bengio, and G. Hinton, ``Deep learning,'' \textit{Nature},
   vol. 521, no. 7553, pp. 436--444, 2015, doi: 10.1038/nature14539.
-
 
   \bibitem{noy2023experimental}
   S. Noy and W. Zhang, ``Experimental evidence on the productivity effects
   of generative artificial intelligence,'' \textit{Science}, vol. 381,
   no. 6654, pp. 187--192, 2023, doi: 10.1126/science.adh2586.
 
-
   \bibitem{eloundou2024gpts}
   T. Eloundou, S. Manning, P. Mishkin, and D. Rock, ``GPTs are GPTs: Labor
   market impact potential of LLMs,'' \textit{Science}, vol. 384, no. 6702,
   pp. 1306--1308, 2024, doi: 10.1126/science.adj0998.
-
 
   \bibitem{sennrich2016neural}
   R. Sennrich, B. Haddow, and A. Birch, ``Neural machine translation of rare
@@ -698,12 +1391,10 @@ rather than leave workers to manage it alone.
   Comput. Linguistics (ACL)}, 2016, pp. 1715--1725,
   doi: 10.18653/v1/P16-1162.
 
-
   \bibitem{hoffmann2022training}
   J. Hoffmann \textit{et al.}, ``Training compute-optimal large language
   models,'' in \textit{Advances in Neural Information Processing Systems},
   vol. 35, 2022, pp. 30016--30030.
-
 
   \bibitem{strubell2019energy}
   E. Strubell, A. Ganesh, and A. McCallum, ``Energy and policy
@@ -711,32 +1402,86 @@ rather than leave workers to manage it alone.
   Meeting Assoc. Comput. Linguistics (ACL)}, 2019, pp. 3645--3650,
   doi: 10.18653/v1/P19-1355.
 
-
   \bibitem{patterson2022carbon}
   D. Patterson \textit{et al.}, ``The carbon footprint of machine learning
   training will plateau, then shrink,'' \textit{Computer}, vol. 55, no. 7,
   pp. 18--28, 2022, doi: 10.1109/MC.2022.3148714.
-
 
   \bibitem{masanet2020recalibrating}
   E. Masanet, A. Shehabi, N. Lei, S. Smith, and J. Koomey, ``Recalibrating
   global data center energy-use estimates,'' \textit{Science}, vol. 367,
   no. 6481, pp. 984--986, 2020, doi: 10.1126/science.aba3758.
 
-
   \bibitem{mytton2021data}
   D. Mytton, ``Data centre water consumption,'' \textit{npj Clean Water},
   vol. 4, art. no. 11, 2021, doi: 10.1038/s41545-021-00101-w.
-
 
   \bibitem{wang2024ewaste}
   P. Wang, L.-Y. Zhang, A. Tzachor, and W.-Q. Chen, ``E-waste challenges of
   generative artificial intelligence,'' \textit{Nature Computational
   Science}, vol. 4, pp. 818--823, 2024, doi: 10.1038/s43588-024-00712-6.
 
+  % ---------- Literature Review ----------
 
-  % ---------- Economics section (add after brynjolfsson2025canaries,
-  % ---------- in this order) ----------
+  \bibitem{fernald1999}
+  J. G. Fernald, ``Roads to prosperity? Assessing the link between
+  public capital and productivity,'' \textit{American Economic Review},
+  vol. 89, no. 3, pp. 619--638, Jun. 1999.
+
+  \bibitem{frame2026}
+  J. Frame, A. C. Amanambu, E. Courchesne, J. Rapp, A. Olaseinde, and
+  S. Jones, ``AI infrastructure superhighway,'' SSRN Working Paper
+  No.~6584699, May 2026.
+
+  \bibitem{lagrandeur2026}
+  K. LaGrandeur, ``AI data centers' use of natural resources,'' in
+  \textit{AI and Ethics Handbook}. Cham, Switzerland: Springer, 2026,
+  pp. 383--400, doi: 10.1007/978-3-032-12201-8\_20.
+
+  \bibitem{lemes2025}
+  S. Leme\v{s}, ``Evaluating the environmental impact of AI and information
+  technologies,'' in \textit{Special Editions ANUBIH}, vol. CCXX, no. 24.
+  Sarajevo, Bosnia and Herzegovina: Academy of Sciences and Arts of Bosnia
+  and Herzegovina, 2025, pp. 169--184.
+
+  \bibitem{zhu2026}
+  Q. Zhu, ``AI tokenomics: The economics of tokens, computation, and
+  pricing in foundation models,'' arXiv:2606.24616, Jun. 2026.
+
+  \bibitem{plumb2026}
+  T. Plumb, ``AI coding token costs are on track to rival human payroll,''
+  \textit{CIO}, Jun. 24, 2026. [Online]. Available:
+  \url{https://www.cio.com/article/4189149/ai-coding-token-costs-are-on-track-to-rival-human-payroll.html}
+
+  \bibitem{oecd2023}
+  A. Milanez, ``The impact of AI on the workplace: Evidence from OECD
+  case studies of AI implementation,'' OECD Social, Employment and
+  Migration Working Papers, no. 289, OECD Publishing, Paris, 2023.
+
+  \bibitem{brynjolfsson2025genai}
+  E. Brynjolfsson, D. Li, and L. Raymond, ``Generative AI at work,''
+  \textit{Quarterly Journal of Economics}, vol. 140, no. 2, pp. 889--942,
+  2025, doi: 10.1093/qje/qjae044.
+
+  \bibitem{brynjolfsson2025canaries}
+  E. Brynjolfsson, B. Chandar, and R. Chen, ``Canaries in the coal mine?
+  Six facts about the recent employment effects of artificial
+  intelligence,'' Stanford Digital Economy Lab, Nov. 2025. [Online].
+  Available:
+  \url{https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/}
+
+  % ---------- Environmental Impact of AI ----------
+
+  \bibitem{iea2025energy}
+  International Energy Agency, ``Energy and AI,'' IEA, Paris, France,
+  2025. [Online]. Available: \url{https://www.iea.org/reports/energy-and-ai}
+
+  \bibitem{shehabi2024}
+  A. Shehabi \textit{et al.}, ``2024 United States data center energy
+  usage report,'' Lawrence Berkeley National Laboratory, Berkeley, CA,
+  USA, Rep. LBNL-2001637, Dec. 2024.
+
+  % ---------- The Economics of AI ----------
 
   \bibitem{appenzeller2024llmflation}
   G. Appenzeller, ``Welcome to LLMflation -- LLM inference cost is going
