@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 23:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 23:13
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -104,7 +104,12 @@ LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <24> not available
 \IEEEPARstartletwidth=\dimen171
 \c@IEEEbiography=\count289
 \@IEEEtranrubishbin=\box54
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/xurl/xurl.sty
+Package: xurl 2022/01/09 v 0.10 modify URL breaks
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)) (/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
  (/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
@@ -147,29 +152,26 @@ Package: flushend 2025/06/18 v4.3 Balancing columns in twocolumn mode (ST)
 \atColsBreak=\toks19
 \atColsEnd=\toks20
 \oldbreak@skip=\dimen178
-) (/usr/local/texlive/2026/texmf-dist/tex/latex/url/url.sty
-\Urlmuskip=\muskip17
-Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count292
 ) (./itngu.aux)
 \openout1 = `itngu.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 9.
-LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
 
 -- Lines per column: 56 (exact).
 (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -194,101 +196,22 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 <AIDataCenter.png, id=1, 626.34pt x 416.55624pt>
 File: AIDataCenter.png Graphic file (type png)
 <use AIDataCenter.png>
-Package pdftex.def Info: AIDataCenter.png  used on input line 49.
+Package pdftex.def Info: AIDataCenter.png  used on input line 50.
 (pdftex.def)             Requested size: 252.00336pt x 142.26285pt.
  [1{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}
 
 
  <./AIDataCenter.png>]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 164.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 165.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [2] [3] [4] [5]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 575.
+(Font)              <8> on input line 576.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 575.
+(Font)              <6> on input line 576.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 575.
-
-Underfull \hbox (badness 6063) in paragraph at lines 746--749
-\OT1/ptm/m/n/8 able: $https : / / epoch . ai / publications / the-[]plunging-[]price-[]of-[]thought$ (ac-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 751--755
-[]\OT1/ptm/m/n/8 OpenRouter, ``Is Jevons para-dox hold-ing?'' Open-Router Blog,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 751--755
-\OT1/ptm/m/n/8 2026. [On-line]. Avail-able: $https : / / openrouter . ai / blog / insights /
- []
-
-
-Underfull \hbox (badness 6300) in paragraph at lines 762--766
-\OT1/ptm/m/n/8 line]. Avail-able: $https : / / ^^Lnance . yahoo . com / sectors / technology / article /
- []
-
-
-Overfull \hbox (172.7045pt too wide) in paragraph at lines 762--766
-\OT1/ptm/m/n/8 meta-[]microsoft-[]amazon-[]and-[]alphabet-[]are-[]about-[]to-[]spend-[]a-[]shocking-[]amount-[]of-[]money-[]to-[]dominate-[]the-[]ai-[]era-[]115359575 .
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 768--772
-[]\OT1/ptm/m/n/8 Investing.com, ``How much does a GW of data
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 768--772
-\OT1/ptm/m/n/8 cen-ter ca-pac-ity ac-tu-ally cost?'' [On-line]. Avail-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 768--772
-\OT1/ptm/m/n/8 able: $https : / / www . investing . com / news / stock-[]market-[]news /
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 768--772
-\OT1/ptm/m/n/8 how-[]much-[]does-[]a-[]gw-[]of-[]data-[]center-[]capacity-[]actually-[]cost-[]4314046$
- []
-
-
-Underfull \hbox (badness 5189) in paragraph at lines 774--778
-[]\OT1/ptm/m/n/8 Institute for En-ergy Eco-nomics and Fi-nan-cial Anal-y-sis, ``Pro-
- []
-
-
-Underfull \hbox (badness 2165) in paragraph at lines 774--778
-\OT1/ptm/m/n/8 jected data cen-ter growth spurs PJM ca-pac-ity prices by fac-tor
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 780--784
-[]\OT1/ptm/m/n/8 J. Egan, ``Re-port: Data cen-ters cre-ate about US\TS1/ptm/m/n/8 $\OT1/ptm/m/n/8 6.3
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 780--784
-\OT1/ptm/m/n/8 bil-lion in elec-tric costs for PJM cus-tomers,'' IIR News
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 780--784
-\OT1/ptm/m/n/8 In-tel-li-gence, Jul. 17, 2026. [On-line]. Avail-able: $https :
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 780--784
-\OT1/ptm/m/n/8 / / www . industrialinfo . com / iirenergy / industry-[]news / article /
- []
-
-
-Overfull \hbox (62.4127pt too wide) in paragraph at lines 780--784
-\OT1/ptm/m/n/8 report-[]data-[]centers-[]create-[]about-[]us63-[]billion-[]in-[]electric-[]costs-[]for-[]pjm-[]customers-[]-[]360334$ 
- []
+(Font)              <5> on input line 576.
 
 
 ** Conference Paper **
@@ -301,30 +224,40 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
-[leftcolumn badness]: 1000000 on 37.78812pt
-[rightcolumn badness]: 1000000 on 37.78812pt
-[leftcolumn badness]: 1000000 on 37.78812pt
-[rightcolumn badness]: 1000000 on 37.78812pt
-[leftcolumn badness]: 1000000 on 37.78812pt
-[rightcolumn badness]: 1000000 on 37.78812pt
-[leftcolumn badness]: 1000000 on 37.78812pt
-[rightcolumn badness]: 1000000 on 37.78812pt
-[leftcolumn badness]: 1000000 on 37.78812pt
-[rightcolumn badness]: 1000000 on 37.78812pt
-[leftcolumn badness]: 1000000 on 37.78812pt
-[rightcolumn badness]: 1000000 on 37.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
+[leftcolumn badness]: 1000000 on 28.78812pt
+[rightcolumn badness]: 1000000 on 28.78812pt
 - LAST -
-Extra skip:17.3319pt
+Extra skip:26.3319pt
 Left:585.59996pt/1.73193pt
-Right:570.0pt/0.0pt
-Split: 582.29997pt
-Output:582.29997pt
+Right:561.0pt/0.0pt
+Split: 582.79997pt
+Output:582.79997pt
 Pageshrink: 1.0pt
 Pagestretch: 8.5pt
 @colht:672.0pt
-FLUSHEND [output]: 582.29997pt
-FLUSHEND [leftcolumn badness]: 77
-FUSHEND [rightcolumn badness]: 301
+FLUSHEND [output]: 582.79997pt
+FLUSHEND [leftcolumn badness]: 46
+FUSHEND [rightcolumn badness]: 1681
 [6] (./itngu.aux)
  ***********
 LaTeX2e <2025-11-01>
@@ -332,15 +265,15 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 2486 strings out of 467525
- 44117 string characters out of 5418982
- 516719 words of memory out of 5000000
- 31406 multiletter control sequences out of 15000+600000
+ 2511 strings out of 467525
+ 44714 string characters out of 5418982
+ 537778 words of memory out of 5000000
+ 31427 multiletter control sequences out of 15000+600000
  658472 words of font info for 95 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 60i,8n,65p,273b,341s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 60i,8n,65p,251b,467s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on itngu.pdf (6 pages, 2415445 bytes).
+Output written on itngu.pdf (6 pages, 2416037 bytes).
 PDF statistics:
  37 PDF objects out of 1000 (max. 8388607)
  22 compressed objects within 1 object stream
