@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 23:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 23:05
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -316,18 +316,34 @@ Before submitting the final camera ready copy, remember to:
  uses only Type 1 fonts and that every step in the generation
  process uses the appropriate paper size.
 
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
+[leftcolumn badness]: 1000000 on 9.1681pt
+[rightcolumn badness]: 1000000 on 9.1681pt
 - LAST -
-Extra skip:2.3319pt
-Left:570.59996pt/1.73193pt
+Extra skip:0.0pt
+Left:558.59996pt/1.73193pt
 Right:570.0pt/0.0pt
-Split: 568.79997pt
-Output:568.79997pt
+Split: 570.79997pt
+Output:570.79997pt
 Pageshrink: 1.0pt
-Pagestretch: 8.5pt
+Pagestretch: 8.0pt
 @colht:672.0pt
-FLUSHEND [output]: 568.79997pt
-FLUSHEND [leftcolumn badness]: 12
-FUSHEND [rightcolumn badness]: 1000000
+FLUSHEND [output]: 570.79997pt
+FLUSHEND [leftcolumn badness]: 26
+FUSHEND [rightcolumn badness]: 0
 [6] (./itngu.aux)
  ***********
 LaTeX2e <2025-11-01>
@@ -341,13 +357,13 @@ LaTeX Warning: There were undefined references.
 Here is how much of TeX's memory you used:
  2487 strings out of 467525
  44123 string characters out of 5418982
- 500226 words of memory out of 5000000
+ 514935 words of memory out of 5000000
  31406 multiletter control sequences out of 15000+600000
  659579 words of font info for 96 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 59i,8n,65p,273b,341s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 63i,8n,65p,273b,341s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on itngu.pdf (6 pages, 2423036 bytes).
+Output written on itngu.pdf (6 pages, 2423039 bytes).
 PDF statistics:
  42 PDF objects out of 1000 (max. 8388607)
  25 compressed objects within 1 object stream
