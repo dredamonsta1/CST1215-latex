@@ -271,85 +271,85 @@ in hardware, and the water required to cool data
 centers~\cite{lagrandeur2026,lemes2025}. These environmental costs are
 reviewed below.
 
-\subsection{Economics of AI}
+%\subsection{Economics of AI}
 
-For organizations adopting AI, the most direct cost is token
-consumption. Tokens are the basic units of text that language models
-process~\cite{sennrich2016neural}, and the compute required to run a model scales
-with the number of tokens it handles~\cite{hoffmann2022training}. Zhu~\cite{zhu2026}
-argues that tokens have become the practical accounting unit for
-foundation model services, linking computation, memory, energy use,
-and pricing. Crucially, Zhu distinguishes token expenditure from
-economic value: the value of a token depends on its marginal
-productivity, its position within a workflow, hidden reasoning
-activity, risk, and downstream effects. This distinction implies that
-lower token prices do not automatically translate into greater
-returns, and that organizations must measure what token spending
-actually produces in order to assess the return on investment of AI
-adoption.
+%For organizations adopting AI, the most direct cost is token
+%consumption. Tokens are the basic units of text that language models
+%process~\cite{sennrich2016neural}, and the compute required to run a model scales
+%with the number of tokens it handles~\cite{hoffmann2022training}. Zhu~\cite{zhu2026}
+%argues that tokens have become the practical accounting unit for
+%foundation model services, linking computation, memory, energy use,
+%and pricing. Crucially, Zhu distinguishes token expenditure from
+%economic value: the value of a token depends on its marginal
+%productivity, its position within a workflow, hidden reasoning
+%activity, risk, and downstream effects. This distinction implies that
+%lower token prices do not automatically translate into greater
+%returns, and that organizations must measure what token spending
+%actually produces in order to assess the return on investment of AI
+%adoption.
 
-This distinction is becoming practically urgent as token costs rise.
-In a June 2026 analysis, Gartner projected that spending on AI coding
-agents will surpass the average software developer's salary by 2028,
-driven by growing token consumption and a shift from seat-based to
-consumption-based pricing~\cite{plumb2026}. Early evidence of this
-trend is already visible: 23 percent of software engineering leaders
-surveyed reported token costs of US\$200 to US\$500 per developer per
-month for AI coding agents~\cite{plumb2026}. Gartner attributes rising
-prices in part to the infrastructure investment and profitability
-pressures facing AI providers, linking the cost of everyday AI use
-directly to the data center build-out discussed above. Rather than
-recommending that organizations abandon AI, the analysis emphasizes
-governing token consumption so that spending tracks the value it
-produces.
+%This distinction is becoming practically urgent as token costs rise.
+%In a June 2026 analysis, Gartner projected that spending on AI coding
+%agents will surpass the average software developer's salary by 2028,
+%driven by growing token consumption and a shift from seat-based to
+%consumption-based pricing~\cite{plumb2026}. Early evidence of this
+%trend is already visible: 23 percent of software engineering leaders
+%surveyed reported token costs of US\$200 to US\$500 per developer per
+%month for AI coding agents~\cite{plumb2026}. Gartner attributes rising
+%prices in part to the infrastructure investment and profitability
+%pressures facing AI providers, linking the cost of everyday AI use
+%directly to the data center build-out discussed above. Rather than
+%recommending that organizations abandon AI, the analysis emphasizes
+%governing token consumption so that spending tracks the value it
+%produces.
 
-\subsection{AI and the Workforce}
+%\subsection{AI and the Workforce}
 
-Evidence on how AI affects workers is mixed. Drawing on 96 case
-studies of AI adoption in the finance and manufacturing sectors of
-eight OECD countries, Milanez~\cite{oecd2023} found that job
-reorganization was more common than job displacement. Employment
-levels remained largely stable, though job growth slowed, and where
-roles declined, firms relied on reassignment, attrition, and reduced
-hiring rather than layoffs. As AI automated specific tasks, demand
-rose for the surrounding tasks in which humans retain a comparative
-advantage, and skill requirements frequently increased or broadened.
-Workers reported real improvements in job quality, including less
-tedious work, greater engagement, and safer working conditions.
-However, the same study documented costs: higher performance targets
-increased work intensity, and workers described stress from learning
-new systems and concern over increased monitoring.
+%Evidence on how AI affects workers is mixed. Drawing on 96 case
+%studies of AI adoption in the finance and manufacturing sectors of
+%eight OECD countries, Milanez~\cite{oecd2023} found that job
+%reorganization was more common than job displacement. Employment
+%levels remained largely stable, though job growth slowed, and where
+%roles declined, firms relied on reassignment, attrition, and reduced
+%hiring rather than layoffs. As AI automated specific tasks, demand
+%rose for the surrounding tasks in which humans retain a comparative
+%advantage, and skill requirements frequently increased or broadened.
+%Workers reported real improvements in job quality, including less
+%tedious work, greater engagement, and safer working conditions.
+%However, the same study documented costs: higher performance targets
+%increased work intensity, and workers described stress from learning
+%new systems and concern over increased monitoring.
 
-Because these case studies largely predate the widespread adoption of
-generative AI, more recent research has examined generative tools
-directly. In a study of 5,172 customer-support agents at a large
-software firm, Brynjolfsson, Li, and Raymond~\cite{brynjolfsson2025genai}
-found that access to a generative AI assistant increased productivity,
-measured as issues resolved per hour, by 15 percent on average. The
-gains were uneven: less experienced and lower-skilled agents improved
-both the speed and quality of their work, while the most experienced
-and highest-skilled agents saw only small gains in speed and small
-declines in quality. The authors also found evidence that the
-assistant helped agents learn on the job, and that customers were
-more polite and less likely to ask to speak to a manager, improving
-the experience of work itself.
+%Because these case studies largely predate the widespread adoption of
+%generative AI, more recent research has examined generative tools
+%directly. In a study of 5,172 customer-support agents at a large
+%software firm, Brynjolfsson, Li, and Raymond~\cite{brynjolfsson2025genai}
+%found that access to a generative AI assistant increased productivity,
+%measured as issues resolved per hour, by 15 percent on average. The
+%gains were uneven: less experienced and lower-skilled agents improved
+%both the speed and quality of their work, while the most experienced
+%and highest-skilled agents saw only small gains in speed and small
+%declines in quality. The authors also found evidence that the
+%assistant helped agents learn on the job, and that customers were
+%more polite and less likely to ask to speak to a manager, improving
+%the experience of work itself.
 
-Evidence from the broader labor market, however, suggests that these
-gains may not extend to workers trying to enter the workforce. Using
-payroll records from ADP, the largest payroll software provider in the
-United States, Brynjolfsson, Chandar, and
-Chen~\cite{brynjolfsson2025canaries} found that since generative AI
-became widely available, workers aged 22 to 25 in the most AI-exposed
-occupations experienced a 16 percent relative decline in employment,
-even after controlling for firm-level shocks. Employment for more
-experienced workers in the same occupations, and for workers in less
-exposed fields, remained stable or continued to grow. The declines
-were concentrated in occupations where AI automates tasks rather than
-augments workers, and firms adjusted by hiring fewer people rather
-than by lowering pay. Taken together, these studies suggest a tension:
-AI can most help less experienced workers who already hold jobs, yet
-its early labor market effects may fall most heavily on new entrants
-seeking their first jobs.
+%Evidence from the broader labor market, however, suggests that these
+%gains may not extend to workers trying to enter the workforce. Using
+%payroll records from ADP, the largest payroll software provider in the
+%United States, Brynjolfsson, Chandar, and
+%Chen~\cite{brynjolfsson2025canaries} found that since generative AI
+%became widely available, workers aged 22 to 25 in the most AI-exposed
+%occupations experienced a 16 percent relative decline in employment,
+%even after controlling for firm-level shocks. Employment for more
+%experienced workers in the same occupations, and for workers in less
+%exposed fields, remained stable or continued to grow. The declines
+%were concentrated in occupations where AI automates tasks rather than
+%augments workers, and firms adjusted by hiring fewer people rather
+%than by lowering pay. Taken together, these studies suggest a tension:
+%AI can most help less experienced workers who already hold jobs, yet
+%its early labor market effects may fall most heavily on new entrants
+%seeking their first jobs.
 
 \subsection{Environmental Impact of AI}
 
